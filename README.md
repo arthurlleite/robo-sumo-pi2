@@ -15,7 +15,7 @@
 
 ### Minha participação (Arthur Carvalho Leite)
 
-- **Gerente de Qualidade** e desenvolvedor de **Eletrônica**: auditoria da documentação entre os subsistemas, padronização e governança (TAP, EAP, cronograma, riscos, RH, custos).
+- **Gerente de Qualidade**: atuei em todas as áreas (Estruturas, Eletrônica, Energia e Software), ajudando cada uma de perto; gestão da equipe (TAP, EAP, cronograma, riscos, RH, custos) e elaboração da documentação do projeto.
 - **Memória de cálculo** da eletrônica e energia: autonomia da bateria, ponto de operação do motor, fusível, condutores e reguladores.
 - **Justificativa técnica dos componentes** e **validação por testes de software** (384 testes do firmware reexecutados).
 - Planos e registros de teste de **motores e drivers**, **sensor de borda** e **indicadores**.
@@ -23,7 +23,7 @@
 
 ### About (English)
 
-Autonomous sumo robot (up to 3 kg) built by a 26-student, multidisciplinary team for the Integrative Project 2 course at the University of Brasília. It finds the opponent with time-of-flight sensors, pushes it off the ring and avoids falling off the edge with no external communication. **3rd place** in the class tournament. I was the team's **Quality Manager** and worked on **electronics**: power and current calculations, component selection, test plans for motors, drivers and edge sensors, software-based validation (384 firmware tests) and the project video. This is a public mirror of the course repository (private on GitLab).
+Autonomous sumo robot (up to 3 kg) built by a 26-student, multidisciplinary team for the Integrative Project 2 course at the University of Brasília. It finds the opponent with time-of-flight sensors, pushes it off the ring and avoids falling off the edge with no external communication. **3rd place** in the class tournament. I was the team's **Quality Manager**, working across every area, running team management and writing the project documentation, and I also worked on **electronics**: power and current calculations, component selection, test plans for motors, drivers and edge sensors, software-based validation (384 firmware tests) and the project video. This is a public mirror of the course repository (private on GitLab).
 
 ---
 
