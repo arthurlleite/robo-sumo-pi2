@@ -1,0 +1,67 @@
+PS C:\Users\enric> python -m serial.tools.miniterm COM5 115200
+--- Miniterm on COM5  115200,8,N,1 ---
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+I (77289) Robo: laco: media 49 us, maximo 65 us
+I (78289) Robo: laco: media 49 us, maximo 65 us
+I (79289) Robo: laco: media 49 us, maximo 65 us
+I (80289) Robo: laco: media 49 us, maximo 65 us
+I (81289) Robo: laco: media 49 us, maximo 65 us
+I (81489) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (82289) Robo: laco: media 62 us, maximo 81 us
+I (83289) Robo: laco: media 65 us, maximo 77 us
+I (84289) Robo: laco: media 65 us, maximo 77 us
+I (85289) Robo: laco: media 65 us, maximo 77 us
+I (86289) Robo: laco: media 65 us, maximo 77 us
+I (86489) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (87289) Robo: laco: media 56 us, maximo 262 us
+I (88109) Robo: borda: TRAS_ESQ
+I (88109) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (88289) Robo: laco: media 54 us, maximo 174 us
+I (88519) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (88529) Robo: borda: NENHUM
+I (89289) Robo: laco: media 54 us, maximo 161 us
+I (90289) Robo: laco: media 50 us, maximo 141 us
+I (91289) Robo: laco: media 50 us, maximo 141 us
+I (92289) Robo: laco: media 50 us, maximo 141 us
+I (93009) Robo: borda: FRENTE_ESQ
+I (93009) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (93289) Robo: laco: media 53 us, maximo 141 us
+I (93639) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (93649) Robo: borda: NENHUM
+I (94289) Robo: laco: media 54 us, maximo 161 us
+I (95289) Robo: laco: media 50 us, maximo 141 us
+I (96289) Robo: laco: media 50 us, maximo 141 us
+I (96499) Robo: borda: FRENTE_DIR
+I (96499) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (97129) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (97139) Robo: borda: NENHUM
+I (97289) Robo: laco: media 57 us, maximo 165 us
+I (98289) Robo: laco: media 50 us, maximo 141 us
+I (99289) Robo: laco: media 50 us, maximo 141 us
+I (99469) Robo: borda: TRAS_DIR
+I (99469) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (99879) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (99889) Robo: borda: NENHUM
+I (100289) Robo: laco: media 56 us, maximo 165 us
+I (101289) Robo: laco: media 50 us, maximo 141 us
+I (102069) Robo: borda: TRAS_DIR
+I (102069) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (102289) Robo: laco: media 53 us, maximo 141 us
+I (102679) Robo: estado 5 -> 6 (FUGA_BORDA -> PARADA_SEGURA)
+I (103289) Robo: laco: media 27 us, maximo 110 us
+I (104289) Robo: laco: media 8 us, maximo 8 us
+I (105289) Robo: laco: media 8 us, maximo 8 us
+I (106289) Robo: laco: media 8 us, maximo 8 us
+I (107289) Robo: laco: media 8 us, maximo 8 us
+I (108289) Robo: laco: media 8 us, maximo 8 us
+I (109289) Robo: laco: media 8 us, maximo 8 us
+I (110289) Robo: laco: media 8 us, maximo 8 us
+I (111289) Robo: laco: media 8 us, maximo 8 us
+I (112289) Robo: laco: media 8 us, maximo 8 us
+I (113289) Robo: laco: media 8 us, maximo 8 us
+I (114289) Robo: laco: media 8 us, maximo 8 us
+
+
+
+
+obs: quando ele ve muita luz branca ele para, ou seja, ele para em cima do sensor branco

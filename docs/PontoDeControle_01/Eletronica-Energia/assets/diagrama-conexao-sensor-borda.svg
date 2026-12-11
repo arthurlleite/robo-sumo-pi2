@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 326.2" width="910" height="326.2" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#555"/></marker></defs>
+<rect x="0" y="0" width="910" height="326.2" fill="#ffffff"/>
+<text x="135.0" y="12" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Barramento de lógica</text>
+<text x="455.0" y="12" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#333">ESP32-WROOM-32</text>
+<text x="775.0" y="12" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Módulo TCRT5000 + LM393 (S1..S4)</text>
+<path d="M 250 60.0 C 295.0 60.0, 295.0 60.0, 340 60.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 250 114.0 C 295.0 114.0, 295.0 114.0, 340 114.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 570 60.0 C 615.0 60.0, 615.0 60.0, 660 60.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="602.0" y="45.0" width="26.0" height="14" fill="#fff" opacity="0.9"/><text x="615.0" y="56.0" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">3,3 V</text>
+
+<path d="M 570 114.0 C 615.0 114.0, 615.0 114.0, 660 114.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="589.0" y="99.0" width="52.0" height="14" fill="#fff" opacity="0.9"/><text x="615.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">referência</text>
+
+<path d="M 890 184.2 C 615.0 184.2, 615.0 184.2, 340 184.2" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="591.6" y="169.2" width="46.800000000000004" height="14" fill="#fff" opacity="0.9"/><text x="615.0" y="180.2" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">0 a 3,3 V</text>
+
+<path d="M 890 292.2 C 615.0 292.2, 615.0 292.2, 340 292.2" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="6,4"/>
+<rect x="591.6" y="277.2" width="46.800000000000004" height="14" fill="#fff" opacity="0.9"/><text x="615.0" y="288.2" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">0 a 3,3 V</text>
+
+<rect x="20" y="40" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="135.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="135.0" y="61.5" font-weight="600">3,3 V regulado</tspan></text>
+
+<rect x="20" y="94" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="135.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="135.0" y="115.5" font-weight="600">GND (estrela)</tspan></text>
+
+<rect x="340" y="40" width="230" height="40" rx="8" ry="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="455.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="455.0" y="61.5" font-weight="600">ESP32 — Pino 3V3</tspan></text>
+
+<rect x="340" y="94" width="230" height="40" rx="8" ry="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="455.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="455.0" y="115.5" font-weight="600">ESP32 — Pino GND</tspan></text>
+
+<rect x="340" y="164.2" width="230" height="40" rx="8" ry="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="455.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="455.0" y="178.2" font-weight="600">ESP32 — GPIO digital c/</tspan><tspan x="455.0" y="193.2" font-weight="600">interrupção (34/35/36/39)</tspan></text>
+
+<rect x="340" y="272.2" width="230" height="40" rx="8" ry="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="455.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="455.0" y="286.2" font-weight="600">ESP32 — GPIO com ADC1</tspan><tspan x="455.0" y="301.2" font-weight="600">(32/33)</tspan></text>
+
+<rect x="660" y="40" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="775.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="775.0" y="54.0" font-weight="600">TCRT5000+LM393 (S1..S4) —</tspan><tspan x="775.0" y="69.0" font-weight="600">VCC</tspan></text>
+
+<rect x="660" y="94" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="775.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="775.0" y="108.0" font-weight="600">TCRT5000+LM393 (S1..S4) —</tspan><tspan x="775.0" y="123.0" font-weight="600">GND</tspan></text>
+
+<rect x="660" y="164.2" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="775.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="775.0" y="178.2" font-weight="600">DO — saída digital</tspan><tspan x="775.0" y="193.2" font-weight="600">(coletor aberto + pull-up)</tspan></text>
+
+<rect x="660" y="272.2" width="230" height="40" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="775.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="775.0" y="286.2" font-weight="600">AO — saída analógica (uso</tspan><tspan x="775.0" y="301.2" font-weight="600">em bancada)</tspan></text>
+
+</svg>

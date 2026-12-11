@@ -1,0 +1,738 @@
+=== sessao (setor 66, seq 67) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2520) Robo: laco: media 4113 us, maximo 7365 us
+I (3525) Robo: laco: media 4092 us, maximo 8710 us
+I (4521) Robo: laco: media 4037 us, maximo 8764 us
+I (5523) Robo: laco: media 4088 us, maximo 8690 us
+I (6521) Robo: laco: media 4071 us, maximo 6850 us
+I (7525) Robo: laco: media 4082 us, maximo 8690 us
+I (8521) Robo: laco: media 4018 us, maximo 8765 us
+I (9521) Robo: laco: media 4071 us, maximo 8690 us
+I (10521) Robo: laco: media 4073 us, maximo 8691 us
+I (11523) Robo: laco: media 4065 us, maximo 8692 us
+I (12523) Robo: laco: media 4066 us, maximo 8735 us
+I (13523) Robo: laco: media 4067 us, maximo 6849 us
+I (14518) Robo: laco: media 4071 us, maximo 8691 us
+I (15520) Robo: laco: media 4086 us, maximo 8690 us
+I (16523) Robo: laco: media 4100 us, maximo 8764 us
+I (17518) Robo: laco: media 4029 us, maximo 6416 us
+I (18520) Robo: laco: media 4109 us, maximo 8691 us
+I (19518) Robo: laco: media 4084 us, maximo 8697 us
+I (20521) Robo: laco: media 4062 us, maximo 8722 us
+I (21520) Robo: laco: media 4061 us, maximo 6305 us
+I (22518) Robo: laco: media 4107 us, maximo 8691 us
+I (23518) Robo: laco: media 4043 us, maximo 8803 us
+I (24521) Robo: laco: media 4090 us, maximo 8682 us
+I (25518) Robo: laco: media 4023 us, maximo 6303 us
+I (26518) Robo: laco: media 4085 us, maximo 8693 us
+I (27518) Robo: laco: media 4063 us, maximo 8806 us
+I (28523) Robo: laco: media 4089 us, maximo 8785 us
+I (29518) Robo: laco: media 4083 us, maximo 8692 us
+I (30520) Robo: laco: media 4082 us, maximo 9155 us
+I (31518) Robo: laco: media 4085 us, maximo 8798 us
+I (32521) Robo: laco: media 4109 us, maximo 8785 us
+I (33518) Robo: laco: media 4063 us, maximo 6851 us
+I (34518) Robo: laco: media 4046 us, maximo 9155 us
+I (35520) Robo: laco: media 4086 us, maximo 8700 us
+I (36523) Robo: laco: media 4071 us, maximo 6844 us
+I (37518) Robo: laco: media 4025 us, maximo 8690 us
+I (38518) Robo: laco: media 4082 us, maximo 9153 us
+I (39518) Robo: laco: media 4087 us, maximo 9152 us
+I (40521) Robo: laco: media 4073 us, maximo 6661 us
+I (41523) Robo: laco: media 4089 us, maximo 8690 us
+I (42518) Robo: laco: media 4024 us, maximo 8859 us
+I (43520) Robo: laco: media 4070 us, maximo 8690 us
+I (44525) Robo: laco: media 4118 us, maximo 8691 us
+I (45523) Robo: laco: media 4100 us, maximo 8695 us
+I (46520) Robo: laco: media 4012 us, maximo 8745 us
+I (47518) Robo: laco: media 4055 us, maximo 8690 us
+I (48525) Robo: laco: media 4097 us, maximo 8691 us
+I (49525) Robo: laco: media 4079 us, maximo 8763 us
+I (50523) Robo: laco: media 4058 us, maximo 8696 us
+I (51523) Robo: laco: media 4074 us, maximo 8730 us
+I (52525) Robo: laco: media 4065 us, maximo 8682 us
+I (53523) Robo: laco: media 4080 us, maximo 8695 us
+I (54521) Robo: laco: media 4043 us, maximo 8716 us
+I (55521) Robo: laco: media 4071 us, maximo 6665 us
+I (56523) Robo: laco: media 4126 us, maximo 8691 us
+I (57525) Robo: laco: media 4061 us, maximo 8765 us
+I (58523) Robo: laco: media 4059 us, maximo 8682 us
+I (59520) Robo: laco: media 4090 us, maximo 6851 us
+I (60518) Robo: laco: media 4047 us, maximo 8693 us
+I (61523) Robo: laco: media 4104 us, maximo 8690 us
+I (62520) Robo: laco: media 4042 us, maximo 8682 us
+I (63518) Robo: laco: media 4052 us, maximo 8690 us
+I (64518) Robo: laco: media 4045 us, maximo 8783 us
+I (65523) Robo: laco: media 4084 us, maximo 8717 us
+I (66518) Robo: laco: media 4024 us, maximo 8768 us
+I (67520) Robo: laco: media 4071 us, maximo 8690 us
+I (68518) Robo: laco: media 4063 us, maximo 8703 us
+I (69523) Robo: laco: media 4064 us, maximo 8683 us
+I (70518) Robo: laco: media 4045 us, maximo 6470 us
+I (71518) Robo: laco: media 4088 us, maximo 8697 us
+I (72520) Robo: laco: media 4063 us, maximo 8801 us
+I (73523) Robo: laco: media 4069 us, maximo 8692 us
+I (74518) Robo: laco: media 4048 us, maximo 8691 us
+I (75520) Robo: laco: media 4104 us, maximo 8690 us
+I (76518) Robo: laco: media 4065 us, maximo 8806 us
+I (77521) Robo: laco: media 4091 us, maximo 6910 us
+I (78518) Robo: laco: media 4025 us, maximo 8696 us
+I (79518) Robo: laco: media 4063 us, maximo 9153 us
+I (80518) Robo: laco: media 4088 us, maximo 8805 us
+I (81523) Robo: laco: media 4089 us, maximo 6322 us
+I (82518) Robo: laco: media 4065 us, maximo 8691 us
+I (83520) Robo: laco: media 4064 us, maximo 8796 us
+I (84518) Robo: laco: media 4051 us, maximo 8802 us
+I (85523) Robo: laco: media 4072 us, maximo 6272 us
+I (86518) Robo: laco: media 4026 us, maximo 8725 us
+I (87518) Robo: laco: media 4064 us, maximo 9153 us
+I (88520) Robo: laco: media 4071 us, maximo 9151 us
+I (89523) Robo: laco: media 4098 us, maximo 6844 us
+I (90518) Robo: laco: media 3994 us, maximo 8691 us
+I (91518) Robo: laco: media 4065 us, maximo 9154 us
+I (92518) Robo: laco: media 4109 us, maximo 9151 us
+I (93523) Robo: laco: media 4077 us, maximo 8690 us
+I (94525) Robo: laco: media 4081 us, maximo 8682 us
+I (95521) Robo: laco: media 4058 us, maximo 8681 us
+I (96521) Robo: laco: media 4091 us, maximo 6665 us
+I (97525) Robo: laco: media 4063 us, maximo 8695 us
+I (98523) Robo: laco: media 4043 us, maximo 8765 us
+I (99523) Robo: laco: media 4058 us, maximo 8695 us
+I (100521) Robo: laco: media 4073 us, maximo 6250 us
+I (101525) Robo: laco: media 4083 us, maximo 8717 us
+I (102525) Robo: laco: media 4083 us, maximo 8764 us
+I (103521) Robo: laco: media 4040 us, maximo 8681 us
+I (104518) Robo: laco: media 4073 us, maximo 8691 us
+I (105518) Robo: laco: media 4085 us, maximo 8697 us
+I (106523) Robo: laco: media 4084 us, maximo 8737 us
+I (107523) Robo: laco: media 4042 us, maximo 8681 us
+I (108518) Robo: laco: media 4053 us, maximo 8691 us
+I (109518) Robo: laco: media 4064 us, maximo 8690 us
+I (110521) Robo: laco: media 4082 us, maximo 8723 us
+I (111518) Robo: laco: media 4044 us, maximo 8768 us
+I (112520) Robo: laco: media 4128 us, maximo 8698 us
+I (113518) Robo: laco: media 4044 us, maximo 8692 us
+I (114523) Robo: laco: media 4048 us, maximo 8692 us
+I (115518) Robo: laco: media 4022 us, maximo 6227 us
+I (116518) Robo: laco: media 4090 us, maximo 8691 us
+I (117520) Robo: laco: media 4060 us, maximo 8786 us
+I (118521) Robo: laco: media 4088 us, maximo 8693 us
+I (119518) Robo: laco: media 4041 us, maximo 6323 us
+I (120520) Robo: laco: media 4068 us, maximo 8691 us
+I (121518) Robo: laco: media 4041 us, maximo 8782 us
+I (122521) Robo: laco: media 4091 us, maximo 8691 us
+I (123518) Robo: laco: media 4045 us, maximo 6303 us
+I (124518) Robo: laco: media 4050 us, maximo 8691 us
+I (125520) Robo: laco: media 4084 us, maximo 9152 us
+I (126521) Robo: laco: media 4046 us, maximo 8784 us
+I (127518) Robo: laco: media 4047 us, maximo 6851 us
+I (128518) Robo: laco: media 4068 us, maximo 9152 us
+I (129520) Robo: laco: media 4066 us, maximo 9152 us
+I (130521) Robo: laco: media 4072 us, maximo 8691 us
+I (131521) Robo: laco: media 4090 us, maximo 8690 us
+I (132520) Robo: laco: media 4040 us, maximo 8774 us
+I (133518) Robo: laco: media 4048 us, maximo 8802 us
+I (134523) Robo: laco: media 4111 us, maximo 6663 us
+I (135521) Robo: laco: media 4069 us, maximo 8690 us
+I (136518) Robo: laco: media 4058 us, maximo 8722 us
+I (137518) Robo: laco: media 4089 us, maximo 9153 us
+I (138518) Robo: laco: media 4128 us, maximo 6659 us
+I (139523) Robo: laco: media 4069 us, maximo 8697 us
+I (140518) Robo: laco: media 4021 us, maximo 8862 us
+I (141518) Robo: laco: media 4070 us, maximo 9153 us
+I (142518) Robo: laco: media 4092 us, maximo 6661 us
+I (143525) Robo: laco: media 4131 us, maximo 8690 us
+I (144523) Robo: laco: media 4036 us, maximo 8711 us
+I (145521) Robo: laco: media 4053 us, maximo 8697 us
+I (146523) Robo: laco: media 4072 us, maximo 6844 us
+I (147523) Robo: laco: media 4045 us, maximo 8763 us
+I (148521) Robo: laco: media 4022 us, maximo 8749 us
+I (149523) Robo: laco: media 4092 us, maximo 8690 us
+I (150521) Robo: laco: media 4087 us, maximo 6850 us
+I (151525) Robo: laco: media 4084 us, maximo 8737 us
+I (152523) Robo: laco: media 4041 us, maximo 8767 us
+I (153521) Robo: laco: media 4073 us, maximo 6844 us
+I (154523) Robo: laco: media 4071 us, maximo 8693 us
+I (155525) Robo: laco: media 4061 us, maximo 8681 us
+I (156521) Robo: laco: media 4022 us, maximo 8765 us
+I (157523) Robo: laco: media 4104 us, maximo 8690 us
+I (158518) Robo: laco: media 4070 us, maximo 8698 us
+I (159523) Robo: laco: media 4041 us, maximo 8722 us
+I (160521) Robo: laco: media 4045 us, maximo 8691 us
+I (161523) Robo: laco: media 4072 us, maximo 6262 us
+I (162518) Robo: laco: media 4067 us, maximo 8698 us
+I (163521) Robo: laco: media 4064 us, maximo 8737 us
+I (164523) Robo: laco: media 4089 us, maximo 8726 us
+I (165518) Robo: laco: media 4028 us, maximo 6417 us
+I (166520) Robo: laco: media 4106 us, maximo 8691 us
+I (167521) Robo: laco: media 4061 us, maximo 8722 us
+I (168521) Robo: laco: media 4066 us, maximo 8691 us
+I (169520) Robo: laco: media 4046 us, maximo 6303 us
+I (170518) Robo: laco: media 4089 us, maximo 8698 us
+I (171518) Robo: laco: media 4078 us, maximo 8784 us
+I (172521) Robo: laco: media 4070 us, maximo 8691 us
+I (173518) Robo: laco: media 4084 us, maximo 6851 us
+I (174518) Robo: laco: media 4066 us, maximo 8691 us
+I (175518) Robo: laco: media 4086 us, maximo 8800 us
+I (176521) Robo: laco: media 4047 us, maximo 8682 us
+I (177518) Robo: laco: media 4047 us, maximo 8690 us
+I (178518) Robo: laco: media 4067 us, maximo 9152 us
+I (179518) Robo: laco: media 4063 us, maximo 8786 us
+I (180521) Robo: laco: media 4088 us, maximo 6306 us
+I (181518) Robo: laco: media 4047 us, maximo 8690 us
+I (182518) Robo: laco: media 4083 us, maximo 9153 us
+I (183520) Robo: laco: media 4067 us, maximo 8690 us
+I (184521) Robo: laco: media 4075 us, maximo 6666 us
+I (185518) Robo: laco: media 4081 us, maximo 8773 us
+I (186518) Robo: laco: media 4082 us, maximo 9153 us
+I (187518) Robo: laco: media 4069 us, maximo 8804 us
+I (187648) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (188521) Robo: laco: media 4096 us, maximo 6661 us
+I (189520) Robo: laco: media 4065 us, maximo 8692 us
+I (190518) Robo: laco: media 4048 us, maximo 8791 us
+I (191520) Robo: laco: media 4090 us, maximo 9161 us
+=== sessao (setor 69, seq 70) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2518) Robo: laco: media 4095 us, maximo 7365 us
+I (3525) Robo: laco: media 4112 us, maximo 8691 us
+I (4523) Robo: laco: media 4057 us, maximo 8691 us
+I (5523) Robo: laco: media 4070 us, maximo 8856 us
+I (6521) Robo: laco: media 4086 us, maximo 8683 us
+I (7525) Robo: laco: media 4080 us, maximo 8764 us
+I (8521) Robo: laco: media 4039 us, maximo 8766 us
+I (9523) Robo: laco: media 4094 us, maximo 6852 us
+I (10523) Robo: laco: media 4089 us, maximo 8693 us
+I (11525) Robo: laco: media 4047 us, maximo 8693 us
+I (12521) Robo: laco: media 4058 us, maximo 8766 us
+I (13521) Robo: laco: media 4055 us, maximo 6264 us
+I (14521) Robo: laco: media 4068 us, maximo 8693 us
+I (15525) Robo: laco: media 4066 us, maximo 8731 us
+I (16521) Robo: laco: media 4026 us, maximo 8766 us
+I (17521) Robo: laco: media 4086 us, maximo 6660 us
+I (18520) Robo: laco: media 4107 us, maximo 8691 us
+I (19521) Robo: laco: media 4067 us, maximo 8693 us
+I (20518) Robo: laco: media 4061 us, maximo 8696 us
+I (21518) Robo: laco: media 4111 us, maximo 6663 us
+I (22518) Robo: laco: media 4086 us, maximo 8698 us
+I (23521) Robo: laco: media 4081 us, maximo 8786 us
+I (24518) Robo: laco: media 4065 us, maximo 8691 us
+I (25518) Robo: laco: media 4053 us, maximo 8691 us
+I (26518) Robo: laco: media 4084 us, maximo 8804 us
+I (27523) Robo: laco: media 4063 us, maximo 8785 us
+I (28518) Robo: laco: media 4044 us, maximo 8693 us
+I (29518) Robo: laco: media 4131 us, maximo 8698 us
+I (30520) Robo: laco: media 4083 us, maximo 8698 us
+I (31521) Robo: laco: media 4087 us, maximo 8698 us
+I (32521) Robo: laco: media 4072 us, maximo 6303 us
+I (33518) Robo: laco: media 4063 us, maximo 8696 us
+I (34518) Robo: laco: media 4066 us, maximo 8698 us
+I (35523) Robo: laco: media 4072 us, maximo 8691 us
+I (36521) Robo: laco: media 4071 us, maximo 6326 us
+I (37518) Robo: laco: media 4027 us, maximo 8691 us
+I (38520) Robo: laco: media 4086 us, maximo 9154 us
+I (39518) Robo: laco: media 4049 us, maximo 8802 us
+I (40521) Robo: laco: media 4072 us, maximo 6852 us
+I (41518) Robo: laco: media 4024 us, maximo 8701 us
+I (42518) Robo: laco: media 4087 us, maximo 9154 us
+I (43518) Robo: laco: media 4072 us, maximo 8691 us
+I (44521) Robo: laco: media 4074 us, maximo 8691 us
+I (45520) Robo: laco: media 4062 us, maximo 8691 us
+I (46518) Robo: laco: media 4049 us, maximo 9156 us
+I (47518) Robo: laco: media 4075 us, maximo 6660 us
+I (48523) Robo: laco: media 4071 us, maximo 8691 us
+I (49518) Robo: laco: media 4061 us, maximo 8862 us
+I (50518) Robo: laco: media 4068 us, maximo 8796 us
+I (51520) Robo: laco: media 4092 us, maximo 6275 us
+I (52523) Robo: laco: media 4094 us, maximo 8698 us
+I (53520) Robo: laco: media 4033 us, maximo 8748 us
+I (54521) Robo: laco: media 4078 us, maximo 8772 us
+I (55521) Robo: laco: media 4091 us, maximo 6265 us
+I (56523) Robo: laco: media 4046 us, maximo 8683 us
+I (57523) Robo: laco: media 4058 us, maximo 8712 us
+I (58521) Robo: laco: media 4074 us, maximo 8691 us
+I (59521) Robo: laco: media 4106 us, maximo 8682 us
+I (60523) Robo: laco: media 4084 us, maximo 8696 us
+I (61523) Robo: laco: media 4035 us, maximo 8712 us
+I (62523) Robo: laco: media 4076 us, maximo 6852 us
+I (63523) Robo: laco: media 4088 us, maximo 8698 us
+I (64523) Robo: laco: media 4061 us, maximo 8723 us
+I (65521) Robo: laco: media 4042 us, maximo 8696 us
+I (66521) Robo: laco: media 4094 us, maximo 6666 us
+I (67518) Robo: laco: media 4087 us, maximo 8698 us
+I (68521) Robo: laco: media 4083 us, maximo 8698 us
+I (69518) Robo: laco: media 4023 us, maximo 8682 us
+I (70518) Robo: laco: media 4108 us, maximo 6665 us
+I (71520) Robo: laco: media 4069 us, maximo 8691 us
+I (72523) Robo: laco: media 4065 us, maximo 8727 us
+I (73518) Robo: laco: media 4040 us, maximo 8682 us
+I (74520) Robo: laco: media 4091 us, maximo 8691 us
+I (75518) Robo: laco: media 4066 us, maximo 8812 us
+I (76523) Robo: laco: media 4083 us, maximo 8784 us
+I (77521) Robo: laco: media 4072 us, maximo 6326 us
+I (78518) Robo: laco: media 4045 us, maximo 8693 us
+I (79518) Robo: laco: media 4065 us, maximo 8787 us
+I (80523) Robo: laco: media 4088 us, maximo 8783 us
+I (81521) Robo: laco: media 4073 us, maximo 6228 us
+I (82520) Robo: laco: media 4042 us, maximo 8697 us
+I (83518) Robo: laco: media 4082 us, maximo 8802 us
+I (84518) Robo: laco: media 4053 us, maximo 8698 us
+I (85523) Robo: laco: media 4089 us, maximo 6660 us
+I (86518) Robo: laco: media 4061 us, maximo 8698 us
+I (87518) Robo: laco: media 4105 us, maximo 9152 us
+I (88520) Robo: laco: media 4072 us, maximo 8691 us
+I (89523) Robo: laco: media 4127 us, maximo 8691 us
+I (90518) Robo: laco: media 4041 us, maximo 8862 us
+I (91520) Robo: laco: media 4104 us, maximo 9152 us
+I (92518) Robo: laco: media 4074 us, maximo 6666 us
+I (93523) Robo: laco: media 4111 us, maximo 8691 us
+I (94520) Robo: laco: media 4014 us, maximo 8744 us
+I (95518) Robo: laco: media 4070 us, maximo 8774 us
+I (96523) Robo: laco: media 4097 us, maximo 6300 us
+I (97525) Robo: laco: media 4049 us, maximo 8693 us
+I (98521) Robo: laco: media 4019 us, maximo 8765 us
+I (99523) Robo: laco: media 4072 us, maximo 8691 us
+I (100521) Robo: laco: media 4067 us, maximo 6850 us
+I (101523) Robo: laco: media 4088 us, maximo 8734 us
+I (102523) Robo: laco: media 4041 us, maximo 8717 us
+I (103521) Robo: laco: media 4074 us, maximo 8730 us
+I (104523) Robo: laco: media 4092 us, maximo 8691 us
+I (105525) Robo: laco: media 4063 us, maximo 8693 us
+I (106523) Robo: laco: media 4042 us, maximo 8765 us
+I (107523) Robo: laco: media 4092 us, maximo 6249 us
+I (108518) Robo: laco: media 4069 us, maximo 8691 us
+I (109523) Robo: laco: media 4085 us, maximo 8766 us
+I (110518) Robo: laco: media 4064 us, maximo 8766 us
+I (111518) Robo: laco: media 4090 us, maximo 6663 us
+I (112520) Robo: laco: media 4086 us, maximo 8691 us
+I (113521) Robo: laco: media 4064 us, maximo 8693 us
+I (114523) Robo: laco: media 4066 us, maximo 8718 us
+I (115520) Robo: laco: media 4042 us, maximo 6850 us
+I (116518) Robo: laco: media 4070 us, maximo 8802 us
+I (117521) Robo: laco: media 4104 us, maximo 8698 us
+I (118521) Robo: laco: media 4072 us, maximo 6303 us
+I (119518) Robo: laco: media 4066 us, maximo 8691 us
+I (120520) Robo: laco: media 4085 us, maximo 8800 us
+I (121518) Robo: laco: media 4068 us, maximo 8803 us
+I (122521) Robo: laco: media 4114 us, maximo 6221 us
+I (123518) Robo: laco: media 4062 us, maximo 8698 us
+I (124518) Robo: laco: media 4044 us, maximo 9154 us
+I (125518) Robo: laco: media 4107 us, maximo 8804 us
+I (126523) Robo: laco: media 4092 us, maximo 6246 us
+I (127520) Robo: laco: media 4044 us, maximo 8864 us
+I (128520) Robo: laco: media 4065 us, maximo 8691 us
+I (129518) Robo: laco: media 4090 us, maximo 8800 us
+I (130521) Robo: laco: media 4072 us, maximo 8691 us
+I (131518) Robo: laco: media 4023 us, maximo 8774 us
+I (132520) Robo: laco: media 4083 us, maximo 9154 us
+I (133518) Robo: laco: media 4092 us, maximo 8691 us
+I (134523) Robo: laco: media 4089 us, maximo 8691 us
+I (135518) Robo: laco: media 4024 us, maximo 8863 us
+I (136518) Robo: laco: media 4107 us, maximo 9154 us
+I (137518) Robo: laco: media 4071 us, maximo 6286 us
+I (138523) Robo: laco: media 4094 us, maximo 8691 us
+I (139521) Robo: laco: media 4057 us, maximo 8745 us
+I (140523) Robo: laco: media 4071 us, maximo 8703 us
+I (141521) Robo: laco: media 4070 us, maximo 6411 us
+I (142523) Robo: laco: media 4070 us, maximo 8691 us
+I (143523) Robo: laco: media 4037 us, maximo 8682 us
+I (144523) Robo: laco: media 4073 us, maximo 8730 us
+I (145521) Robo: laco: media 4055 us, maximo 8691 us
+I (146525) Robo: laco: media 4084 us, maximo 8734 us
+I (147523) Robo: laco: media 4056 us, maximo 8766 us
+I (148523) Robo: laco: media 4076 us, maximo 6852 us
+I (149518) Robo: laco: media 4072 us, maximo 8691 us
+I (150525) Robo: laco: media 4081 us, maximo 8721 us
+I (151521) Robo: laco: media 4058 us, maximo 8768 us
+I (152523) Robo: laco: media 4073 us, maximo 6276 us
+I (153518) Robo: laco: media 4050 us, maximo 8691 us
+I (154521) Robo: laco: media 4100 us, maximo 8784 us
+I (155523) Robo: laco: media 4087 us, maximo 8742 us
+I (156518) Robo: laco: media 4042 us, maximo 6285 us
+I (157518) Robo: laco: media 4106 us, maximo 8698 us
+I (158523) Robo: laco: media 4065 us, maximo 8691 us
+I (159521) Robo: laco: media 4071 us, maximo 8682 us
+I (160518) Robo: laco: media 4043 us, maximo 6835 us
+I (161518) Robo: laco: media 4067 us, maximo 8691 us
+I (162518) Robo: laco: media 4065 us, maximo 8800 us
+I (163521) Robo: laco: media 4087 us, maximo 8683 us
+I (164520) Robo: laco: media 4041 us, maximo 8683 us
+I (165518) Robo: laco: media 4063 us, maximo 8802 us
+I (166518) Robo: laco: media 4069 us, maximo 8768 us
+I (167523) Robo: laco: media 4109 us, maximo 6326 us
+I (168518) Robo: laco: media 4061 us, maximo 8696 us
+I (169518) Robo: laco: media 4103 us, maximo 9153 us
+I (170518) Robo: laco: media 4051 us, maximo 8694 us
+I (171521) Robo: laco: media 4094 us, maximo 6660 us
+I (172520) Robo: laco: media 4063 us, maximo 8775 us
+I (173520) Robo: laco: media 4082 us, maximo 8712 us
+=== sessao (setor 72, seq 73) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1524) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1524) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1525) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2524) Robo: laco: media 4129 us, maximo 7347 us
+I (3526) Robo: laco: media 4085 us, maximo 8789 us
+I (4524) Robo: laco: media 4058 us, maximo 8762 us
+I (5524) Robo: laco: media 4097 us, maximo 8859 us
+I (6522) Robo: laco: media 4065 us, maximo 8728 us
+I (7524) Robo: laco: media 4127 us, maximo 8746 us
+I (8524) Robo: laco: media 4060 us, maximo 8735 us
+I (9522) Robo: laco: media 4079 us, maximo 6429 us
+I (10519) Robo: laco: media 4109 us, maximo 8742 us
+I (11526) Robo: laco: media 4102 us, maximo 8737 us
+I (12522) Robo: laco: media 4062 us, maximo 8780 us
+I (13519) Robo: laco: media 4096 us, maximo 6280 us
+I (14519) Robo: laco: media 4082 us, maximo 8793 us
+I (15524) Robo: laco: media 4128 us, maximo 8746 us
+I (16519) Robo: laco: media 4040 us, maximo 8768 us
+I (17519) Robo: laco: media 4096 us, maximo 6673 us
+I (18521) Robo: laco: media 4089 us, maximo 8752 us
+I (19522) Robo: laco: media 4102 us, maximo 8751 us
+I (20519) Robo: laco: media 4059 us, maximo 8702 us
+I (21521) Robo: laco: media 4114 us, maximo 8714 us
+I (22519) Robo: laco: media 4126 us, maximo 8814 us
+I (23524) Robo: laco: media 4110 us, maximo 8745 us
+I (24519) Robo: laco: media 4041 us, maximo 6318 us
+I (25519) Robo: laco: media 4094 us, maximo 8741 us
+I (26521) Robo: laco: media 4107 us, maximo 8819 us
+I (27522) Robo: laco: media 4065 us, maximo 8725 us
+I (28519) Robo: laco: media 4066 us, maximo 6330 us
+I (29521) Robo: laco: media 4111 us, maximo 8739 us
+I (30519) Robo: laco: media 4107 us, maximo 8811 us
+I (31524) Robo: laco: media 4104 us, maximo 8789 us
+I (32522) Robo: laco: media 4088 us, maximo 6326 us
+I (33519) Robo: laco: media 4066 us, maximo 8726 us
+I (34521) Robo: laco: media 4090 us, maximo 8753 us
+I (35524) Robo: laco: media 4111 us, maximo 8713 us
+I (36522) Robo: laco: media 4128 us, maximo 8711 us
+I (37519) Robo: laco: media 4103 us, maximo 8739 us
+I (38519) Robo: laco: media 4089 us, maximo 9152 us
+I (39519) Robo: laco: media 4092 us, maximo 8712 us
+I (40522) Robo: laco: media 4111 us, maximo 8750 us
+I (41519) Robo: laco: media 4065 us, maximo 8738 us
+I (42519) Robo: laco: media 4110 us, maximo 9151 us
+I (43521) Robo: laco: media 4130 us, maximo 6675 us
+I (44524) Robo: laco: media 4112 us, maximo 8746 us
+I (45519) Robo: laco: media 4084 us, maximo 8857 us
+I (46519) Robo: laco: media 4110 us, maximo 9153 us
+I (47519) Robo: laco: media 4094 us, maximo 6671 us
+I (48524) Robo: laco: media 4117 us, maximo 8750 us
+I (49521) Robo: laco: media 4052 us, maximo 8747 us
+I (49551) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (50524) Robo: laco: media 4164 us, maximo 8719 us
+I (51524) Robo: laco: media 4103 us, maximo 6334 us
+I (52524) Robo: laco: media 4085 us, maximo 8730 us
+I (53522) Robo: laco: media 4083 us, maximo 8740 us
+I (54522) Robo: laco: media 4096 us, maximo 8714 us
+I (54552) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (55525) Robo: laco: media 4380 us, maximo 7138 us
+I (56525) Robo: laco: media 4299 us, maximo 8980 us
+I (57523) Robo: laco: media 4262 us, maximo 9023 us
+W (57562) Robo: VL53 sem resposta: recuperando o I2C
+W (57563) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+W (57965) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (57965) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (57966) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (58063) Robo: oponente: ESQ a 195 mm
+I (58093) Robo: oponente: nenhum
+W (58390) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (58520) Robo: laco: media 2645 us, maximo 12981 us
+I (59520) Robo: laco: media 3844 us, maximo 6599 us
+W (59960) Robo: VL53 sem resposta: recuperando o I2C
+W (60365) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (60365) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (60366) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (60523) Robo: laco: media 2640 us, maximo 13015 us
+I (61522) Robo: laco: media 4546 us, maximo 9021 us
+I (62522) Robo: laco: media 4350 us, maximo 8987 us
+I (63522) Robo: laco: media 4093 us, maximo 9007 us
+=== sessao (setor 74, seq 75) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1524) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1524) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1525) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2522) Robo: laco: media 4091 us, maximo 7347 us
+I (3526) Robo: laco: media 4104 us, maximo 8750 us
+I (4522) Robo: laco: media 4094 us, maximo 8769 us
+I (5522) Robo: laco: media 4114 us, maximo 8759 us
+I (6524) Robo: laco: media 4112 us, maximo 6866 us
+I (7526) Robo: laco: media 4101 us, maximo 8748 us
+I (8524) Robo: laco: media 4082 us, maximo 8741 us
+I (9524) Robo: laco: media 4097 us, maximo 8703 us
+I (10519) Robo: laco: media 4111 us, maximo 8713 us
+I (11524) Robo: laco: media 4083 us, maximo 8735 us
+I (12522) Robo: laco: media 4138 us, maximo 8767 us
+I (13521) Robo: laco: media 4117 us, maximo 6284 us
+I (14519) Robo: laco: media 4130 us, maximo 8713 us
+I (15269) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (15521) Robo: laco: media 4089 us, maximo 8795 us
+I (16524) Robo: laco: media 4103 us, maximo 8706 us
+I (17519) Robo: laco: media 4061 us, maximo 6264 us
+I (18519) Robo: laco: media 4152 us, maximo 8719 us
+I (19521) Robo: laco: media 4109 us, maximo 8818 us
+I (20270) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (20523) Robo: laco: media 4178 us, maximo 8807 us
+I (21520) Robo: laco: media 4442 us, maximo 6610 us
+W (22110) Robo: VL53 sem resposta: recuperando o I2C
+W (22110) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=1
+W (22515) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=mudo
+I (22515) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+I (22520) Robo: laco: media 2654 us, maximo 8999 us
+W (22535) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+W (23060) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (23522) Robo: laco: media 4082 us, maximo 8932 us
+W (24512) Robo: VL53 sem resposta: recuperando o I2C
+I (24518) Robo: laco: media 3848 us, maximo 6645 us
+W (24915) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (24915) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (24916) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+W (25192) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (25523) Robo: laco: media 2886 us, maximo 12984 us
+I (26523) Robo: laco: media 4011 us, maximo 6586 us
+W (26912) Robo: VL53 sem resposta: recuperando o I2C
+W (27315) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (27315) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (27316) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (27522) Robo: laco: media 2807 us, maximo 12977 us
+W (27894) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (28522) Robo: laco: media 4373 us, maximo 9015 us
+W (29312) Robo: VL53 sem resposta: recuperando o I2C
+I (29518) Robo: laco: media 3318 us, maximo 6797 us
+W (29715) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (29715) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (29716) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+W (29880) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (30520) Robo: laco: media 3375 us, maximo 13002 us
+I (31520) Robo: laco: media 3900 us, maximo 6621 us
+W (31712) Robo: VL53 sem resposta: recuperando o I2C
+W (32115) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (32115) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (32116) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (32522) Robo: laco: media 2802 us, maximo 12977 us
+W (33052) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (33142) Robo: oponente: DIR a 194 mm
+I (33172) Robo: oponente: nenhum
+I (33192) Robo: oponente: DIR a 194 mm
+I (33252) Robo: oponente: nenhum
+I (33282) Robo: oponente: DIR a 168 mm
+I (33342) Robo: oponente: nenhum
+I (33522) Robo: laco: media 3601 us, maximo 7471 us
+W (34110) Robo: VL53 sem resposta: recuperando o I2C
+I (34518) Robo: laco: media 1740 us, maximo 4028 us
+I (34538) Robo: borda: FRENTE_DIR
+I (34539) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (34539) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+W (34555) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (34555) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (34556) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (34593) Robo: oponente: CENTRO a 122 mm
+I (35457) Robo: oponente: nenhum
+I (35527) Robo: laco: media 4356 us, maximo 13069 us
+I (35572) Robo: oponente: DIR a 169 mm
+I (35602) Robo: oponente: nenhum
+I (35632) Robo: oponente: DIR a 221 mm
+I (35815) Robo: oponente: nenhum
+I (35875) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (35883) Robo: borda: NENHUM
+I (35905) Robo: oponente: DIR a 196 mm
+I (35935) Robo: oponente: nenhum
+I (36224) Robo: oponente: DIR a 233 mm
+I (36523) Robo: laco: media 4346 us, maximo 9164 us
+I (36627) Robo: oponente: CENTRO_DIR a 142 mm
+I (36685) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (36843) Robo: oponente: DIR a 169 mm
+W (36880) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (36952) Robo: borda: FRENTE_ESQ
+I (36953) Robo: fuga: plano FRENTE_ESQ, repeticao 1
+I (36953) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+W (37212) Robo: VL53 sem resposta: recuperando o I2C
+I (37213) Robo: oponente: nenhum
+I (37518) Robo: laco: media 2536 us, maximo 9040 us
+W (37645) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (37645) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (37647) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (38027) Robo: oponente: DIR a 211 mm
+I (38342) Robo: oponente: nenhum
+I (38385) Robo: oponente: CENTRO a 137 mm
+I (38522) Robo: laco: media 3999 us, maximo 15449 us
+I (38745) Robo: fuga: plano FRENTE, repeticao 1
+I (38752) Robo: borda: FRENTE
+I (39457) Robo: oponente: DIR a 207 mm
+I (39485) Robo: oponente: CENTRO_DIR a 145 mm
+I (39515) Robo: oponente: DIR a 223 mm
+I (39523) Robo: laco: media 4357 us, maximo 9119 us
+I (39545) Robo: oponente: nenhum
+I (39805) Robo: oponente: DIR a 168 mm
+I (39835) Robo: oponente: nenhum
+I (39892) Robo: oponente: DIR a 174 mm
+W (40362) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (40425) Robo: oponente: CENTRO_DIR a 163 mm
+I (40455) Robo: oponente: DIR a 219 mm
+I (40485) Robo: oponente: CENTRO_DIR a 163 mm
+I (40515) Robo: oponente: DIR a 223 mm
+I (40520) Robo: laco: media 4235 us, maximo 6678 us
+I (41140) Robo: fuga: plano DIREITA, repeticao 1
+I (41155) Robo: borda: FRENTE_DIR
+I (41385) Robo: oponente: CENTRO_DIR a 126 mm
+I (41520) Robo: laco: media 3576 us, maximo 6833 us
+I (41942) Robo: oponente: CENTRO a 130 mm
+I (41975) Robo: oponente: CENTRO_DIR a 148 mm
+I (42065) Robo: oponente: DIR a 172 mm
+I (42095) Robo: oponente: CENTRO_DIR a 151 mm
+W (42154) Robo: VL53 sem resposta: recuperando o I2C
+I (42156) Robo: oponente: nenhum
+I (42518) Robo: laco: media 2405 us, maximo 7599 us
+W (42555) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (42555) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (42557) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (42572) Robo: oponente: DIR a 178 mm
+I (42650) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (42662) Robo: borda: NENHUM
+I (42777) Robo: oponente: nenhum
+I (42807) Robo: oponente: CENTRO_DIR a 144 mm
+I (42835) Robo: oponente: nenhum
+I (42877) Robo: oponente: CENTRO_DIR a 144 mm
+I (42907) Robo: oponente: CENTRO a 141 mm
+I (43042) Robo: oponente: CENTRO_DIR a 128 mm
+I (43210) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (43332) Robo: borda: FRENTE_DIR
+I (43333) Robo: fuga: plano FRENTE_DIR, repeticao 2
+I (43333) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (43523) Robo: laco: media 4378 us, maximo 15567 us
+I (44253) Robo: oponente: DIR a 195 mm
+I (44293) Robo: oponente: CENTRO_DIR a 170 mm
+I (44313) Robo: oponente: DIR a 203 mm
+I (44523) Robo: laco: media 4376 us, maximo 9035 us
+I (44915) Robo: oponente: nenhum
+I (44942) Robo: oponente: DIR a 199 mm
+I (44972) Robo: oponente: nenhum
+I (45002) Robo: oponente: DIR a 201 mm
+I (45032) Robo: oponente: nenhum
+I (45520) Robo: laco: media 4375 us, maximo 9122 us
+I (46095) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (46100) Robo: borda: NENHUM
+I (46522) Robo: laco: media 4366 us, maximo 9339 us
+I (47522) Robo: laco: media 4057 us, maximo 8967 us
+I (47536) Robo: oponente: ESQ a 154 mm
+I (47593) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (47987) Robo: oponente: nenhum
+I (47988) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (48520) Robo: laco: media 3965 us, maximo 9014 us
+I (49522) Robo: laco: media 3915 us, maximo 8984 us
+I (49875) Robo: oponente: ESQ a 87 mm
+I (49935) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (50523) Robo: laco: media 3938 us, maximo 8999 us
+I (51520) Robo: laco: media 3951 us, maximo 9023 us
+I (51565) Robo: oponente: nenhum
+I (51566) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+W (52382) Robo: VL53 sem resposta: recuperando o I2C
+W (52383) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (52518) Robo: laco: media 3596 us, maximo 8979 us
+W (52785) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (52785) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (52786) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+W (53212) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (53525) Robo: laco: media 3307 us, maximo 13022 us
+I (54525) Robo: laco: media 3826 us, maximo 6583 us
+I (54553) Robo: borda: FRENTE_ESQ
+I (54553) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (54554) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+W (54780) Robo: VL53 sem resposta: recuperando o I2C
+W (55185) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (55185) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (55186) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (55485) Robo: oponente: DIR a 300 mm
+I (55520) Robo: laco: media 2736 us, maximo 13055 us
+I (55533) Robo: oponente: CENTRO_DIR a 150 mm
+I (56523) Robo: laco: media 4381 us, maximo 9049 us
+I (56895) Robo: fuga: plano FRENTE, repeticao 0
+I (56900) Robo: borda: FRENTE
+=== sessao (setor 77, seq 78) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FE FE=0 FD=0 TE=0 TD=0 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 10 us, maximo 21 us
+I (3145) Robo: laco: media 10 us, maximo 30 us
+I (4145) Robo: laco: media 10 us, maximo 26 us
+I (5145) Robo: laco: media 10 us, maximo 28 us
+I (6145) Robo: laco: media 10 us, maximo 29 us
+I (7145) Robo: laco: media 10 us, maximo 28 us
+I (8145) Robo: laco: media 10 us, maximo 26 us
+I (9145) Robo: laco: media 10 us, maximo 30 us
+I (10145) Robo: laco: media 10 us, maximo 26 us
+I (11145) Robo: laco: media 10 us, maximo 28 us
+I (12145) Robo: laco: media 10 us, maximo 29 us
+I (13145) Robo: laco: media 10 us, maximo 28 us
+I (14145) Robo: laco: media 10 us, maximo 26 us
+I (15145) Robo: laco: media 10 us, maximo 30 us
+I (16145) Robo: laco: media 10 us, maximo 26 us
+I (17145) Robo: laco: media 10 us, maximo 28 us
+I (18145) Robo: laco: media 10 us, maximo 29 us
+I (19145) Robo: laco: media 10 us, maximo 28 us
+I (20145) Robo: laco: media 10 us, maximo 26 us
+I (21145) Robo: laco: media 10 us, maximo 30 us
+I (22145) Robo: laco: media 10 us, maximo 26 us
+I (23145) Robo: laco: media 10 us, maximo 28 us
+I (24145) Robo: laco: media 10 us, maximo 29 us
+I (25145) Robo: laco: media 10 us, maximo 28 us
+I (26145) Robo: laco: media 10 us, maximo 26 us
+I (27145) Robo: laco: media 10 us, maximo 30 us
+I (28145) Robo: laco: media 10 us, maximo 26 us
+I (29145) Robo: laco: media 10 us, maximo 28 us
+I (30145) Robo: laco: media 10 us, maximo 29 us
+I (31145) Robo: laco: media 10 us, maximo 28 us
+I (32145) Robo: laco: media 10 us, maximo 26 us
+I (33145) Robo: laco: media 10 us, maximo 30 us
+I (34145) Robo: laco: media 10 us, maximo 26 us
+I (35145) Robo: laco: media 10 us, maximo 28 us
+I (36145) Robo: laco: media 10 us, maximo 29 us
+I (37145) Robo: laco: media 10 us, maximo 28 us
+I (38145) Robo: laco: media 10 us, maximo 26 us
+I (39145) Robo: laco: media 10 us, maximo 30 us
+I (40145) Robo: laco: media 10 us, maximo 26 us
+I (41145) Robo: laco: media 10 us, maximo 28 us
+I (42145) Robo: laco: media 10 us, maximo 29 us
+I (43145) Robo: laco: media 10 us, maximo 28 us
+I (44145) Robo: laco: media 10 us, maximo 26 us
+I (45145) Robo: laco: media 10 us, maximo 30 us
+I (46145) Robo: laco: media 10 us, maximo 26 us
+I (47145) Robo: laco: media 10 us, maximo 28 us
+I (48145) Robo: laco: media 10 us, maximo 29 us
+I (49145) Robo: laco: media 10 us, maximo 28 us
+I (50145) Robo: laco: media 10 us, maximo 26 us
+I (51145) Robo: laco: media 10 us, maximo 30 us
+I (52145) Robo: laco: media 10 us, maximo 26 us
+I (53145) Robo: laco: media 10 us, maximo 28 us
+I (54145) Robo: laco: media 10 us, maximo 29 us
+I (55145) Robo: laco: media 10 us, maximo 28 us
+I (56145) Robo: laco: media 10 us, maximo 26 us
+I (57145) Robo: laco: media 10 us, maximo 30 us
+I (58145) Robo: laco: media 10 us, maximo 26 us
+I (59145) Robo: laco: media 10 us, maximo 28 us
+I (60145) Robo: laco: media 10 us, maximo 29 us
+I (61145) Robo: laco: media 10 us, maximo 28 us
+I (62145) Robo: laco: media 10 us, maximo 26 us
+I (63145) Robo: laco: media 10 us, maximo 30 us
+I (64145) Robo: laco: media 10 us, maximo 26 us
+I (65145) Robo: laco: media 10 us, maximo 28 us
+I (66145) Robo: laco: media 10 us, maximo 29 us
+I (67145) Robo: laco: media 10 us, maximo 28 us
+I (68145) Robo: laco: media 10 us, maximo 26 us
+I (69145) Robo: laco: media 10 us, maximo 30 us
+I (70145) Robo: laco: media 10 us, maximo 26 us
+I (71145) Robo: laco: media 10 us, maximo 28 us
+I (72145) Robo: laco: media 10 us, maximo 29 us
+I (73145) Robo: laco: media 10 us, maximo 28 us
+I (74145) Robo: laco: media 11 us, maximo 37 us
+I (75145) Robo: laco: media 15 us, maximo 44 us

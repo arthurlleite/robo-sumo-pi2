@@ -1,0 +1,3046 @@
+=== sessao (setor 16, seq 17) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2523) Robo: laco: media 4180 us, maximo 7340 us
+I (3525) Robo: laco: media 4096 us, maximo 8780 us
+I (4521) Robo: laco: media 4053 us, maximo 8784 us
+I (5521) Robo: laco: media 4090 us, maximo 8826 us
+I (6181) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (6521) Robo: laco: media 4122 us, maximo 6624 us
+I (7523) Robo: laco: media 4107 us, maximo 8771 us
+I (8525) Robo: laco: media 4115 us, maximo 8720 us
+I (9521) Robo: laco: media 4100 us, maximo 8733 us
+I (10521) Robo: laco: media 4114 us, maximo 8732 us
+I (11180) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (11519) Robo: laco: media 4168 us, maximo 9090 us
+I (12526) Robo: laco: media 4321 us, maximo 9016 us
+I (13524) Robo: laco: media 4349 us, maximo 8929 us
+I (14521) Robo: laco: media 4350 us, maximo 8949 us
+I (15524) Robo: laco: media 4397 us, maximo 9016 us
+I (16524) Robo: laco: media 4482 us, maximo 9025 us
+I (17524) Robo: laco: media 4450 us, maximo 9010 us
+I (18521) Robo: laco: media 4535 us, maximo 9003 us
+I (19519) Robo: laco: media 4583 us, maximo 8972 us
+I (20521) Robo: laco: media 4693 us, maximo 9084 us
+I (21524) Robo: laco: media 4694 us, maximo 9018 us
+I (22519) Robo: laco: media 4658 us, maximo 8970 us
+I (22922) Robo: oponente: ESQ a 95 mm
+I (22981) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (23521) Robo: laco: media 4479 us, maximo 9325 us
+I (23616) Robo: oponente: CENTRO_ESQ a 147 mm
+I (23646) Robo: oponente: ESQ a 148 mm
+I (23731) Robo: oponente: ESQ_E_DIR a 148 mm
+I (23876) Robo: oponente: CENTRO_ESQ a 138 mm
+I (23906) Robo: oponente: CENTRO a 147 mm
+I (23936) Robo: oponente: ESQ_E_DIR a 147 mm
+I (23966) Robo: oponente: CENTRO a 143 mm
+I (24166) Robo: borda: FRENTE_ESQ
+I (24167) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (24167) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (24526) Robo: laco: media 4334 us, maximo 9095 us
+I (24642) Robo: oponente: ESQ_E_DIR a 199 mm
+I (24661) Robo: oponente: ESQ a 208 mm
+I (25032) Robo: oponente: CENTRO_ESQ a 143 mm
+I (25044) Robo: oponente: CENTRO a 143 mm
+I (25251) Robo: oponente: CENTRO_DIR a 111 mm
+W (25291) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (25519) Robo: laco: media 4132 us, maximo 9120 us
+I (25661) Robo: borda: FRENTE
+I (25661) Robo: oponente: CENTRO a 97 mm
+I (25749) Robo: borda: FRENTE_ESQ
+W (26321) Robo: VL53 sem resposta: recuperando o I2C
+I (26323) Robo: oponente: nenhum
+I (26347) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (26357) Robo: borda: INCONSISTENTE
+I (26517) Robo: laco: media 2858 us, maximo 6478 us
+W (26724) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (26725) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (26727) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (26732) Robo: oponente: CENTRO a 176 mm
+I (27046) Robo: oponente: CENTRO_ESQ a 89 mm
+I (27234) Robo: oponente: CENTRO a 112 mm
+W (27271) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (27522) Robo: laco: media 3553 us, maximo 15393 us
+I (27831) Robo: oponente: CENTRO_DIR a 126 mm
+I (28072) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (28241) Robo: oponente: CENTRO a 117 mm
+I (28523) Robo: laco: media 3523 us, maximo 6596 us
+I (28861) Robo: oponente: CENTRO_DIR a 125 mm
+I (29522) Robo: laco: media 3537 us, maximo 6462 us
+I (29789) Robo: fuga: plano FRENTE, repeticao 0
+I (29842) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (30522) Robo: laco: media 3485 us, maximo 6447 us
+I (30569) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (30609) Robo: fuga: plano TRAS, repeticao 0
+I (30659) Robo: fuga: plano DIREITA, repeticao 0
+I (31523) Robo: laco: media 3516 us, maximo 6768 us
+I (31901) Robo: oponente: CENTRO a 111 mm
+I (32511) Robo: oponente: CENTRO_DIR a 110 mm
+I (32522) Robo: laco: media 3579 us, maximo 6477 us
+I (32541) Robo: oponente: CENTRO a 111 mm
+I (32759) Robo: fuga: plano FRENTE, repeticao 0
+I (33151) Robo: oponente: CENTRO_DIR a 113 mm
+I (33393) Robo: oponente: CENTRO a 121 mm
+I (33501) Robo: oponente: CENTRO_DIR a 115 mm
+I (33522) Robo: laco: media 3495 us, maximo 6647 us
+I (33713) Robo: oponente: CENTRO a 112 mm
+I (33851) Robo: oponente: CENTRO_DIR a 111 mm
+I (34031) Robo: oponente: CENTRO a 103 mm
+I (34061) Robo: oponente: CENTRO_DIR a 82 mm
+I (34091) Robo: oponente: CENTRO a 106 mm
+I (34151) Robo: oponente: CENTRO_DIR a 78 mm
+I (34249) Robo: fuga: plano DIREITA, repeticao 0
+I (34381) Robo: oponente: CENTRO a 102 mm
+I (34451) Robo: fuga: plano FRENTE, repeticao 0
+I (34522) Robo: laco: media 3543 us, maximo 6805 us
+I (35003) Robo: oponente: CENTRO_DIR a 114 mm
+I (35051) Robo: oponente: CENTRO a 116 mm
+I (35081) Robo: oponente: CENTRO_DIR a 120 mm
+I (35523) Robo: laco: media 3508 us, maximo 6652 us
+I (35622) Robo: oponente: DIR a 275 mm
+W (35791) Robo: VL53 sem resposta: recuperando o I2C
+I (35792) Robo: oponente: nenhum
+I (35897) Robo: fuga: plano DIREITA, repeticao 0
+W (36184) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (36184) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (36186) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (36214) Robo: oponente: DIR a 275 mm
+I (36254) Robo: oponente: CENTRO_DIR a 206 mm
+I (36354) Robo: oponente: CENTRO a 175 mm
+I (36501) Robo: oponente: CENTRO_ESQ a 128 mm
+I (36519) Robo: laco: media 2656 us, maximo 14808 us
+I (36531) Robo: oponente: CENTRO a 114 mm
+I (36561) Robo: oponente: CENTRO_ESQ a 112 mm
+I (36591) Robo: oponente: CENTRO a 112 mm
+I (36764) Robo: oponente: CENTRO_ESQ a 126 mm
+I (36772) Robo: oponente: CENTRO a 126 mm
+I (36851) Robo: oponente: CENTRO_DIR a 136 mm
+W (36891) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (36911) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (36922) Robo: borda: NENHUM
+I (37031) Robo: oponente: CENTRO a 108 mm
+I (37061) Robo: oponente: CENTRO_DIR a 108 mm
+I (37093) Robo: oponente: CENTRO a 109 mm
+I (37123) Robo: oponente: CENTRO_DIR a 109 mm
+I (37139) Robo: borda: FRENTE_DIR
+I (37140) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (37140) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (37183) Robo: oponente: CENTRO a 108 mm
+I (37213) Robo: oponente: CENTRO_DIR a 106 mm
+I (37383) Robo: oponente: CENTRO a 109 mm
+I (37519) Robo: laco: media 3829 us, maximo 9120 us
+I (37561) Robo: oponente: CENTRO_DIR a 114 mm
+I (37641) Robo: oponente: CENTRO a 116 mm
+I (37673) Robo: oponente: CENTRO_DIR a 116 mm
+I (37733) Robo: oponente: CENTRO a 113 mm
+I (37763) Robo: oponente: CENTRO_DIR a 113 mm
+I (38321) Robo: oponente: CENTRO a 195 mm
+W (38343) Robo: VL53 sem resposta: recuperando o I2C
+I (38344) Robo: oponente: nenhum
+I (38517) Robo: laco: media 2969 us, maximo 7215 us
+W (38744) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (38744) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (38745) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (38755) Robo: oponente: ESQ a 799 mm
+I (39122) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (39129) Robo: borda: NENHUM
+I (39144) Robo: oponente: nenhum
+I (39522) Robo: laco: media 3610 us, maximo 13017 us
+I (39692) Robo: oponente: ESQ a 180 mm
+I (39722) Robo: oponente: nenhum
+I (39792) Robo: oponente: ESQ a 227 mm
+I (39852) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (39923) Robo: oponente: nenhum
+I (39924) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (39954) Robo: oponente: ESQ a 249 mm
+I (40011) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (40082) Robo: oponente: nenhum
+I (40082) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (40112) Robo: oponente: ESQ a 128 mm
+I (40169) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (40519) Robo: laco: media 4342 us, maximo 8979 us
+I (40676) Robo: oponente: nenhum
+I (40677) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (40764) Robo: oponente: ESQ a 107 mm
+I (40819) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (41519) Robo: laco: media 4308 us, maximo 9320 us
+I (41614) Robo: oponente: nenhum
+I (41615) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (41674) Robo: oponente: ESQ a 404 mm
+I (41714) Robo: oponente: nenhum
+I (42522) Robo: laco: media 4330 us, maximo 8956 us
+I (43519) Robo: laco: media 4442 us, maximo 7136 us
+I (44521) Robo: laco: media 4594 us, maximo 8987 us
+I (44766) Robo: oponente: ESQ a 116 mm
+I (44821) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (44854) Robo: oponente: nenhum
+I (44854) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (44924) Robo: oponente: ESQ a 115 mm
+I (44954) Robo: oponente: nenhum
+I (45519) Robo: laco: media 4602 us, maximo 9323 us
+I (46522) Robo: laco: media 4447 us, maximo 9105 us
+I (47522) Robo: laco: media 4402 us, maximo 8944 us
+I (48521) Robo: laco: media 4381 us, maximo 8946 us
+I (48632) Robo: oponente: ESQ a 248 mm
+I (48692) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (48766) Robo: oponente: nenhum
+I (48766) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (48894) Robo: oponente: ESQ a 249 mm
+I (48952) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (48996) Robo: oponente: nenhum
+I (48997) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (49519) Robo: laco: media 4296 us, maximo 8982 us
+I (50519) Robo: laco: media 4280 us, maximo 9018 us
+I (51522) Robo: laco: media 4302 us, maximo 8999 us
+I (52519) Robo: laco: media 4296 us, maximo 8975 us
+I (53521) Robo: laco: media 4310 us, maximo 9311 us
+I (53574) Robo: oponente: ESQ a 404 mm
+I (53634) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (53676) Robo: oponente: nenhum
+I (53677) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (53736) Robo: oponente: ESQ a 422 mm
+I (53766) Robo: oponente: nenhum
+I (54519) Robo: laco: media 4322 us, maximo 8996 us
+I (54944) Robo: oponente: ESQ a 487 mm
+I (54964) Robo: oponente: nenhum
+I (55034) Robo: oponente: ESQ a 487 mm
+I (55072) Robo: oponente: nenhum
+I (55102) Robo: oponente: ESQ a 346 mm
+I (55134) Robo: oponente: nenhum
+I (55202) Robo: oponente: ESQ a 346 mm
+I (55262) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (55362) Robo: oponente: nenhum
+I (55362) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (55424) Robo: oponente: ESQ a 352 mm
+I (55481) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (55522) Robo: oponente: nenhum
+I (55522) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (55522) Robo: laco: media 4392 us, maximo 7223 us
+I (55552) Robo: oponente: ESQ a 413 mm
+I (55582) Robo: oponente: nenhum
+I (56523) Robo: laco: media 4695 us, maximo 6594 us
+I (57521) Robo: laco: media 4698 us, maximo 8977 us
+I (58521) Robo: laco: media 4694 us, maximo 9318 us
+I (59519) Robo: laco: media 4588 us, maximo 9079 us
+I (60204) Robo: oponente: ESQ a 280 mm
+I (60261) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (60519) Robo: laco: media 4411 us, maximo 8946 us
+I (61521) Robo: laco: media 4341 us, maximo 9319 us
+I (62519) Robo: laco: media 4297 us, maximo 9063 us
+I (62642) Robo: oponente: nenhum
+I (62642) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (63003) Robo: oponente: ESQ a 144 mm
+I (63064) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (63522) Robo: laco: media 4349 us, maximo 9005 us
+I (64002) Robo: oponente: nenhum
+I (64002) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (64043) Robo: oponente: ESQ a 60 mm
+I (64073) Robo: oponente: nenhum
+I (64104) Robo: oponente: ESQ a 60 mm
+I (64159) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (64232) Robo: oponente: nenhum
+I (64232) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (64304) Robo: oponente: ESQ a 221 mm
+I (64362) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (64463) Robo: oponente: nenhum
+I (64464) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (64494) Robo: oponente: ESQ a 291 mm
+I (64521) Robo: laco: media 4350 us, maximo 8979 us
+I (64551) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (64622) Robo: oponente: nenhum
+I (64622) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (65519) Robo: laco: media 4328 us, maximo 8977 us
+I (66519) Robo: laco: media 4400 us, maximo 9312 us
+I (67522) Robo: laco: media 4479 us, maximo 6834 us
+I (68524) Robo: laco: media 4512 us, maximo 8986 us
+I (69521) Robo: laco: media 4362 us, maximo 9001 us
+W (70308) Robo: VL53 sem resposta: recuperando o I2C
+W (70310) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=1
+I (70517) Robo: laco: media 3384 us, maximo 8980 us
+W (70704) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=RESPONDE (perdeu energia)
+I (70704) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (70733) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (70772) Robo: oponente: ESQ a 174 mm
+I (70832) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (70874) Robo: oponente: nenhum
+I (70874) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (70904) Robo: oponente: ESQ a 164 mm
+I (70934) Robo: oponente: nenhum
+I (70964) Robo: oponente: ESQ a 164 mm
+I (71024) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (71523) Robo: laco: media 3706 us, maximo 9627 us
+I (71583) Robo: oponente: nenhum
+I (71584) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (71622) Robo: oponente: ESQ a 201 mm
+I (71682) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (71942) Robo: oponente: nenhum
+I (71942) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (72016) Robo: oponente: ESQ a 173 mm
+I (72074) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (72306) Robo: oponente: nenhum
+I (72307) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (72464) Robo: oponente: ESQ a 280 mm
+I (72519) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (72520) Robo: laco: media 4304 us, maximo 9253 us
+I (73519) Robo: laco: media 4289 us, maximo 9326 us
+I (73604) Robo: oponente: nenhum
+I (73605) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (73634) Robo: oponente: ESQ a 474 mm
+I (73692) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (73766) Robo: oponente: nenhum
+I (73767) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (74519) Robo: laco: media 4305 us, maximo 9333 us
+I (75524) Robo: laco: media 4331 us, maximo 6842 us
+I (76522) Robo: laco: media 4304 us, maximo 9001 us
+I (77519) Robo: laco: media 4267 us, maximo 9096 us
+I (78519) Robo: laco: media 4312 us, maximo 9335 us
+I (79262) Robo: oponente: ESQ a 276 mm
+I (79322) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (79453) Robo: oponente: ESQ_E_DIR a 261 mm
+I (79522) Robo: laco: media 4339 us, maximo 6844 us
+I (79822) Robo: oponente: CENTRO a 204 mm
+I (79852) Robo: oponente: ESQ_E_DIR a 199 mm
+I (79893) Robo: oponente: CENTRO a 194 mm
+I (80214) Robo: borda: FRENTE_DIR
+I (80214) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (80214) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (80394) Robo: oponente: CENTRO_ESQ a 107 mm
+I (80439) Robo: borda: FRENTE
+I (80451) Robo: oponente: CENTRO a 86 mm
+I (80492) Robo: oponente: CENTRO_DIR a 91 mm
+I (80522) Robo: oponente: CENTRO a 64 mm
+I (80522) Robo: laco: media 4354 us, maximo 9028 us
+I (80534) Robo: oponente: CENTRO_ESQ a 64 mm
+I (80552) Robo: oponente: CENTRO a 105 mm
+I (81014) Robo: oponente: CENTRO_ESQ a 110 mm
+I (81031) Robo: oponente: CENTRO a 79 mm
+I (81061) Robo: oponente: CENTRO_ESQ a 110 mm
+I (81171) Robo: oponente: CENTRO a 112 mm
+I (81201) Robo: fuga: plano FRENTE, repeticao 0
+W (81214) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (81521) Robo: laco: media 4214 us, maximo 9044 us
+I (81741) Robo: oponente: CENTRO_DIR a 97 mm
+I (81771) Robo: oponente: CENTRO a 100 mm
+I (81901) Robo: oponente: CENTRO_DIR a 100 mm
+I (82201) Robo: oponente: CENTRO a 100 mm
+I (82231) Robo: oponente: CENTRO_DIR a 100 mm
+I (82261) Robo: oponente: CENTRO a 100 mm
+I (82311) Robo: oponente: CENTRO_DIR a 100 mm
+I (82371) Robo: oponente: CENTRO a 100 mm
+I (82401) Robo: oponente: CENTRO_DIR a 100 mm
+I (82461) Robo: oponente: CENTRO a 100 mm
+I (82479) Robo: fuga: plano DIREITA, repeticao 0
+I (82521) Robo: borda: FRENTE_DIR
+I (82521) Robo: laco: media 2885 us, maximo 6795 us
+I (82589) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (83351) Robo: oponente: CENTRO_DIR a 97 mm
+I (83519) Robo: laco: media 2671 us, maximo 4082 us
+I (84231) Robo: oponente: CENTRO a 100 mm
+I (84309) Robo: fuga: plano DIREITA, repeticao 0
+I (84519) Robo: laco: media 2747 us, maximo 4312 us
+I (84541) Robo: oponente: CENTRO_DIR a 85 mm
+I (85191) Robo: oponente: CENTRO a 100 mm
+I (85301) Robo: oponente: CENTRO_DIR a 100 mm
+I (85451) Robo: oponente: CENTRO a 100 mm
+I (85459) Robo: fuga: plano FRENTE, repeticao 0
+I (85499) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (85521) Robo: laco: media 2723 us, maximo 4257 us
+I (86171) Robo: oponente: CENTRO_DIR a 100 mm
+I (86521) Robo: laco: media 2749 us, maximo 3933 us
+I (86671) Robo: oponente: CENTRO a 100 mm
+I (86701) Robo: oponente: CENTRO_DIR a 100 mm
+I (86721) Robo: oponente: CENTRO a 100 mm
+I (87221) Robo: fuga: plano FRENTE, repeticao 0
+I (87341) Robo: oponente: CENTRO_DIR a 100 mm
+I (87481) Robo: oponente: CENTRO a 100 mm
+I (87511) Robo: oponente: CENTRO_DIR a 100 mm
+I (87519) Robo: laco: media 2694 us, maximo 4095 us
+I (87571) Robo: oponente: CENTRO a 100 mm
+I (87739) Robo: fuga: plano DIREITA, repeticao 0
+I (87871) Robo: oponente: CENTRO_DIR a 100 mm
+I (87921) Robo: oponente: CENTRO a 100 mm
+I (87981) Robo: oponente: CENTRO_DIR a 100 mm
+I (88519) Robo: laco: media 2698 us, maximo 4322 us
+I (88601) Robo: oponente: CENTRO a 100 mm
+I (88749) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (89519) Robo: laco: media 2784 us, maximo 4071 us
+I (89941) Robo: borda: INCONSISTENTE
+I (90469) Robo: fuga: plano FRENTE, repeticao 0
+I (90519) Robo: laco: media 2918 us, maximo 4293 us
+W (90671) Robo: VL53 sem resposta: recuperando o I2C
+I (90672) Robo: oponente: nenhum
+I (90997) Robo: fuga: plano ESQUERDA, repeticao 0
+W (91114) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=ok 0x29=mudo
+I (91114) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (91115) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (91120) Robo: oponente: CENTRO a 97 mm
+I (91146) Robo: oponente: CENTRO_ESQ a 97 mm
+I (91519) Robo: laco: media 2434 us, maximo 13185 us
+I (92519) Robo: laco: media 4404 us, maximo 9357 us
+I (93519) Robo: laco: media 4445 us, maximo 7205 us
+I (94522) Robo: laco: media 4440 us, maximo 9044 us
+I (95519) Robo: laco: media 4427 us, maximo 9139 us
+=== sessao (setor 21, seq 22) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2523) Robo: laco: media 4197 us, maximo 7340 us
+I (3523) Robo: laco: media 4078 us, maximo 8780 us
+I (4521) Robo: laco: media 4079 us, maximo 8753 us
+I (5523) Robo: laco: media 4127 us, maximo 8827 us
+I (6521) Robo: laco: media 4101 us, maximo 6888 us
+I (7523) Robo: laco: media 4105 us, maximo 8774 us
+I (8523) Robo: laco: media 4072 us, maximo 8707 us
+I (9521) Robo: laco: media 4128 us, maximo 8749 us
+I (10521) Robo: laco: media 4113 us, maximo 8732 us
+I (11523) Robo: laco: media 4072 us, maximo 8736 us
+I (12525) Robo: laco: media 4122 us, maximo 8736 us
+I (13521) Robo: laco: media 4060 us, maximo 8713 us
+I (14518) Robo: laco: media 4129 us, maximo 8737 us
+I (15525) Robo: laco: media 4121 us, maximo 8753 us
+I (16521) Robo: laco: media 4079 us, maximo 8774 us
+I (17518) Robo: laco: media 4077 us, maximo 6279 us
+I (18520) Robo: laco: media 4135 us, maximo 8753 us
+I (19523) Robo: laco: media 4097 us, maximo 8732 us
+I (20521) Robo: laco: media 4103 us, maximo 8791 us
+I (21518) Robo: laco: media 4061 us, maximo 6325 us
+I (22518) Robo: laco: media 4113 us, maximo 8744 us
+I (23520) Robo: laco: media 4124 us, maximo 8745 us
+I (24521) Robo: laco: media 4080 us, maximo 8711 us
+I (25518) Robo: laco: media 4111 us, maximo 6307 us
+I (26520) Robo: laco: media 4120 us, maximo 8749 us
+I (27518) Robo: laco: media 4100 us, maximo 8831 us
+I (28521) Robo: laco: media 4092 us, maximo 8744 us
+I (29518) Robo: laco: media 4096 us, maximo 6322 us
+I (30518) Robo: laco: media 4083 us, maximo 8832 us
+I (31518) Robo: laco: media 4127 us, maximo 8828 us
+I (32523) Robo: laco: media 4132 us, maximo 6888 us
+I (33518) Robo: laco: media 4077 us, maximo 6860 us
+I (34520) Robo: laco: media 4107 us, maximo 8743 us
+I (35518) Robo: laco: media 4100 us, maximo 8821 us
+I (36523) Robo: laco: media 4103 us, maximo 8726 us
+I (37520) Robo: laco: media 4080 us, maximo 8724 us
+I (38518) Robo: laco: media 4104 us, maximo 8831 us
+I (39518) Robo: laco: media 4111 us, maximo 8824 us
+I (40523) Robo: laco: media 4117 us, maximo 6631 us
+I (41518) Robo: laco: media 4086 us, maximo 8936 us
+I (42520) Robo: laco: media 4101 us, maximo 9101 us
+I (43518) Robo: laco: media 4112 us, maximo 8838 us
+I (44521) Robo: laco: media 4114 us, maximo 6892 us
+I (45520) Robo: laco: media 4072 us, maximo 8826 us
+I (46518) Robo: laco: media 4084 us, maximo 8833 us
+I (47520) Robo: laco: media 4114 us, maximo 8748 us
+I (48521) Robo: laco: media 4114 us, maximo 8744 us
+I (49520) Robo: laco: media 4092 us, maximo 8816 us
+I (50518) Robo: laco: media 4108 us, maximo 8766 us
+I (51518) Robo: laco: media 4113 us, maximo 6348 us
+I (52525) Robo: laco: media 4138 us, maximo 8755 us
+I (53518) Robo: laco: media 4044 us, maximo 8747 us
+I (54520) Robo: laco: media 4105 us, maximo 8838 us
+I (55518) Robo: laco: media 4120 us, maximo 6297 us
+I (56523) Robo: laco: media 4113 us, maximo 8745 us
+I (57521) Robo: laco: media 4069 us, maximo 8778 us
+I (58523) Robo: laco: media 4111 us, maximo 8763 us
+I (59518) Robo: laco: media 4058 us, maximo 8710 us
+I (60521) Robo: laco: media 4087 us, maximo 8739 us
+I (61523) Robo: laco: media 4106 us, maximo 8765 us
+I (62523) Robo: laco: media 4097 us, maximo 8873 us
+I (63523) Robo: laco: media 4131 us, maximo 8750 us
+I (64525) Robo: laco: media 4099 us, maximo 8773 us
+I (65523) Robo: laco: media 4076 us, maximo 8783 us
+I (66523) Robo: laco: media 4095 us, maximo 8761 us
+I (67521) Robo: laco: media 4103 us, maximo 8734 us
+I (68523) Robo: laco: media 4075 us, maximo 8773 us
+I (69523) Robo: laco: media 4075 us, maximo 8730 us
+I (70521) Robo: laco: media 4120 us, maximo 6505 us
+I (71518) Robo: laco: media 4130 us, maximo 8738 us
+I (72523) Robo: laco: media 4097 us, maximo 8757 us
+I (73521) Robo: laco: media 4083 us, maximo 8732 us
+I (74523) Robo: laco: media 4118 us, maximo 6308 us
+I (75518) Robo: laco: media 4100 us, maximo 8727 us
+I (76523) Robo: laco: media 4102 us, maximo 8776 us
+I (77518) Robo: laco: media 4076 us, maximo 8732 us
+I (78520) Robo: laco: media 4119 us, maximo 8737 us
+I (79518) Robo: laco: media 4078 us, maximo 8743 us
+I (80521) Robo: laco: media 4105 us, maximo 8777 us
+I (81518) Robo: laco: media 4063 us, maximo 6921 us
+I (82518) Robo: laco: media 4109 us, maximo 6878 us
+I (83518) Robo: laco: media 4104 us, maximo 8821 us
+I (84521) Robo: laco: media 4108 us, maximo 8823 us
+I (85518) Robo: laco: media 4080 us, maximo 8724 us
+I (86520) Robo: laco: media 4125 us, maximo 8737 us
+I (87518) Robo: laco: media 4098 us, maximo 8799 us
+I (88523) Robo: laco: media 4117 us, maximo 8809 us
+I (89518) Robo: laco: media 4059 us, maximo 6277 us
+I (90518) Robo: laco: media 4097 us, maximo 8745 us
+I (91518) Robo: laco: media 4102 us, maximo 8836 us
+I (92521) Robo: laco: media 4090 us, maximo 8819 us
+I (93520) Robo: laco: media 4108 us, maximo 6889 us
+I (94520) Robo: laco: media 4112 us, maximo 8740 us
+=== sessao (setor 23, seq 24) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2521) Robo: laco: media 4141 us, maximo 7340 us
+I (3525) Robo: laco: media 4099 us, maximo 8747 us
+I (4523) Robo: laco: media 4070 us, maximo 8776 us
+I (5523) Robo: laco: media 4108 us, maximo 8748 us
+I (6521) Robo: laco: media 4100 us, maximo 8707 us
+I (7525) Robo: laco: media 4097 us, maximo 8737 us
+I (8523) Robo: laco: media 4073 us, maximo 8773 us
+I (9523) Robo: laco: media 4115 us, maximo 6443 us
+I (10523) Robo: laco: media 4103 us, maximo 8733 us
+I (11525) Robo: laco: media 4094 us, maximo 8770 us
+I (12521) Robo: laco: media 4055 us, maximo 8778 us
+I (13523) Robo: laco: media 4134 us, maximo 6624 us
+I (14518) Robo: laco: media 4083 us, maximo 8740 us
+I (15523) Robo: laco: media 4096 us, maximo 8776 us
+I (16518) Robo: laco: media 4085 us, maximo 8734 us
+I (17518) Robo: laco: media 4097 us, maximo 8746 us
+I (18521) Robo: laco: media 4137 us, maximo 8818 us
+I (19521) Robo: laco: media 4078 us, maximo 8772 us
+I (20520) Robo: laco: media 4077 us, maximo 6917 us
+I (21518) Robo: laco: media 4115 us, maximo 8743 us
+I (22518) Robo: laco: media 4121 us, maximo 8824 us
+I (23521) Robo: laco: media 4111 us, maximo 8773 us
+I (24518) Robo: laco: media 4056 us, maximo 6875 us
+I (25518) Robo: laco: media 4108 us, maximo 8741 us
+I (26518) Robo: laco: media 4120 us, maximo 8835 us
+I (27523) Robo: laco: media 4130 us, maximo 8730 us
+I (28520) Robo: laco: media 4076 us, maximo 6350 us
+I (29518) Robo: laco: media 4088 us, maximo 8740 us
+I (30520) Robo: laco: media 4125 us, maximo 8825 us
+I (31521) Robo: laco: media 4102 us, maximo 8712 us
+I (32520) Robo: laco: media 4076 us, maximo 8726 us
+I (33518) Robo: laco: media 4083 us, maximo 8738 us
+I (34518) Robo: laco: media 4108 us, maximo 8731 us
+I (35523) Robo: laco: media 4117 us, maximo 6341 us
+I (36518) Robo: laco: media 4057 us, maximo 8706 us
+I (37520) Robo: laco: media 4103 us, maximo 8746 us
+I (38518) Robo: laco: media 4081 us, maximo 8820 us
+I (39521) Robo: laco: media 4129 us, maximo 6291 us
+I (40518) Robo: laco: media 4068 us, maximo 8747 us
+I (41518) Robo: laco: media 4104 us, maximo 9100 us
+I (42518) Robo: laco: media 4108 us, maximo 8839 us
+I (43523) Robo: laco: media 4115 us, maximo 6630 us
+I (44518) Robo: laco: media 4063 us, maximo 8874 us
+I (45518) Robo: laco: media 4100 us, maximo 9098 us
+I (46518) Robo: laco: media 4116 us, maximo 8837 us
+I (47521) Robo: laco: media 4110 us, maximo 8748 us
+I (48520) Robo: laco: media 4063 us, maximo 8743 us
+I (49518) Robo: laco: media 4108 us, maximo 8736 us
+I (50518) Robo: laco: media 4096 us, maximo 6351 us
+I (51521) Robo: laco: media 4114 us, maximo 8751 us
+I (52518) Robo: laco: media 4082 us, maximo 8737 us
+I (53518) Robo: laco: media 4104 us, maximo 9094 us
+I (54520) Robo: laco: media 4117 us, maximo 6343 us
+I (55525) Robo: laco: media 4140 us, maximo 8745 us
+I (56518) Robo: laco: media 4027 us, maximo 8737 us
+I (57520) Robo: laco: media 4131 us, maximo 8745 us
+I (58521) Robo: laco: media 4123 us, maximo 6376 us
+I (59523) Robo: laco: media 4079 us, maximo 8725 us
+I (60521) Robo: laco: media 4090 us, maximo 8712 us
+I (61523) Robo: laco: media 4114 us, maximo 8760 us
+I (62523) Robo: laco: media 4101 us, maximo 8708 us
+I (63525) Robo: laco: media 4121 us, maximo 8774 us
+I (64521) Robo: laco: media 4054 us, maximo 8748 us
+I (65521) Robo: laco: media 4110 us, maximo 8727 us
+I (66523) Robo: laco: media 4129 us, maximo 8756 us
+I (67525) Robo: laco: media 4076 us, maximo 8773 us
+I (68521) Robo: laco: media 4059 us, maximo 8739 us
+I (69523) Robo: laco: media 4132 us, maximo 6288 us
+I (70521) Robo: laco: media 4081 us, maximo 8731 us
+I (71523) Robo: laco: media 4095 us, maximo 8745 us
+I (72523) Robo: laco: media 4079 us, maximo 8736 us
+I (73518) Robo: laco: media 4092 us, maximo 8732 us
+I (74518) Robo: laco: media 4107 us, maximo 8732 us
+I (75525) Robo: laco: media 4119 us, maximo 8772 us
+I (76523) Robo: laco: media 4077 us, maximo 8723 us
+I (77518) Robo: laco: media 4096 us, maximo 8738 us
+I (78518) Robo: laco: media 4096 us, maximo 8822 us
+I (79521) Robo: laco: media 4127 us, maximo 8772 us
+I (80520) Robo: laco: media 4079 us, maximo 6288 us
+I (81518) Robo: laco: media 4113 us, maximo 8745 us
+I (82518) Robo: laco: media 4078 us, maximo 8820 us
+I (83521) Robo: laco: media 4091 us, maximo 8777 us
+I (84523) Robo: laco: media 4127 us, maximo 6293 us
+I (85518) Robo: laco: media 4108 us, maximo 8740 us
+I (86518) Robo: laco: media 4103 us, maximo 8757 us
+I (87521) Robo: laco: media 4108 us, maximo 8736 us
+I (88518) Robo: laco: media 4079 us, maximo 6888 us
+I (89520) Robo: laco: media 4100 us, maximo 8833 us
+I (90518) Robo: laco: media 4094 us, maximo 8800 us
+I (91521) Robo: laco: media 4113 us, maximo 8731 us
+I (92518) Robo: laco: media 4119 us, maximo 8741 us
+I (93518) Robo: laco: media 4100 us, maximo 8748 us
+I (94518) Robo: laco: media 4107 us, maximo 8842 us
+I (95523) Robo: laco: media 4132 us, maximo 8731 us
+I (96520) Robo: laco: media 4074 us, maximo 8706 us
+I (97520) Robo: laco: media 4102 us, maximo 8842 us
+I (98520) Robo: laco: media 4084 us, maximo 8829 us
+I (99521) Robo: laco: media 4106 us, maximo 6320 us
+I (100520) Robo: laco: media 4069 us, maximo 8729 us
+I (101518) Robo: laco: media 4103 us, maximo 8844 us
+I (102521) Robo: laco: media 4130 us, maximo 8842 us
+I (103523) Robo: laco: media 4127 us, maximo 6866 us
+I (104518) Robo: laco: media 4064 us, maximo 8951 us
+I (105518) Robo: laco: media 4102 us, maximo 8743 us
+I (106521) Robo: laco: media 4115 us, maximo 8746 us
+I (107521) Robo: laco: media 4132 us, maximo 8743 us
+I (108518) Robo: laco: media 4079 us, maximo 8740 us
+I (109518) Robo: laco: media 4104 us, maximo 9095 us
+I (110520) Robo: laco: media 4117 us, maximo 6330 us
+I (111523) Robo: laco: media 4127 us, maximo 8744 us
+I (112518) Robo: laco: media 4053 us, maximo 8881 us
+I (113518) Robo: laco: media 4092 us, maximo 8737 us
+I (114518) Robo: laco: media 4116 us, maximo 6984 us
+I (115523) Robo: laco: media 4113 us, maximo 8745 us
+I (116520) Robo: laco: media 4048 us, maximo 8736 us
+I (117521) Robo: laco: media 4141 us, maximo 8746 us
+I (118523) Robo: laco: media 4101 us, maximo 6874 us
+I (119525) Robo: laco: media 4095 us, maximo 8768 us
+I (120518) Robo: laco: media 4028 us, maximo 8769 us
+I (121521) Robo: laco: media 4139 us, maximo 9100 us
+I (122523) Robo: laco: media 4117 us, maximo 8719 us
+I (123525) Robo: laco: media 4096 us, maximo 8773 us
+I (124521) Robo: laco: media 4059 us, maximo 8744 us
+I (125521) Robo: laco: media 4115 us, maximo 6360 us
+I (126521) Robo: laco: media 4091 us, maximo 8716 us
+I (127523) Robo: laco: media 4115 us, maximo 8771 us
+I (128291) Robo: borda: TRAS_DIR
+I (128521) Robo: laco: media 4094 us, maximo 8721 us
+I (128830) Robo: oponente: DIR a 80 mm
+I (129518) Robo: laco: media 4146 us, maximo 6949 us
+I (130295) Robo: oponente: nenhum
+I (130325) Robo: oponente: DIR a 41 mm
+I (130355) Robo: oponente: nenhum
+I (130370) Robo: oponente: DIR a 42 mm
+I (130520) Robo: laco: media 4161 us, maximo 8801 us
+I (131363) Robo: oponente: nenhum
+I (131523) Robo: laco: media 4119 us, maximo 8811 us
+I (131623) Robo: oponente: DIR a 40 mm
+I (131653) Robo: oponente: nenhum
+I (132523) Robo: laco: media 4087 us, maximo 8754 us
+I (133193) Robo: oponente: DIR a 40 mm
+I (133223) Robo: oponente: nenhum
+I (133521) Robo: laco: media 4103 us, maximo 8755 us
+I (133713) Robo: oponente: DIR a 44 mm
+I (134125) Robo: oponente: ESQ_E_DIR a 135 mm
+I (134163) Robo: oponente: DIR a 138 mm
+I (134518) Robo: laco: media 4124 us, maximo 8830 us
+I (135133) Robo: oponente: ESQ_E_DIR a 127 mm
+I (135295) Robo: oponente: ESQ a 357 mm
+I (135523) Robo: laco: media 4154 us, maximo 8827 us
+I (135851) Robo: oponente: nenhum
+I (135881) Robo: oponente: ESQ a 418 mm
+I (135941) Robo: oponente: nenhum
+I (135981) Robo: oponente: ESQ a 535 mm
+I (136433) Robo: oponente: nenhum
+I (136520) Robo: laco: media 4121 us, maximo 8831 us
+I (136663) Robo: oponente: ESQ a 430 mm
+I (136866) Robo: oponente: nenhum
+I (136891) Robo: oponente: ESQ a 605 mm
+I (136921) Robo: oponente: nenhum
+I (136951) Robo: oponente: ESQ a 520 mm
+I (136995) Robo: oponente: nenhum
+I (137023) Robo: oponente: ESQ a 529 mm
+I (137081) Robo: oponente: nenhum
+I (137123) Robo: oponente: ESQ a 489 mm
+I (137518) Robo: laco: media 4157 us, maximo 9122 us
+I (138035) Robo: oponente: nenhum
+I (138065) Robo: oponente: ESQ a 436 mm
+I (138353) Robo: oponente: nenhum
+I (138385) Robo: oponente: ESQ a 583 mm
+I (138518) Robo: laco: media 4135 us, maximo 8865 us
+I (138613) Robo: oponente: nenhum
+I (138643) Robo: oponente: ESQ a 444 mm
+I (138775) Robo: oponente: nenhum
+I (138811) Robo: oponente: ESQ a 539 mm
+I (138873) Robo: oponente: nenhum
+I (138903) Robo: oponente: ESQ a 524 mm
+I (139035) Robo: oponente: nenhum
+I (139071) Robo: oponente: ESQ a 496 mm
+I (139163) Robo: oponente: nenhum
+I (139201) Robo: oponente: ESQ a 514 mm
+I (139521) Robo: laco: media 4152 us, maximo 8790 us
+I (139913) Robo: oponente: nenhum
+I (139943) Robo: oponente: ESQ a 574 mm
+I (140143) Robo: oponente: nenhum
+I (140173) Robo: oponente: ESQ a 529 mm
+I (140331) Robo: oponente: nenhum
+I (140373) Robo: oponente: ESQ a 474 mm
+I (140433) Robo: oponente: nenhum
+I (140463) Robo: oponente: ESQ a 543 mm
+I (140520) Robo: laco: media 4150 us, maximo 6503 us
+I (140631) Robo: oponente: nenhum
+I (140661) Robo: oponente: ESQ a 427 mm
+I (140691) Robo: oponente: nenhum
+I (140735) Robo: oponente: ESQ a 417 mm
+I (140863) Robo: oponente: nenhum
+I (140921) Robo: oponente: ESQ a 502 mm
+I (141255) Robo: oponente: nenhum
+I (141285) Robo: oponente: ESQ a 550 mm
+I (141515) Robo: oponente: nenhum
+I (141519) Robo: laco: media 4151 us, maximo 8825 us
+I (141575) Robo: oponente: ESQ a 503 mm
+I (142033) Robo: oponente: nenhum
+I (142063) Robo: oponente: ESQ a 444 mm
+I (142195) Robo: oponente: nenhum
+I (142225) Robo: oponente: ESQ a 538 mm
+I (142353) Robo: oponente: nenhum
+I (142383) Robo: oponente: ESQ a 493 mm
+I (142518) Robo: laco: media 4139 us, maximo 8813 us
+I (142775) Robo: oponente: nenhum
+I (142811) Robo: oponente: ESQ a 533 mm
+I (142903) Robo: oponente: nenhum
+I (142941) Robo: oponente: ESQ a 613 mm
+I (143101) Robo: oponente: nenhum
+I (143131) Robo: oponente: ESQ a 497 mm
+I (143333) Robo: oponente: nenhum
+I (143391) Robo: oponente: ESQ a 582 mm
+I (143491) Robo: oponente: nenhum
+I (143521) Robo: oponente: ESQ a 526 mm
+I (143521) Robo: laco: media 4151 us, maximo 8786 us
+I (143721) Robo: oponente: nenhum
+I (143751) Robo: oponente: ESQ a 477 mm
+I (143853) Robo: oponente: nenhum
+I (143883) Robo: oponente: ESQ a 450 mm
+I (143943) Robo: oponente: nenhum
+I (143981) Robo: oponente: ESQ a 517 mm
+I (144111) Robo: oponente: nenhum
+I (144143) Robo: oponente: ESQ a 463 mm
+I (144243) Robo: oponente: nenhum
+I (144271) Robo: oponente: ESQ a 498 mm
+I (144371) Robo: oponente: nenhum
+I (144401) Robo: oponente: ESQ a 555 mm
+I (144518) Robo: laco: media 4140 us, maximo 6608 us
+I (144661) Robo: oponente: nenhum
+I (144691) Robo: oponente: ESQ a 547 mm
+I (144765) Robo: oponente: nenhum
+I (144793) Robo: oponente: ESQ a 621 mm
+I (144893) Robo: oponente: nenhum
+I (144951) Robo: oponente: ESQ a 615 mm
+I (145055) Robo: oponente: nenhum
+I (145083) Robo: oponente: ESQ a 513 mm
+I (145345) Robo: oponente: nenhum
+I (145385) Robo: oponente: ESQ a 502 mm
+I (145520) Robo: laco: media 4174 us, maximo 9156 us
+I (145863) Robo: oponente: nenhum
+I (145903) Robo: oponente: ESQ a 447 mm
+I (145935) Robo: oponente: nenhum
+I (145965) Robo: oponente: ESQ a 447 mm
+I (146163) Robo: oponente: nenhum
+I (146193) Robo: oponente: ESQ a 475 mm
+I (146353) Robo: oponente: nenhum
+I (146423) Robo: oponente: ESQ a 490 mm
+I (146515) Robo: oponente: nenhum
+I (146519) Robo: laco: media 4142 us, maximo 8899 us
+I (146551) Robo: oponente: ESQ a 489 mm
+I (146581) Robo: oponente: nenhum
+I (146611) Robo: oponente: ESQ a 503 mm
+I (146643) Robo: oponente: nenhum
+I (146681) Robo: oponente: ESQ a 503 mm
+I (146741) Robo: oponente: nenhum
+I (146775) Robo: oponente: ESQ a 510 mm
+I (146871) Robo: oponente: nenhum
+I (146901) Robo: oponente: ESQ a 577 mm
+I (146941) Robo: oponente: nenhum
+I (146971) Robo: oponente: ESQ a 500 mm
+I (147103) Robo: oponente: nenhum
+I (147133) Robo: oponente: ESQ a 496 mm
+I (147521) Robo: laco: media 4164 us, maximo 8793 us
+I (147751) Robo: oponente: nenhum
+I (147781) Robo: oponente: ESQ a 501 mm
+I (147983) Robo: oponente: nenhum
+I (148013) Robo: oponente: ESQ a 534 mm
+I (148505) Robo: oponente: nenhum
+I (148518) Robo: laco: media 4124 us, maximo 8750 us
+I (148533) Robo: oponente: ESQ a 514 mm
+I (148593) Robo: oponente: nenhum
+I (148633) Robo: oponente: ESQ a 514 mm
+I (148823) Robo: oponente: nenhum
+I (148853) Robo: oponente: ESQ a 548 mm
+I (148893) Robo: oponente: nenhum
+I (148951) Robo: oponente: ESQ a 518 mm
+I (148981) Robo: oponente: nenhum
+I (149025) Robo: oponente: ESQ a 528 mm
+I (149085) Robo: oponente: nenhum
+I (149125) Robo: oponente: ESQ a 528 mm
+I (149213) Robo: oponente: nenhum
+I (149253) Robo: oponente: ESQ a 538 mm
+I (149283) Robo: oponente: nenhum
+I (149313) Robo: oponente: ESQ a 520 mm
+I (149445) Robo: oponente: nenhum
+I (149513) Robo: oponente: ESQ a 505 mm
+I (149521) Robo: laco: media 4182 us, maximo 8825 us
+I (149573) Robo: oponente: nenhum
+I (149603) Robo: oponente: ESQ a 502 mm
+I (149705) Robo: oponente: nenhum
+I (149735) Robo: oponente: ESQ a 465 mm
+I (149995) Robo: oponente: nenhum
+I (150031) Robo: oponente: ESQ a 372 mm
+I (150061) Robo: oponente: nenhum
+I (150093) Robo: oponente: ESQ a 372 mm
+I (150193) Robo: oponente: nenhum
+I (150223) Robo: oponente: ESQ a 418 mm
+I (150518) Robo: laco: media 4149 us, maximo 8817 us
+I (150553) Robo: oponente: nenhum
+I (150581) Robo: oponente: ESQ a 507 mm
+I (151001) Robo: oponente: nenhum
+I (151031) Robo: oponente: ESQ a 538 mm
+I (151423) Robo: oponente: nenhum
+I (151461) Robo: oponente: ESQ a 587 mm
+I (151491) Robo: oponente: nenhum
+I (151521) Robo: oponente: ESQ a 587 mm
+I (151521) Robo: laco: media 4152 us, maximo 6338 us
+I (151983) Robo: oponente: nenhum
+I (152043) Robo: oponente: ESQ a 569 mm
+I (152201) Robo: oponente: nenhum
+I (152273) Robo: oponente: ESQ a 396 mm
+I (152373) Robo: oponente: nenhum
+I (152401) Robo: oponente: ESQ a 534 mm
+I (152518) Robo: laco: media 4118 us, maximo 8785 us
+I (152663) Robo: oponente: nenhum
+I (152721) Robo: oponente: ESQ a 536 mm
+I (152825) Robo: oponente: nenhum
+I (152865) Robo: oponente: ESQ a 594 mm
+I (152953) Robo: oponente: nenhum
+I (152993) Robo: oponente: ESQ a 447 mm
+I (153283) Robo: oponente: nenhum
+I (153313) Robo: oponente: ESQ a 471 mm
+I (153519) Robo: laco: media 4143 us, maximo 9118 us
+I (153833) Robo: oponente: nenhum
+I (153863) Robo: oponente: ESQ a 449 mm
+I (153931) Robo: oponente: nenhum
+I (153965) Robo: oponente: ESQ a 414 mm
+I (154255) Robo: oponente: nenhum
+I (154323) Robo: oponente: ESQ a 569 mm
+I (154421) Robo: oponente: nenhum
+I (154481) Robo: oponente: ESQ a 462 mm
+I (154520) Robo: laco: media 4166 us, maximo 8881 us
+I (154741) Robo: oponente: nenhum
+I (154771) Robo: oponente: ESQ a 522 mm
+I (155291) Robo: oponente: nenhum
+I (155331) Robo: oponente: ESQ a 443 mm
+I (155421) Robo: oponente: nenhum
+I (155463) Robo: oponente: ESQ a 447 mm
+I (155523) Robo: laco: media 4148 us, maximo 6600 us
+I (155985) Robo: oponente: nenhum
+I (156013) Robo: oponente: ESQ a 520 mm
+I (156113) Robo: oponente: nenhum
+I (156141) Robo: oponente: ESQ a 564 mm
+I (156373) Robo: oponente: nenhum
+I (156403) Robo: oponente: ESQ a 506 mm
+I (156518) Robo: laco: media 4130 us, maximo 8791 us
+I (156565) Robo: oponente: nenhum
+I (156591) Robo: oponente: ESQ a 609 mm
+I (156635) Robo: oponente: nenhum
+I (156665) Robo: oponente: ESQ a 472 mm
+I (156853) Robo: oponente: nenhum
+I (156895) Robo: oponente: ESQ a 547 mm
+I (157083) Robo: oponente: nenhum
+I (157123) Robo: oponente: ESQ a 423 mm
+I (157518) Robo: laco: media 4139 us, maximo 9078 us
+I (157641) Robo: oponente: nenhum
+I (157671) Robo: oponente: ESQ a 552 mm
+I (157705) Robo: oponente: nenhum
+I (157735) Robo: oponente: ESQ a 610 mm
+I (157933) Robo: oponente: nenhum
+I (157995) Robo: oponente: ESQ a 435 mm
+I (158061) Robo: oponente: nenhum
+I (158091) Robo: oponente: ESQ a 435 mm
+I (158223) Robo: oponente: nenhum
+I (158253) Robo: oponente: ESQ a 579 mm
+I (158381) Robo: oponente: nenhum
+I (158423) Robo: oponente: ESQ a 524 mm
+I (158518) Robo: laco: media 4173 us, maximo 8795 us
+I (158641) Robo: oponente: nenhum
+I (158681) Robo: oponente: ESQ a 530 mm
+I (159031) Robo: oponente: nenhum
+I (159073) Robo: oponente: ESQ a 493 mm
+I (159521) Robo: laco: media 4146 us, maximo 6603 us
+I (159551) Robo: oponente: nenhum
+I (159593) Robo: oponente: ESQ a 462 mm
+I (159623) Robo: oponente: nenhum
+I (159653) Robo: oponente: ESQ a 462 mm
+I (159751) Robo: oponente: nenhum
+I (159781) Robo: oponente: ESQ a 559 mm
+I (160113) Robo: oponente: nenhum
+I (160145) Robo: oponente: ESQ a 436 mm
+I (160275) Robo: oponente: nenhum
+I (160305) Robo: oponente: ESQ a 381 mm
+I (160373) Robo: oponente: nenhum
+I (160403) Robo: oponente: ESQ a 482 mm
+I (160518) Robo: laco: media 4134 us, maximo 8787 us
+I (160633) Robo: oponente: nenhum
+I (160663) Robo: oponente: ESQ a 567 mm
+I (160951) Robo: oponente: nenhum
+I (160993) Robo: oponente: ESQ a 549 mm
+I (161121) Robo: oponente: nenhum
+I (161153) Robo: oponente: ESQ a 491 mm
+I (161315) Robo: oponente: nenhum
+I (161345) Robo: oponente: ESQ a 497 mm
+I (161411) Robo: oponente: nenhum
+I (161445) Robo: oponente: ESQ a 497 mm
+I (161520) Robo: laco: media 4167 us, maximo 9122 us
+I (161571) Robo: oponente: nenhum
+I (161603) Robo: oponente: ESQ a 541 mm
+I (161735) Robo: oponente: nenhum
+I (161801) Robo: oponente: ESQ a 505 mm
+I (161993) Robo: oponente: nenhum
+I (162031) Robo: oponente: ESQ a 534 mm
+I (162253) Robo: oponente: nenhum
+I (162291) Robo: oponente: ESQ a 455 mm
+I (162518) Robo: laco: media 4149 us, maximo 8754 us
+I (162681) Robo: oponente: nenhum
+I (162711) Robo: oponente: ESQ a 507 mm
+I (162843) Robo: oponente: nenhum
+I (162873) Robo: oponente: ESQ a 470 mm
+I (163103) Robo: oponente: nenhum
+I (163133) Robo: oponente: ESQ a 472 mm
+I (163201) Robo: oponente: nenhum
+I (163231) Robo: oponente: ESQ a 472 mm
+I (163363) Robo: oponente: nenhum
+I (163393) Robo: oponente: ESQ a 329 mm
+I (163521) Robo: laco: media 4164 us, maximo 6953 us
+I (163551) Robo: oponente: nenhum
+I (163595) Robo: oponente: ESQ a 538 mm
+I (163753) Robo: oponente: nenhum
+I (163781) Robo: oponente: ESQ a 597 mm
+I (163811) Robo: oponente: nenhum
+I (163853) Robo: oponente: ESQ a 511 mm
+I (164045) Robo: oponente: nenhum
+I (164083) Robo: oponente: ESQ a 494 mm
+I (164113) Robo: oponente: nenhum
+I (164173) Robo: oponente: ESQ a 494 mm
+I (164505) Robo: oponente: nenhum
+I (164518) Robo: laco: media 4128 us, maximo 8821 us
+I (164536) Robo: oponente: ESQ a 452 mm
+I (164633) Robo: oponente: nenhum
+I (164663) Robo: oponente: ESQ a 559 mm
+I (164765) Robo: oponente: nenhum
+I (164795) Robo: oponente: ESQ a 577 mm
+I (165251) Robo: oponente: nenhum
+I (165281) Robo: oponente: ESQ a 500 mm
+I (165343) Robo: oponente: nenhum
+I (165383) Robo: oponente: ESQ a 518 mm
+I (165413) Robo: oponente: nenhum
+I (165518) Robo: laco: media 4140 us, maximo 9117 us
+I (165541) Robo: oponente: ESQ a 481 mm
+I (165601) Robo: oponente: nenhum
+I (165643) Robo: oponente: ESQ a 497 mm
+I (165703) Robo: oponente: nenhum
+I (165733) Robo: oponente: ESQ a 497 mm
+I (165771) Robo: oponente: nenhum
+I (165801) Robo: oponente: ESQ a 502 mm
+I (165831) Robo: oponente: nenhum
+I (165861) Robo: oponente: ESQ a 540 mm
+I (166321) Robo: oponente: nenhum
+I (166351) Robo: oponente: ESQ a 526 mm
+I (166511) Robo: oponente: nenhum
+I (166521) Robo: laco: media 4179 us, maximo 6600 us
+I (166553) Robo: oponente: ESQ a 468 mm
+I (166681) Robo: oponente: nenhum
+I (166711) Robo: oponente: ESQ a 431 mm
+I (166813) Robo: oponente: nenhum
+I (166873) Robo: oponente: ESQ a 506 mm
+I (166971) Robo: oponente: nenhum
+I (167001) Robo: oponente: ESQ a 506 mm
+I (167204) Robo: oponente: nenhum
+I (167231) Robo: oponente: ESQ a 437 mm
+I (167261) Robo: oponente: nenhum
+I (167291) Robo: oponente: ESQ a 507 mm
+I (167521) Robo: laco: media 4163 us, maximo 8891 us
+I (167725) Robo: oponente: nenhum
+I (167755) Robo: oponente: ESQ a 525 mm
+I (168015) Robo: oponente: nenhum
+I (168045) Robo: oponente: ESQ a 544 mm
+I (168215) Robo: oponente: nenhum
+I (168245) Robo: oponente: ESQ a 502 mm
+I (168343) Robo: oponente: nenhum
+I (168373) Robo: oponente: ESQ a 467 mm
+I (168518) Robo: laco: media 4119 us, maximo 8866 us
+I (168635) Robo: oponente: nenhum
+I (168663) Robo: oponente: ESQ a 425 mm
+I (168731) Robo: oponente: nenhum
+I (168761) Robo: oponente: ESQ a 425 mm
+I (168823) Robo: oponente: nenhum
+I (168893) Robo: oponente: ESQ a 507 mm
+I (169051) Robo: oponente: nenhum
+I (169083) Robo: oponente: ESQ a 566 mm
+I (169473) Robo: oponente: nenhum
+I (169511) Robo: oponente: ESQ a 500 mm
+I (169519) Robo: laco: media 4153 us, maximo 9121 us
+I (169671) Robo: oponente: nenhum
+I (169703) Robo: oponente: ESQ a 419 mm
+I (169991) Robo: oponente: nenhum
+I (170033) Robo: oponente: ESQ a 446 mm
+I (170161) Robo: oponente: nenhum
+I (170191) Robo: oponente: ESQ a 487 mm
+I (170518) Robo: laco: media 4154 us, maximo 6600 us
+I (170551) Robo: oponente: nenhum
+I (170581) Robo: oponente: ESQ a 526 mm
+I (170611) Robo: oponente: nenhum
+I (170641) Robo: oponente: ESQ a 482 mm
+I (170945) Robo: oponente: nenhum
+I (170971) Robo: oponente: ESQ a 494 mm
+I (171033) Robo: oponente: nenhum
+I (171075) Robo: oponente: ESQ a 425 mm
+I (171103) Robo: oponente: nenhum
+I (171203) Robo: oponente: ESQ a 425 mm
+I (171233) Robo: oponente: nenhum
+I (171261) Robo: oponente: ESQ a 441 mm
+I (171335) Robo: oponente: nenhum
+I (171365) Robo: oponente: ESQ a 506 mm
+I (171521) Robo: laco: media 4186 us, maximo 8788 us
+I (172013) Robo: oponente: nenhum
+I (172043) Robo: oponente: ESQ a 491 mm
+I (172518) Robo: laco: media 4105 us, maximo 8821 us
+I (172795) Robo: oponente: nenhum
+I (172921) Robo: oponente: ESQ a 544 mm
+I (173151) Robo: oponente: nenhum
+I (173211) Robo: oponente: ESQ a 572 mm
+I (173313) Robo: oponente: nenhum
+I (173343) Robo: oponente: ESQ a 487 mm
+I (173441) Robo: oponente: nenhum
+I (173471) Robo: oponente: ESQ a 554 mm
+I (173511) Robo: oponente: nenhum
+I (173521) Robo: laco: media 4167 us, maximo 9124 us
+I (173541) Robo: oponente: ESQ a 564 mm
+I (173571) Robo: oponente: nenhum
+I (173643) Robo: oponente: ESQ a 564 mm
+I (173701) Robo: oponente: nenhum
+I (173731) Robo: oponente: ESQ a 501 mm
+I (174121) Robo: oponente: nenhum
+I (174163) Robo: oponente: ESQ a 462 mm
+I (174351) Robo: oponente: nenhum
+I (174381) Robo: oponente: ESQ a 501 mm
+I (174453) Robo: oponente: nenhum
+I (174483) Robo: oponente: ESQ a 501 mm
+I (174518) Robo: laco: media 4161 us, maximo 6716 us
+I (175031) Robo: oponente: nenhum
+I (175105) Robo: oponente: ESQ a 399 mm
+I (175133) Robo: oponente: nenhum
+I (175163) Robo: oponente: ESQ a 399 mm
+I (175523) Robo: laco: media 4162 us, maximo 9102 us
+I (175595) Robo: oponente: nenhum
+I (175625) Robo: oponente: ESQ a 533 mm
+I (175753) Robo: oponente: nenhum
+I (175783) Robo: oponente: ESQ a 509 mm
+I (175813) Robo: oponente: nenhum
+I (175855) Robo: oponente: ESQ a 532 mm
+I (176015) Robo: oponente: nenhum
+I (176045) Robo: oponente: ESQ a 481 mm
+I (176245) Robo: oponente: nenhum
+I (176275) Robo: oponente: ESQ a 474 mm
+I (176341) Robo: oponente: nenhum
+I (176371) Robo: oponente: ESQ a 439 mm
+I (176518) Robo: laco: media 4098 us, maximo 8824 us
+I (177471) Robo: oponente: nenhum
+I (177511) Robo: oponente: ESQ a 540 mm
+I (177519) Robo: laco: media 4145 us, maximo 9084 us
+I (177603) Robo: oponente: nenhum
+I (177643) Robo: oponente: ESQ a 595 mm
+I (177703) Robo: oponente: nenhum
+I (177733) Robo: oponente: ESQ a 417 mm
+I (178321) Robo: oponente: nenhum
+I (178351) Robo: oponente: ESQ a 495 mm
+I (178451) Robo: oponente: nenhum
+I (178481) Robo: oponente: ESQ a 528 mm
+I (178523) Robo: laco: media 4189 us, maximo 6907 us
+I (178771) Robo: oponente: nenhum
+I (178815) Robo: oponente: ESQ a 610 mm
+I (178903) Robo: oponente: nenhum
+I (178973) Robo: oponente: ESQ a 440 mm
+I (179523) Robo: laco: media 4138 us, maximo 8820 us
+I (179553) Robo: oponente: nenhum
+I (179593) Robo: oponente: ESQ a 470 mm
+I (179685) Robo: oponente: nenhum
+I (179725) Robo: oponente: ESQ a 558 mm
+I (179785) Robo: oponente: nenhum
+I (179821) Robo: oponente: ESQ a 484 mm
+I (179913) Robo: oponente: nenhum
+I (179953) Robo: oponente: ESQ a 477 mm
+I (180145) Robo: oponente: nenhum
+I (180175) Robo: oponente: ESQ a 501 mm
+I (180241) Robo: oponente: nenhum
+I (180273) Robo: oponente: ESQ a 498 mm
+I (180471) Robo: oponente: nenhum
+I (180523) Robo: laco: media 4145 us, maximo 8816 us
+I (180531) Robo: oponente: ESQ a 486 mm
+I (180663) Robo: oponente: nenhum
+I (180695) Robo: oponente: ESQ a 441 mm
+I (180761) Robo: oponente: nenhum
+I (180791) Robo: oponente: ESQ a 532 mm
+I (180891) Robo: oponente: nenhum
+I (180921) Robo: oponente: ESQ a 482 mm
+I (181313) Robo: oponente: nenhum
+I (181343) Robo: oponente: ESQ a 514 mm
+I (181441) Robo: oponente: nenhum
+I (181471) Robo: oponente: ESQ a 536 mm
+I (181521) Robo: laco: media 4163 us, maximo 8787 us
+I (181731) Robo: oponente: nenhum
+I (181803) Robo: oponente: ESQ a 585 mm
+I (181961) Robo: oponente: nenhum
+I (181991) Robo: oponente: ESQ a 439 mm
+I (182091) Robo: oponente: nenhum
+I (182121) Robo: oponente: ESQ a 550 mm
+I (182351) Robo: oponente: nenhum
+I (182381) Robo: oponente: ESQ a 542 mm
+I (182521) Robo: laco: media 4158 us, maximo 8802 us
+I (182583) Robo: oponente: nenhum
+I (182611) Robo: oponente: ESQ a 540 mm
+I (182743) Robo: oponente: nenhum
+I (182773) Robo: oponente: ESQ a 483 mm
+I (182843) Robo: oponente: nenhum
+I (182873) Robo: oponente: ESQ a 478 mm
+I (183073) Robo: oponente: nenhum
+I (183133) Robo: oponente: ESQ a 434 mm
+I (183261) Robo: oponente: nenhum
+I (183335) Robo: oponente: ESQ a 579 mm
+I (183423) Robo: oponente: nenhum
+I (183463) Robo: oponente: ESQ a 453 mm
+I (183523) Robo: laco: media 4151 us, maximo 8813 us
+I (183885) Robo: oponente: nenhum
+I (183915) Robo: oponente: ESQ a 537 mm
+I (183981) Robo: oponente: nenhum
+I (184013) Robo: oponente: ESQ a 479 mm
+I (184271) Robo: oponente: nenhum
+I (184303) Robo: oponente: ESQ a 464 mm
+I (184523) Robo: laco: media 4132 us, maximo 8794 us
+I (184561) Robo: oponente: nenhum
+I (184601) Robo: oponente: ESQ a 462 mm
+I (184661) Robo: oponente: nenhum
+I (184691) Robo: oponente: ESQ a 393 mm
+I (184763) Robo: oponente: nenhum
+I (184793) Robo: oponente: ESQ a 447 mm
+I (185523) Robo: laco: media 4139 us, maximo 6337 us
+I (185861) Robo: oponente: nenhum
+I (185903) Robo: oponente: ESQ a 553 mm
+I (186521) Robo: laco: media 4140 us, maximo 8785 us
+I (186581) Robo: oponente: nenhum
+I (186611) Robo: oponente: ESQ a 478 mm
+I (186901) Robo: oponente: nenhum
+I (186943) Robo: oponente: ESQ a 516 mm
+I (186975) Robo: oponente: nenhum
+I (187005) Robo: oponente: ESQ a 576 mm
+I (187233) Robo: oponente: nenhum
+I (187263) Robo: oponente: ESQ a 612 mm
+I (187523) Robo: laco: media 4150 us, maximo 8815 us
+I (187885) Robo: oponente: nenhum
+I (187953) Robo: oponente: ESQ a 530 mm
+I (188271) Robo: oponente: nenhum
+I (188301) Robo: oponente: ESQ a 436 mm
+I (188473) Robo: oponente: nenhum
+I (188503) Robo: oponente: ESQ a 421 mm
+I (188521) Robo: laco: media 4121 us, maximo 8791 us
+I (188823) Robo: oponente: nenhum
+I (188861) Robo: oponente: ESQ a 500 mm
+I (188891) Robo: oponente: nenhum
+I (188921) Robo: oponente: ESQ a 410 mm
+I (188951) Robo: oponente: nenhum
+I (188993) Robo: oponente: ESQ a 381 mm
+I (189251) Robo: oponente: nenhum
+I (189281) Robo: oponente: ESQ a 522 mm
+I (189523) Robo: laco: media 4180 us, maximo 6627 us
+I (189733) Robo: oponente: nenhum
+I (189773) Robo: oponente: ESQ a 593 mm
+I (189963) Robo: oponente: nenhum
+I (189993) Robo: oponente: ESQ a 391 mm
+I (190091) Robo: oponente: nenhum
+I (190121) Robo: oponente: ESQ a 536 mm
+I (190383) Robo: oponente: nenhum
+I (190423) Robo: oponente: ESQ a 432 mm
+I (190453) Robo: oponente: nenhum
+I (190483) Robo: oponente: ESQ a 457 mm
+I (190521) Robo: laco: media 4155 us, maximo 8879 us
+I (190585) Robo: oponente: nenhum
+I (190645) Robo: oponente: ESQ a 578 mm
+I (190715) Robo: oponente: nenhum
+I (190745) Robo: oponente: ESQ a 457 mm
+I (190843) Robo: oponente: nenhum
+I (190871) Robo: oponente: ESQ a 507 mm
+I (190903) Robo: oponente: nenhum
+I (190945) Robo: oponente: ESQ a 590 mm
+I (191265) Robo: oponente: nenhum
+I (191301) Robo: oponente: ESQ a 451 mm
+I (191331) Robo: oponente: nenhum
+I (191363) Robo: oponente: ESQ a 601 mm
+I (191433) Robo: oponente: nenhum
+I (191463) Robo: oponente: ESQ a 601 mm
+I (191525) Robo: laco: media 4174 us, maximo 8822 us
+I (191621) Robo: oponente: nenhum
+I (191653) Robo: oponente: ESQ a 437 mm
+I (191691) Robo: oponente: nenhum
+I (191721) Robo: oponente: ESQ a 598 mm
+I (191951) Robo: oponente: nenhum
+I (191981) Robo: oponente: ESQ a 508 mm
+I (192241) Robo: oponente: nenhum
+I (192271) Robo: oponente: ESQ a 487 mm
+I (192523) Robo: laco: media 4131 us, maximo 8781 us
+I (192663) Robo: oponente: nenhum
+I (192693) Robo: oponente: ESQ a 582 mm
+I (192921) Robo: oponente: nenhum
+I (192953) Robo: oponente: ESQ a 530 mm
+I (193023) Robo: oponente: nenhum
+I (193081) Robo: oponente: ESQ a 432 mm
+I (193121) Robo: oponente: nenhum
+I (193151) Robo: oponente: ESQ a 472 mm
+I (193343) Robo: oponente: nenhum
+I (193381) Robo: oponente: ESQ a 533 mm
+I (193518) Robo: laco: media 4160 us, maximo 8790 us
+I (193701) Robo: oponente: nenhum
+I (193731) Robo: oponente: ESQ a 566 mm
+I (193775) Robo: oponente: nenhum
+I (193805) Robo: oponente: ESQ a 566 mm
+I (193903) Robo: oponente: nenhum
+I (193933) Robo: oponente: ESQ a 511 mm
+I (194095) Robo: oponente: nenhum
+I (194165) Robo: oponente: ESQ a 510 mm
+I (194355) Robo: oponente: nenhum
+I (194385) Robo: oponente: ESQ a 559 mm
+I (194455) Robo: oponente: nenhum
+I (194515) Robo: oponente: ESQ a 559 mm
+I (194519) Robo: laco: media 4150 us, maximo 8814 us
+I (194715) Robo: oponente: nenhum
+I (194745) Robo: oponente: ESQ a 523 mm
+I (195525) Robo: laco: media 4146 us, maximo 8833 us
+I (196041) Robo: oponente: nenhum
+I (196083) Robo: oponente: ESQ a 576 mm
+I (196173) Robo: oponente: nenhum
+I (196241) Robo: oponente: ESQ a 557 mm
+I (196403) Robo: oponente: nenhum
+I (196433) Robo: oponente: ESQ a 466 mm
+I (196523) Robo: laco: media 4114 us, maximo 6331 us
+I (196531) Robo: oponente: nenhum
+I (196561) Robo: oponente: ESQ a 472 mm
+I (196661) Robo: oponente: nenhum
+I (196691) Robo: oponente: ESQ a 546 mm
+I (196763) Robo: oponente: nenhum
+I (196791) Robo: oponente: ESQ a 473 mm
+I (196951) Robo: oponente: nenhum
+I (196993) Robo: oponente: ESQ a 513 mm
+I (197181) Robo: oponente: nenhum
+I (197211) Robo: oponente: ESQ a 472 mm
+I (197471) Robo: oponente: nenhum
+I (197515) Robo: oponente: ESQ a 453 mm
+I (197519) Robo: laco: media 4165 us, maximo 8808 us
+I (197643) Robo: oponente: nenhum
+I (197673) Robo: oponente: ESQ a 465 mm
+I (198195) Robo: oponente: nenhum
+I (198225) Robo: oponente: ESQ a 525 mm
+I (198518) Robo: laco: media 4134 us, maximo 8830 us
+I (198583) Robo: oponente: nenhum
+I (198613) Robo: oponente: ESQ a 556 mm
+I (199071) Robo: oponente: nenhum
+I (199133) Robo: oponente: ESQ a 513 mm
+I (199163) Robo: oponente: nenhum
+I (199201) Robo: oponente: ESQ a 530 mm
+I (199333) Robo: oponente: nenhum
+I (199363) Robo: oponente: ESQ a 526 mm
+I (199431) Robo: oponente: nenhum
+I (199461) Robo: oponente: ESQ a 489 mm
+I (199521) Robo: laco: media 4153 us, maximo 8771 us
+I (199593) Robo: oponente: nenhum
+I (199653) Robo: oponente: ESQ a 426 mm
+I (199981) Robo: oponente: nenhum
+I (200011) Robo: oponente: ESQ a 442 mm
+I (200143) Robo: oponente: nenhum
+I (200173) Robo: oponente: ESQ a 474 mm
+I (200241) Robo: oponente: nenhum
+I (200271) Robo: oponente: ESQ a 474 mm
+I (200503) Robo: oponente: nenhum
+I (200518) Robo: laco: media 4134 us, maximo 6715 us
+I (200533) Robo: oponente: ESQ a 534 mm
+I (201023) Robo: oponente: nenhum
+I (201053) Robo: oponente: ESQ a 476 mm
+I (201123) Robo: oponente: nenhum
+I (201153) Robo: oponente: ESQ a 493 mm
+I (201211) Robo: oponente: nenhum
+I (201255) Robo: oponente: ESQ a 565 mm
+I (201443) Robo: oponente: nenhum
+I (201513) Robo: oponente: ESQ a 526 mm
+I (201521) Robo: laco: media 4172 us, maximo 8817 us
+I (202093) Robo: oponente: nenhum
+I (202123) Robo: oponente: ESQ a 432 mm
+I (202165) Robo: oponente: nenhum
+I (202195) Robo: oponente: ESQ a 432 mm
+I (202455) Robo: oponente: nenhum
+I (202485) Robo: oponente: ESQ a 450 mm
+I (202518) Robo: laco: media 4137 us, maximo 8897 us
+I (202745) Robo: oponente: nenhum
+I (202775) Robo: oponente: ESQ a 534 mm
+I (202811) Robo: oponente: nenhum
+I (202875) Robo: oponente: ESQ a 472 mm
+I (203001) Robo: oponente: nenhum
+I (203043) Robo: oponente: ESQ a 460 mm
+I (203103) Robo: oponente: nenhum
+I (203133) Robo: oponente: ESQ a 460 mm
+I (203171) Robo: oponente: nenhum
+I (203201) Robo: oponente: ESQ a 395 mm
+I (203303) Robo: oponente: nenhum
+I (203333) Robo: oponente: ESQ a 489 mm
+I (203461) Robo: oponente: nenhum
+I (203491) Robo: oponente: ESQ a 438 mm
+I (203521) Robo: laco: media 4161 us, maximo 8790 us
+I (203691) Robo: oponente: nenhum
+I (203751) Robo: oponente: ESQ a 489 mm
+I (203821) Robo: oponente: nenhum
+I (203881) Robo: oponente: ESQ a 498 mm
+I (204141) Robo: oponente: nenhum
+I (204171) Robo: oponente: ESQ a 568 mm
+I (204243) Robo: oponente: nenhum
+I (204273) Robo: oponente: ESQ a 502 mm
+I (204341) Robo: oponente: nenhum
+I (204371) Robo: oponente: ESQ a 502 mm
+I (204518) Robo: laco: media 4136 us, maximo 6598 us
+I (204691) Robo: oponente: nenhum
+I (204735) Robo: oponente: ESQ a 482 mm
+I (205211) Robo: oponente: nenhum
+I (205253) Robo: oponente: ESQ a 468 mm
+I (205341) Robo: oponente: nenhum
+I (205385) Robo: oponente: ESQ a 546 mm
+I (205518) Robo: laco: media 4140 us, maximo 8816 us
+I (206353) Robo: oponente: nenhum
+I (206383) Robo: oponente: ESQ a 503 mm
+I (206518) Robo: laco: media 4152 us, maximo 8905 us
+I (206583) Robo: oponente: nenhum
+I (206615) Robo: oponente: ESQ a 575 mm
+I (206651) Robo: oponente: nenhum
+I (206711) Robo: oponente: ESQ a 592 mm
+I (207073) Robo: oponente: nenhum
+I (207103) Robo: oponente: ESQ a 526 mm
+I (207201) Robo: oponente: nenhum
+I (207231) Robo: oponente: ESQ a 506 mm
+I (207331) Robo: oponente: nenhum
+I (207363) Robo: oponente: ESQ a 484 mm
+I (207521) Robo: laco: media 4148 us, maximo 8786 us
+I (207821) Robo: oponente: nenhum
+I (207851) Robo: oponente: ESQ a 495 mm
+I (208111) Robo: oponente: nenhum
+I (208141) Robo: oponente: ESQ a 447 mm
+I (208518) Robo: laco: media 4120 us, maximo 8790 us
+I (208533) Robo: oponente: nenhum
+I (208563) Robo: oponente: ESQ a 562 mm
+I (208691) Robo: oponente: nenhum
+I (208733) Robo: oponente: ESQ a 517 mm
+I (208821) Robo: oponente: nenhum
+I (208865) Robo: oponente: ESQ a 525 mm
+I (208925) Robo: oponente: nenhum
+I (208953) Robo: oponente: ESQ a 429 mm
+I (209283) Robo: oponente: nenhum
+I (209343) Robo: oponente: ESQ a 524 mm
+I (209415) Robo: oponente: nenhum
+I (209475) Robo: oponente: ESQ a 502 mm
+I (209513) Robo: oponente: nenhum
+I (209519) Robo: laco: media 4157 us, maximo 8945 us
+I (209543) Robo: oponente: ESQ a 506 mm
+I (209705) Robo: oponente: nenhum
+I (209735) Robo: oponente: ESQ a 524 mm
+I (209965) Robo: oponente: nenhum
+I (210031) Robo: oponente: ESQ a 578 mm
+I (210263) Robo: oponente: nenhum
+I (210293) Robo: oponente: ESQ a 361 mm
+I (210391) Robo: oponente: nenhum
+I (210451) Robo: oponente: ESQ a 495 mm
+I (210523) Robo: laco: media 4164 us, maximo 8818 us
+I (210613) Robo: oponente: nenhum
+I (210651) Robo: oponente: ESQ a 544 mm
+I (210941) Robo: oponente: nenhum
+I (210971) Robo: oponente: ESQ a 545 mm
+I (211041) Robo: oponente: nenhum
+I (211071) Robo: oponente: ESQ a 465 mm
+I (211433) Robo: oponente: nenhum
+I (211463) Robo: oponente: ESQ a 612 mm
+I (211493) Robo: oponente: nenhum
+I (211521) Robo: oponente: ESQ a 534 mm
+I (211521) Robo: laco: media 4149 us, maximo 6593 us
+I (211591) Robo: oponente: nenhum
+I (211621) Robo: oponente: ESQ a 536 mm
+I (211693) Robo: oponente: nenhum
+I (211753) Robo: oponente: ESQ a 536 mm
+I (211821) Robo: oponente: nenhum
+I (211851) Robo: oponente: ESQ a 479 mm
+I (212518) Robo: laco: media 4128 us, maximo 8789 us
+I (212821) Robo: oponente: nenhum
+I (212865) Robo: oponente: ESQ a 432 mm
+I (213385) Robo: oponente: nenhum
+I (213415) Robo: oponente: ESQ a 601 mm
+I (213445) Robo: oponente: nenhum
+I (213475) Robo: oponente: ESQ a 503 mm
+I (213518) Robo: laco: media 4139 us, maximo 8818 us
+I (213931) Robo: oponente: nenhum
+I (213963) Robo: oponente: ESQ a 503 mm
+I (214003) Robo: oponente: nenhum
+I (214033) Robo: oponente: ESQ a 505 mm
+I (214161) Robo: oponente: nenhum
+I (214191) Robo: oponente: ESQ a 462 mm
+I (214263) Robo: oponente: nenhum
+I (214293) Robo: oponente: ESQ a 592 mm
+I (214421) Robo: oponente: nenhum
+I (214451) Robo: oponente: ESQ a 491 mm
+I (214523) Robo: laco: media 4171 us, maximo 8895 us
+I (214811) Robo: oponente: nenhum
+I (214841) Robo: oponente: ESQ a 427 mm
+I (215331) Robo: oponente: nenhum
+I (215391) Robo: oponente: ESQ a 525 mm
+I (215433) Robo: oponente: nenhum
+I (215463) Robo: oponente: ESQ a 511 mm
+I (215523) Robo: laco: media 4153 us, maximo 6625 us
+I (215561) Robo: oponente: nenhum
+I (215591) Robo: oponente: ESQ a 537 mm
+I (215851) Robo: oponente: nenhum
+I (215881) Robo: oponente: ESQ a 512 mm
+I (215955) Robo: oponente: nenhum
+I (215981) Robo: oponente: ESQ a 561 mm
+I (216473) Robo: oponente: nenhum
+I (216503) Robo: oponente: ESQ a 615 mm
+I (216518) Robo: laco: media 4126 us, maximo 8795 us
+I (216561) Robo: oponente: nenhum
+I (216605) Robo: oponente: ESQ a 488 mm
+I (216695) Robo: oponente: nenhum
+I (216733) Robo: oponente: ESQ a 458 mm
+I (216793) Robo: oponente: nenhum
+I (216865) Robo: oponente: ESQ a 462 mm
+I (217023) Robo: oponente: nenhum
+I (217053) Robo: oponente: ESQ a 596 mm
+I (217185) Robo: oponente: nenhum
+I (217215) Robo: oponente: ESQ a 470 mm
+I (217351) Robo: oponente: nenhum
+I (217381) Robo: oponente: ESQ a 505 mm
+I (217513) Robo: oponente: nenhum
+I (217519) Robo: laco: media 4153 us, maximo 8818 us
+I (217545) Robo: oponente: ESQ a 438 mm
+I (217703) Robo: oponente: nenhum
+I (217743) Robo: oponente: ESQ a 477 mm
+I (218393) Robo: oponente: nenhum
+I (218421) Robo: oponente: ESQ a 549 mm
+I (218521) Robo: oponente: nenhum
+I (218521) Robo: laco: media 4139 us, maximo 8823 us
+I (218551) Robo: oponente: ESQ a 551 mm
+I (218711) Robo: oponente: nenhum
+I (218741) Robo: oponente: ESQ a 403 mm
+I (218943) Robo: oponente: nenhum
+I (218973) Robo: oponente: ESQ a 474 mm
+I (219331) Robo: oponente: nenhum
+I (219391) Robo: oponente: ESQ a 435 mm
+I (219523) Robo: oponente: nenhum
+I (219523) Robo: laco: media 4167 us, maximo 6601 us
+I (219563) Robo: oponente: ESQ a 522 mm
+I (219781) Robo: oponente: nenhum
+I (219825) Robo: oponente: ESQ a 525 mm
+I (219855) Robo: oponente: nenhum
+I (219883) Robo: oponente: ESQ a 494 mm
+I (220041) Robo: oponente: nenhum
+I (220085) Robo: oponente: ESQ a 543 mm
+I (220173) Robo: oponente: nenhum
+I (220213) Robo: oponente: ESQ a 412 mm
+I (220243) Robo: oponente: nenhum
+I (220273) Robo: oponente: ESQ a 409 mm
+I (220345) Robo: oponente: nenhum
+I (220375) Robo: oponente: ESQ a 417 mm
+I (220405) Robo: oponente: nenhum
+I (220435) Robo: oponente: ESQ a 417 mm
+I (220473) Robo: oponente: nenhum
+I (220503) Robo: oponente: ESQ a 467 mm
+I (220520) Robo: laco: media 4144 us, maximo 8815 us
+I (220605) Robo: oponente: nenhum
+I (220635) Robo: oponente: ESQ a 595 mm
+I (220733) Robo: oponente: nenhum
+I (220763) Robo: oponente: ESQ a 455 mm
+I (220823) Robo: oponente: nenhum
+I (220895) Robo: oponente: ESQ a 455 mm
+I (221153) Robo: oponente: nenhum
+I (221183) Robo: oponente: ESQ a 455 mm
+I (221443) Robo: oponente: nenhum
+I (221483) Robo: oponente: ESQ a 548 mm
+I (221518) Robo: laco: media 4151 us, maximo 8817 us
+I (221641) Robo: oponente: nenhum
+I (221701) Robo: oponente: ESQ a 617 mm
+I (221743) Robo: oponente: nenhum
+I (221773) Robo: oponente: ESQ a 617 mm
+I (221871) Robo: oponente: nenhum
+I (221901) Robo: oponente: ESQ a 496 mm
+I (222031) Robo: oponente: nenhum
+I (222061) Robo: oponente: ESQ a 442 mm
+I (222521) Robo: oponente: nenhum
+I (222521) Robo: laco: media 4149 us, maximo 8790 us
+I (222551) Robo: oponente: ESQ a 446 mm
+I (222581) Robo: oponente: nenhum
+I (222611) Robo: oponente: ESQ a 446 mm
+I (222653) Robo: oponente: nenhum
+I (222683) Robo: oponente: ESQ a 454 mm
+I (223201) Robo: oponente: nenhum
+I (223233) Robo: oponente: ESQ a 416 mm
+I (223361) Robo: oponente: nenhum
+I (223391) Robo: oponente: ESQ a 478 mm
+I (223521) Robo: laco: media 4155 us, maximo 8776 us
+I (223595) Robo: oponente: nenhum
+I (223653) Robo: oponente: ESQ a 491 mm
+I (223723) Robo: oponente: nenhum
+I (223781) Robo: oponente: ESQ a 491 mm
+I (223855) Robo: oponente: nenhum
+I (223885) Robo: oponente: ESQ a 517 mm
+I (223953) Robo: oponente: nenhum
+I (223983) Robo: oponente: ESQ a 558 mm
+I (224213) Robo: oponente: nenhum
+I (224243) Robo: oponente: ESQ a 559 mm
+I (224520) Robo: laco: media 4140 us, maximo 8813 us
+I (224534) Robo: oponente: nenhum
+I (224563) Robo: oponente: ESQ a 549 mm
+I (224603) Robo: oponente: nenhum
+I (224633) Robo: oponente: ESQ a 470 mm
+I (224825) Robo: oponente: nenhum
+I (224893) Robo: oponente: ESQ a 566 mm
+I (224963) Robo: oponente: nenhum
+I (224993) Robo: oponente: ESQ a 543 mm
+I (225091) Robo: oponente: nenhum
+I (225121) Robo: oponente: ESQ a 555 mm
+I (225151) Robo: oponente: nenhum
+I (225223) Robo: oponente: ESQ a 555 mm
+I (225518) Robo: laco: media 4150 us, maximo 8819 us
+I (225671) Robo: oponente: nenhum
+I (225701) Robo: oponente: ESQ a 434 mm
+I (226091) Robo: oponente: nenhum
+I (226133) Robo: oponente: ESQ a 596 mm
+I (226321) Robo: oponente: nenhum
+I (226351) Robo: oponente: ESQ a 560 mm
+I (226423) Robo: oponente: nenhum
+I (226453) Robo: oponente: ESQ a 554 mm
+I (226521) Robo: laco: media 4154 us, maximo 6352 us
+I (226581) Robo: oponente: nenhum
+I (226611) Robo: oponente: ESQ a 505 mm
+I (226841) Robo: oponente: nenhum
+I (226911) Robo: oponente: ESQ a 539 mm
+I (226941) Robo: oponente: nenhum
+I (227001) Robo: oponente: ESQ a 539 mm
+I (227103) Robo: oponente: nenhum
+I (227131) Robo: oponente: ESQ a 506 mm
+I (227521) Robo: laco: media 4153 us, maximo 8884 us
+I (227855) Robo: oponente: nenhum
+I (227885) Robo: oponente: ESQ a 529 mm
+I (227953) Robo: oponente: nenhum
+I (227983) Robo: oponente: ESQ a 528 mm
+I (228085) Robo: oponente: nenhum
+I (228115) Robo: oponente: ESQ a 438 mm
+I (228175) Robo: oponente: nenhum
+I (228215) Robo: oponente: ESQ a 475 mm
+I (228518) Robo: laco: media 4119 us, maximo 8820 us
+I (228733) Robo: oponente: nenhum
+I (228765) Robo: oponente: ESQ a 514 mm
+I (229053) Robo: oponente: nenhum
+I (229091) Robo: oponente: ESQ a 468 mm
+I (229441) Robo: oponente: nenhum
+I (229481) Robo: oponente: ESQ a 499 mm
+I (229520) Robo: laco: media 4167 us, maximo 9119 us
+I (229613) Robo: oponente: nenhum
+I (229643) Robo: oponente: ESQ a 540 mm
+I (229671) Robo: oponente: nenhum
+I (229741) Robo: oponente: ESQ a 540 mm
+I (229963) Robo: oponente: nenhum
+I (230001) Robo: oponente: ESQ a 505 mm
+I (230261) Robo: oponente: nenhum
+I (230291) Robo: oponente: ESQ a 457 mm
+I (230423) Robo: oponente: nenhum
+I (230453) Robo: oponente: ESQ a 523 mm
+I (230483) Robo: oponente: nenhum
+I (230521) Robo: laco: media 4161 us, maximo 6628 us
+I (230551) Robo: oponente: ESQ a 523 mm
+I (230581) Robo: oponente: nenhum
+I (230611) Robo: oponente: ESQ a 431 mm
+I (230741) Robo: oponente: nenhum
+I (230783) Robo: oponente: ESQ a 411 mm
+I (230811) Robo: oponente: nenhum
+I (230841) Robo: oponente: ESQ a 411 mm
+I (231044) Robo: oponente: nenhum
+I (231073) Robo: oponente: ESQ a 608 mm
+I (231263) Robo: oponente: nenhum
+I (231303) Robo: oponente: ESQ a 465 mm
+I (231363) Robo: oponente: nenhum
+I (231391) Robo: oponente: ESQ a 454 mm
+I (231465) Robo: oponente: nenhum
+I (231495) Robo: oponente: ESQ a 494 mm
+I (231523) Robo: laco: media 4187 us, maximo 8813 us
+I (231825) Robo: oponente: nenhum
+I (231855) Robo: oponente: ESQ a 484 mm
+I (231953) Robo: oponente: nenhum
+I (232013) Robo: oponente: ESQ a 505 mm
+I (232043) Robo: oponente: nenhum
+I (232520) Robo: laco: media 4093 us, maximo 8997 us
+I (233518) Robo: laco: media 4097 us, maximo 8734 us
+I (234523) Robo: laco: media 4154 us, maximo 8731 us
+I (235525) Robo: laco: media 4115 us, maximo 8739 us
+I (236518) Robo: laco: media 4029 us, maximo 8765 us
+I (237523) Robo: laco: media 4139 us, maximo 9103 us
+I (238521) Robo: laco: media 4074 us, maximo 8734 us
+I (239523) Robo: laco: media 4103 us, maximo 8742 us
+I (240521) Robo: laco: media 4094 us, maximo 8895 us
+I (241518) Robo: laco: media 4107 us, maximo 6619 us
+I (242525) Robo: laco: media 4136 us, maximo 8756 us
+I (243523) Robo: laco: media 4051 us, maximo 8761 us
+I (244521) Robo: laco: media 4116 us, maximo 8739 us
+I (245521) Robo: laco: media 4127 us, maximo 6618 us
+I (246525) Robo: laco: media 4125 us, maximo 8767 us
+I (247523) Robo: laco: media 4068 us, maximo 8759 us
+I (248521) Robo: laco: media 4111 us, maximo 8766 us
+I (249523) Robo: laco: media 4115 us, maximo 8722 us
+I (250525) Robo: laco: media 4075 us, maximo 8719 us
+I (251521) Robo: laco: media 4055 us, maximo 8767 us
+I (252523) Robo: laco: media 4107 us, maximo 6290 us
+I (253518) Robo: laco: media 4109 us, maximo 8731 us
+I (254523) Robo: laco: media 4102 us, maximo 8738 us
+I (255521) Robo: laco: media 4055 us, maximo 8730 us
+I (256523) Robo: laco: media 4110 us, maximo 6618 us
+I (257518) Robo: laco: media 4104 us, maximo 8741 us
+I (258523) Robo: laco: media 4095 us, maximo 8785 us
+I (259518) Robo: laco: media 4053 us, maximo 8761 us
+I (260518) Robo: laco: media 4130 us, maximo 6622 us
+I (261520) Robo: laco: media 4102 us, maximo 8741 us
+I (262521) Robo: laco: media 4078 us, maximo 8731 us
+I (263518) Robo: laco: media 4059 us, maximo 8711 us
+I (264520) Robo: laco: media 4126 us, maximo 8735 us
+I (265518) Robo: laco: media 4084 us, maximo 8739 us
+I (266521) Robo: laco: media 4082 us, maximo 8797 us
+I (267518) Robo: laco: media 4056 us, maximo 6296 us
+I (268518) Robo: laco: media 4110 us, maximo 8738 us
+I (269518) Robo: laco: media 4097 us, maximo 8862 us
+I (270523) Robo: laco: media 4109 us, maximo 8731 us
+I (271520) Robo: laco: media 4055 us, maximo 6255 us
+I (272518) Robo: laco: media 4093 us, maximo 8740 us
+I (273520) Robo: laco: media 4097 us, maximo 8850 us
+I (274521) Robo: laco: media 4086 us, maximo 8752 us
+I (275520) Robo: laco: media 4082 us, maximo 6368 us
+I (276518) Robo: laco: media 4083 us, maximo 8738 us
+I (277518) Robo: laco: media 4099 us, maximo 9092 us
+I (278521) Robo: laco: media 4110 us, maximo 8799 us
+I (279518) Robo: laco: media 4077 us, maximo 6874 us
+I (280520) Robo: laco: media 4126 us, maximo 9099 us
+I (281518) Robo: laco: media 4081 us, maximo 8852 us
+I (282521) Robo: laco: media 4096 us, maximo 6303 us
+I (283520) Robo: laco: media 4098 us, maximo 8729 us
+I (284518) Robo: laco: media 4086 us, maximo 8741 us
+I (285520) Robo: laco: media 4105 us, maximo 9095 us
+I (286521) Robo: laco: media 4095 us, maximo 6303 us
+I (287518) Robo: laco: media 4082 us, maximo 8732 us
+I (288518) Robo: laco: media 4079 us, maximo 9098 us
+I (289518) Robo: laco: media 4109 us, maximo 9096 us
+I (290523) Robo: laco: media 4111 us, maximo 6626 us
+I (291520) Robo: laco: media 4085 us, maximo 8760 us
+I (292518) Robo: laco: media 4104 us, maximo 8852 us
+I (293520) Robo: laco: media 4105 us, maximo 9095 us
+I (294521) Robo: laco: media 4096 us, maximo 8731 us
+I (295520) Robo: laco: media 4074 us, maximo 8764 us
+I (296518) Robo: laco: media 4106 us, maximo 8855 us
+I (297518) Robo: laco: media 4091 us, maximo 8731 us
+I (298525) Robo: laco: media 4138 us, maximo 8745 us
+I (299518) Robo: laco: media 4043 us, maximo 8732 us
+I (300518) Robo: laco: media 4122 us, maximo 8746 us
+I (301521) Robo: laco: media 4137 us, maximo 9087 us
+I (302523) Robo: laco: media 4108 us, maximo 8741 us
+I (303523) Robo: laco: media 4088 us, maximo 8760 us
+I (304521) Robo: laco: media 4134 us, maximo 8748 us
+I (305521) Robo: laco: media 4100 us, maximo 6378 us
+I (306523) Robo: laco: media 4078 us, maximo 8731 us
+I (307523) Robo: laco: media 4097 us, maximo 8777 us
+I (308521) Robo: laco: media 4084 us, maximo 6885 us
+I (309521) Robo: laco: media 4112 us, maximo 8742 us
+I (310523) Robo: laco: media 4103 us, maximo 8729 us
+I (311523) Robo: laco: media 4075 us, maximo 8741 us
+I (312523) Robo: laco: media 4117 us, maximo 6558 us
+I (313521) Robo: laco: media 4102 us, maximo 8742 us
+I (314525) Robo: laco: media 4103 us, maximo 8767 us
+I (315523) Robo: laco: media 4052 us, maximo 8759 us
+I (316521) Robo: laco: media 4111 us, maximo 6293 us
+I (317518) Robo: laco: media 4100 us, maximo 8728 us
+I (318523) Robo: laco: media 4095 us, maximo 8720 us
+I (319518) Robo: laco: media 4068 us, maximo 8739 us
+I (320518) Robo: laco: media 4115 us, maximo 8742 us
+I (321518) Robo: laco: media 4104 us, maximo 8754 us
+I (322523) Robo: laco: media 4107 us, maximo 8767 us
+I (323518) Robo: laco: media 4056 us, maximo 8758 us
+I (324518) Robo: laco: media 4131 us, maximo 8735 us
+=== sessao (setor 36, seq 37) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1524) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (1541) Robo: oponente: ESQ a 698 mm
+I (2523) Robo: laco: media 4123 us, maximo 7381 us
+I (3525) Robo: laco: media 4064 us, maximo 8784 us
+I (4521) Robo: laco: media 4036 us, maximo 8811 us
+I (5521) Robo: laco: media 4073 us, maximo 8808 us
+I (6521) Robo: laco: media 4074 us, maximo 6662 us
+I (7525) Robo: laco: media 4089 us, maximo 8754 us
+I (8525) Robo: laco: media 4059 us, maximo 8799 us
+I (9521) Robo: laco: media 4045 us, maximo 8717 us
+I (10518) Robo: laco: media 4076 us, maximo 8729 us
+I (11518) Robo: laco: media 4065 us, maximo 8772 us
+I (12523) Robo: laco: media 4084 us, maximo 8772 us
+I (13518) Robo: laco: media 4047 us, maximo 8810 us
+I (14518) Robo: laco: media 4079 us, maximo 6898 us
+I (15518) Robo: laco: media 4064 us, maximo 8806 us
+I (16523) Robo: laco: media 4079 us, maximo 8765 us
+I (17520) Robo: laco: media 4053 us, maximo 6281 us
+I (18518) Robo: laco: media 4077 us, maximo 8726 us
+I (19518) Robo: laco: media 4064 us, maximo 8772 us
+I (20521) Robo: laco: media 4062 us, maximo 8798 us
+I (20551) Robo: oponente: nenhum
+I (20581) Robo: oponente: ESQ a 689 mm
+I (21523) Robo: laco: media 4108 us, maximo 6285 us
+I (22520) Robo: laco: media 4039 us, maximo 8721 us
+I (22865) Robo: oponente: nenhum
+I (22895) Robo: oponente: ESQ a 700 mm
+I (23518) Robo: laco: media 4071 us, maximo 8795 us
+I (24518) Robo: laco: media 4061 us, maximo 8792 us
+I (24771) Robo: oponente: nenhum
+I (24811) Robo: oponente: ESQ a 695 mm
+I (24973) Robo: oponente: nenhum
+I (25003) Robo: oponente: ESQ a 679 mm
+I (25233) Robo: oponente: nenhum
+I (25263) Robo: oponente: ESQ a 683 mm
+I (25293) Robo: oponente: nenhum
+I (25331) Robo: oponente: ESQ a 683 mm
+I (25523) Robo: laco: media 4126 us, maximo 6604 us
+I (25781) Robo: oponente: nenhum
+I (25811) Robo: oponente: ESQ a 704 mm
+I (26520) Robo: laco: media 4049 us, maximo 8742 us
+I (27381) Robo: oponente: nenhum
+I (27413) Robo: oponente: ESQ a 697 mm
+I (27518) Robo: laco: media 4074 us, maximo 8801 us
+I (28518) Robo: laco: media 4074 us, maximo 8772 us
+I (28943) Robo: oponente: nenhum
+I (28973) Robo: oponente: ESQ a 687 mm
+I (29521) Robo: laco: media 4081 us, maximo 6662 us
+I (30518) Robo: laco: media 4038 us, maximo 8743 us
+I (31153) Robo: oponente: nenhum
+I (31183) Robo: oponente: ESQ a 685 mm
+I (31520) Robo: laco: media 4090 us, maximo 9153 us
+I (32518) Robo: laco: media 4067 us, maximo 8731 us
+I (33521) Robo: laco: media 4077 us, maximo 6308 us
+I (34518) Robo: laco: media 4047 us, maximo 8742 us
+I (35520) Robo: laco: media 4082 us, maximo 9147 us
+I (36518) Robo: laco: media 4072 us, maximo 8734 us
+I (37521) Robo: laco: media 4079 us, maximo 6905 us
+I (38518) Robo: laco: media 4041 us, maximo 8728 us
+I (39518) Robo: laco: media 4066 us, maximo 9147 us
+I (39536) Robo: oponente: nenhum
+I (39571) Robo: oponente: ESQ a 674 mm
+I (40053) Robo: oponente: nenhum
+I (40091) Robo: oponente: ESQ a 671 mm
+I (40520) Robo: laco: media 4099 us, maximo 9140 us
+I (41523) Robo: laco: media 4100 us, maximo 6931 us
+I (41653) Robo: oponente: nenhum
+I (41681) Robo: oponente: ESQ a 687 mm
+I (42523) Robo: laco: media 4072 us, maximo 8732 us
+I (43518) Robo: laco: media 4008 us, maximo 8745 us
+I (44523) Robo: laco: media 4118 us, maximo 9152 us
+I (44601) Robo: oponente: nenhum
+I (44643) Robo: oponente: ESQ a 662 mm
+I (45525) Robo: laco: media 4085 us, maximo 8751 us
+I (45873) Robo: oponente: nenhum
+I (45913) Robo: oponente: ESQ a 683 mm
+I (46463) Robo: oponente: nenhum
+I (46493) Robo: oponente: ESQ a 658 mm
+I (46523) Robo: laco: media 4074 us, maximo 8783 us
+I (47521) Robo: laco: media 4037 us, maximo 8764 us
+I (47691) Robo: oponente: nenhum
+I (47731) Robo: oponente: ESQ a 685 mm
+I (48521) Robo: laco: media 4084 us, maximo 8762 us
+I (49523) Robo: laco: media 4097 us, maximo 8734 us
+I (50135) Robo: oponente: nenhum
+I (50165) Robo: oponente: ESQ a 665 mm
+I (50525) Robo: laco: media 4064 us, maximo 8800 us
+I (51521) Robo: laco: media 4038 us, maximo 8730 us
+I (52521) Robo: laco: media 4076 us, maximo 6264 us
+I (53523) Robo: laco: media 4093 us, maximo 8772 us
+I (54525) Robo: laco: media 4057 us, maximo 8796 us
+I (54623) Robo: oponente: nenhum
+I (54653) Robo: oponente: ESQ a 690 mm
+I (55521) Robo: laco: media 4048 us, maximo 8803 us
+I (55561) Robo: oponente: nenhum
+I (55591) Robo: oponente: ESQ a 705 mm
+I (56521) Robo: laco: media 4082 us, maximo 6267 us
+I (57518) Robo: laco: media 4066 us, maximo 8773 us
+I (58525) Robo: laco: media 4082 us, maximo 8776 us
+I (59501) Robo: oponente: nenhum
+I (59518) Robo: laco: media 4051 us, maximo 8803 us
+I (59531) Robo: oponente: ESQ a 696 mm
+I (60518) Robo: laco: media 4072 us, maximo 6297 us
+I (61518) Robo: laco: media 4062 us, maximo 8797 us
+I (61873) Robo: oponente: nenhum
+I (61903) Robo: oponente: ESQ a 698 mm
+I (62523) Robo: laco: media 4088 us, maximo 8763 us
+I (63520) Robo: laco: media 4043 us, maximo 8803 us
+I (64518) Robo: laco: media 4071 us, maximo 8727 us
+I (65518) Robo: laco: media 4061 us, maximo 8817 us
+I (66521) Robo: laco: media 4060 us, maximo 8794 us
+I (67518) Robo: laco: media 4047 us, maximo 8733 us
+I (68520) Robo: laco: media 4094 us, maximo 8728 us
+I (69315) Robo: oponente: nenhum
+I (69353) Robo: oponente: ESQ a 693 mm
+I (69518) Robo: laco: media 4073 us, maximo 8735 us
+I (70521) Robo: laco: media 4062 us, maximo 8785 us
+I (71518) Robo: laco: media 4045 us, maximo 6294 us
+I (72520) Robo: laco: media 4090 us, maximo 8747 us
+I (73518) Robo: laco: media 4065 us, maximo 8800 us
+I (74521) Robo: laco: media 4068 us, maximo 8807 us
+I (75521) Robo: laco: media 4075 us, maximo 6304 us
+I (76518) Robo: laco: media 4044 us, maximo 8731 us
+I (77520) Robo: laco: media 4086 us, maximo 9158 us
+I (78223) Robo: oponente: nenhum
+I (78261) Robo: oponente: ESQ a 690 mm
+I (78521) Robo: laco: media 4073 us, maximo 8814 us
+I (79521) Robo: laco: media 4073 us, maximo 6304 us
+I (80518) Robo: laco: media 4041 us, maximo 8741 us
+I (81520) Robo: laco: media 4082 us, maximo 9164 us
+I (81995) Robo: oponente: nenhum
+I (82031) Robo: oponente: ESQ a 679 mm
+I (82518) Robo: laco: media 4077 us, maximo 8811 us
+I (83031) Robo: oponente: nenhum
+I (83073) Robo: oponente: ESQ a 681 mm
+I (83521) Robo: laco: media 4088 us, maximo 6909 us
+I (84518) Robo: laco: media 4040 us, maximo 8790 us
+I (85518) Robo: laco: media 4065 us, maximo 9147 us
+I (86520) Robo: laco: media 4089 us, maximo 8792 us
+I (87521) Robo: laco: media 4078 us, maximo 8735 us
+I (88518) Robo: laco: media 4040 us, maximo 8809 us
+I (89505) Robo: oponente: nenhum
+I (89518) Robo: laco: media 4067 us, maximo 9149 us
+I (89541) Robo: oponente: ESQ a 699 mm
+I (90121) Robo: oponente: nenhum
+I (90151) Robo: oponente: ESQ a 692 mm
+I (90520) Robo: laco: media 4100 us, maximo 8759 us
+I (91523) Robo: laco: media 4072 us, maximo 8731 us
+I (92518) Robo: laco: media 4038 us, maximo 8878 us
+I (92793) Robo: oponente: nenhum
+I (92823) Robo: oponente: ESQ a 714 mm
+I (93505) Robo: oponente: nenhum
+I (93518) Robo: laco: media 4077 us, maximo 8822 us
+I (93541) Robo: oponente: ESQ a 707 mm
+I (94518) Robo: laco: media 4076 us, maximo 6638 us
+I (95525) Robo: laco: media 4119 us, maximo 8771 us
+I (96520) Robo: laco: media 4007 us, maximo 8758 us
+I (96791) Robo: oponente: nenhum
+I (96823) Robo: oponente: ESQ a 677 mm
+I (97518) Robo: laco: media 4072 us, maximo 8807 us
+I (98521) Robo: laco: media 4102 us, maximo 9166 us
+I (99525) Robo: laco: media 4088 us, maximo 8771 us
+I (100523) Robo: laco: media 4033 us, maximo 8799 us
+I (101521) Robo: laco: media 4076 us, maximo 8870 us
+I (102521) Robo: laco: media 4077 us, maximo 6271 us
+I (103525) Robo: laco: media 4083 us, maximo 8746 us
+I (104525) Robo: laco: media 4059 us, maximo 8808 us
+I (105523) Robo: laco: media 4047 us, maximo 8737 us
+I (106521) Robo: laco: media 4075 us, maximo 6268 us
+I (106773) Robo: oponente: nenhum
+I (106803) Robo: oponente: ESQ a 694 mm
+I (107523) Robo: laco: media 4077 us, maximo 8993 us
+I (108525) Robo: laco: media 4081 us, maximo 8761 us
+I (109373) Robo: oponente: nenhum
+I (109403) Robo: oponente: ESQ a 709 mm
+I (109523) Robo: laco: media 4052 us, maximo 8726 us
+I (110521) Robo: laco: media 4069 us, maximo 6264 us
+I (111518) Robo: laco: media 4062 us, maximo 8723 us
+I (112525) Robo: laco: media 4076 us, maximo 8759 us
+I (113523) Robo: laco: media 4047 us, maximo 8731 us
+I (114518) Robo: laco: media 4073 us, maximo 8732 us
+I (115518) Robo: laco: media 4061 us, maximo 8798 us
+I (116521) Robo: laco: media 4059 us, maximo 8734 us
+I (117518) Robo: laco: media 4047 us, maximo 8737 us
+I (118520) Robo: laco: media 4096 us, maximo 8728 us
+I (119518) Robo: laco: media 4060 us, maximo 8816 us
+I (120521) Robo: laco: media 4062 us, maximo 8735 us
+I (120653) Robo: oponente: nenhum
+I (120721) Robo: oponente: ESQ a 685 mm
+I (121518) Robo: laco: media 4056 us, maximo 6298 us
+I (122520) Robo: laco: media 4095 us, maximo 8738 us
+I (123518) Robo: laco: media 4061 us, maximo 8800 us
+I (123805) Robo: oponente: nenhum
+I (123843) Robo: oponente: ESQ a 691 mm
+I (124521) Robo: laco: media 4070 us, maximo 8800 us
+I (125518) Robo: laco: media 4052 us, maximo 6313 us
+I (126215) Robo: oponente: nenhum
+I (126243) Robo: oponente: ESQ a 682 mm
+I (126518) Robo: laco: media 4082 us, maximo 8983 us
+I (127225) Robo: oponente: nenhum
+I (127255) Robo: oponente: ESQ a 699 mm
+I (127520) Robo: laco: media 4093 us, maximo 8802 us
+I (128521) Robo: laco: media 4070 us, maximo 8733 us
+I (129518) Robo: laco: media 4047 us, maximo 6300 us
+I (130518) Robo: laco: media 4068 us, maximo 9157 us
+I (131520) Robo: laco: media 4084 us, maximo 9156 us
+I (132523) Robo: laco: media 4068 us, maximo 8716 us
+I (133521) Robo: laco: media 4078 us, maximo 6289 us
+I (134518) Robo: laco: media 4040 us, maximo 8741 us
+I (135518) Robo: laco: media 4065 us, maximo 9154 us
+I (136523) Robo: laco: media 4097 us, maximo 6889 us
+I (137523) Robo: laco: media 4077 us, maximo 8741 us
+I (138518) Robo: laco: media 4038 us, maximo 8872 us
+I (139518) Robo: laco: media 4067 us, maximo 9156 us
+I (139931) Robo: oponente: nenhum
+I (139961) Robo: oponente: ESQ a 677 mm
+I (140518) Robo: laco: media 4085 us, maximo 6655 us
+I (141523) Robo: laco: media 4090 us, maximo 8735 us
+I (142518) Robo: laco: media 4039 us, maximo 8946 us
+I (143518) Robo: laco: media 4073 us, maximo 8743 us
+I (144191) Robo: oponente: nenhum
+I (144221) Robo: oponente: ESQ a 653 mm
+I (144518) Robo: laco: media 4082 us, maximo 6669 us
+I (145525) Robo: laco: media 4116 us, maximo 8773 us
+I (146520) Robo: laco: media 4006 us, maximo 8736 us
+I (147521) Robo: laco: media 4102 us, maximo 8811 us
+I (148521) Robo: laco: media 4076 us, maximo 6339 us
+I (149525) Robo: laco: media 4088 us, maximo 8772 us
+I (150523) Robo: laco: media 4033 us, maximo 8799 us
+I (151521) Robo: laco: media 4080 us, maximo 8934 us
+I (152521) Robo: laco: media 4073 us, maximo 8731 us
+I (153525) Robo: laco: media 4080 us, maximo 8772 us
+I (154523) Robo: laco: media 4036 us, maximo 8809 us
+I (155523) Robo: laco: media 4080 us, maximo 8736 us
+I (156521) Robo: laco: media 4074 us, maximo 8730 us
+I (156701) Robo: oponente: nenhum
+I (156745) Robo: oponente: ESQ a 697 mm
+I (157523) Robo: laco: media 4066 us, maximo 8773 us
+I (157843) Robo: oponente: nenhum
+I (157883) Robo: oponente: ESQ a 718 mm
+I (158523) Robo: laco: media 4067 us, maximo 8721 us
+I (159523) Robo: laco: media 4073 us, maximo 6250 us
+I (160518) Robo: laco: media 4069 us, maximo 8740 us
+I (161521) Robo: laco: media 4063 us, maximo 8736 us
+I (162521) Robo: laco: media 4065 us, maximo 8752 us
+I (163520) Robo: laco: media 4070 us, maximo 6284 us
+I (164518) Robo: laco: media 4070 us, maximo 8733 us
+I (165521) Robo: laco: media 4060 us, maximo 8809 us
+I (166521) Robo: laco: media 4071 us, maximo 8751 us
+I (167518) Robo: laco: media 4050 us, maximo 6273 us
+I (168520) Robo: laco: media 4088 us, maximo 8794 us
+I (169518) Robo: laco: media 4061 us, maximo 8816 us
+I (170521) Robo: laco: media 4067 us, maximo 8728 us
+I (171518) Robo: laco: media 4044 us, maximo 6288 us
+I (172520) Robo: laco: media 4083 us, maximo 8790 us
+I (173518) Robo: laco: media 4065 us, maximo 8798 us
+I (173813) Robo: oponente: nenhum
+I (173843) Robo: oponente: ESQ a 688 mm
+I (174521) Robo: laco: media 4076 us, maximo 6887 us
+I (175141) Robo: oponente: nenhum
+I (175171) Robo: oponente: ESQ a 691 mm
+I (175518) Robo: laco: media 4053 us, maximo 8738 us
+I (176518) Robo: laco: media 4062 us, maximo 9167 us
+I (177520) Robo: laco: media 4090 us, maximo 8811 us
+I (178521) Robo: laco: media 4074 us, maximo 8731 us
+I (179518) Robo: laco: media 4039 us, maximo 8733 us
+I (180518) Robo: laco: media 4061 us, maximo 9163 us
+I (181251) Robo: oponente: nenhum
+I (181283) Robo: oponente: ESQ a 691 mm
+I (181520) Robo: laco: media 4101 us, maximo 8813 us
+I (182523) Robo: laco: media 4075 us, maximo 6312 us
+I (183518) Robo: laco: media 4048 us, maximo 8732 us
+I (184518) Robo: laco: media 4063 us, maximo 8827 us
+I (185518) Robo: laco: media 4074 us, maximo 8730 us
+I (186523) Robo: laco: media 4094 us, maximo 6656 us
+I (187518) Robo: laco: media 4043 us, maximo 8760 us
+I (188518) Robo: laco: media 4062 us, maximo 8826 us
+I (189518) Robo: laco: media 4074 us, maximo 9147 us
+I (190523) Robo: oponente: nenhum
+I (190523) Robo: laco: media 4090 us, maximo 6655 us
+I (190553) Robo: oponente: ESQ a 676 mm
+I (191520) Robo: laco: media 4047 us, maximo 9058 us
+I (192518) Robo: laco: media 4069 us, maximo 8806 us
+I (193518) Robo: laco: media 4073 us, maximo 8733 us
+I (194525) Robo: laco: media 4116 us, maximo 8767 us
+I (195133) Robo: oponente: nenhum
+I (195175) Robo: oponente: ESQ a 674 mm
+I (195525) Robo: laco: media 4066 us, maximo 8799 us
+I (196523) Robo: laco: media 4037 us, maximo 8738 us
+I (197521) Robo: laco: media 4077 us, maximo 6430 us
+I (198323) Robo: oponente: nenhum
+I (198353) Robo: oponente: ESQ a 704 mm
+I (198523) Robo: laco: media 4076 us, maximo 8751 us
+I (199525) Robo: laco: media 4077 us, maximo 8758 us
+I (200523) Robo: laco: media 4043 us, maximo 8726 us
+I (201521) Robo: laco: media 4073 us, maximo 6268 us
+I (201641) Robo: oponente: nenhum
+I (201671) Robo: oponente: ESQ a 695 mm
+I (202523) Robo: laco: media 4079 us, maximo 8754 us
+I (203525) Robo: laco: media 4082 us, maximo 8764 us
+I (204523) Robo: laco: media 4044 us, maximo 8706 us
+I (205518) Robo: laco: media 4074 us, maximo 8734 us
+I (206518) Robo: laco: media 4066 us, maximo 8736 us
+I (207523) Robo: laco: media 4059 us, maximo 8736 us
+I (208518) Robo: laco: media 4047 us, maximo 8741 us
+I (209518) Robo: laco: media 4093 us, maximo 8728 us
+I (210518) Robo: laco: media 4057 us, maximo 8798 us
+I (211521) Robo: laco: media 4061 us, maximo 8736 us
+I (212518) Robo: laco: media 4048 us, maximo 6272 us
+I (213520) Robo: laco: media 4093 us, maximo 8734 us
+I (214518) Robo: laco: media 4062 us, maximo 8798 us
+I (214581) Robo: oponente: nenhum
+I (214613) Robo: oponente: ESQ a 711 mm
+I (215521) Robo: laco: media 4072 us, maximo 8703 us
+I (216518) Robo: laco: media 4046 us, maximo 6302 us
+I (217343) Robo: oponente: nenhum
+I (217371) Robo: oponente: ESQ a 694 mm
+I (217518) Robo: laco: media 4076 us, maximo 8745 us
+I (217995) Robo: oponente: nenhum
+I (218025) Robo: oponente: ESQ a 679 mm
+I (218518) Robo: laco: media 4092 us, maximo 8813 us
+I (219521) Robo: laco: media 4071 us, maximo 8807 us
+I (220518) Robo: laco: media 4046 us, maximo 8718 us
+I (220895) Robo: oponente: nenhum
+I (220925) Robo: oponente: ESQ a 686 mm
+I (221518) Robo: laco: media 4071 us, maximo 9157 us
+I (222520) Robo: laco: media 4090 us, maximo 8811 us
+I (223523) Robo: laco: media 4067 us, maximo 6948 us
+I (224518) Robo: laco: media 4051 us, maximo 8730 us
+I (225518) Robo: laco: media 4064 us, maximo 9154 us
+I (226518) Robo: laco: media 4065 us, maximo 9160 us
+I (227523) Robo: laco: media 4094 us, maximo 6655 us
+I (228518) Robo: laco: media 4048 us, maximo 8734 us
+I (229518) Robo: laco: media 4060 us, maximo 8825 us
+I (230518) Robo: laco: media 4073 us, maximo 9158 us
+I (230571) Robo: oponente: nenhum
+I (230613) Robo: oponente: ESQ a 712 mm
+I (231523) Robo: laco: media 4095 us, maximo 6653 us
+I (232523) Robo: laco: media 4069 us, maximo 8723 us
+I (233518) Robo: laco: media 4041 us, maximo 8874 us
+I (234518) Robo: laco: media 4074 us, maximo 9162 us
+I (235525) Robo: laco: media 4115 us, maximo 8765 us
+I (236333) Robo: oponente: nenhum
+I (236363) Robo: oponente: ESQ a 721 mm
+I (236525) Robo: laco: media 4070 us, maximo 8730 us
+I (237518) Robo: laco: media 4007 us, maximo 8735 us
+I (238518) Robo: laco: media 4075 us, maximo 8745 us
+I (239393) Robo: oponente: nenhum
+I (239421) Robo: oponente: ESQ a 731 mm
+I (239523) Robo: laco: media 4111 us, maximo 8734 us
+I (240525) Robo: laco: media 4081 us, maximo 8764 us
+I (241523) Robo: laco: media 4034 us, maximo 8736 us
+I (241791) Robo: oponente: nenhum
+I (241821) Robo: oponente: ESQ a 679 mm
+I (241840) Robo: oponente: ESQ_E_DIR a 671 mm
+I (241870) Robo: oponente: ESQ a 682 mm
+I (241900) Robo: oponente: ESQ_E_DIR a 679 mm
+I (242073) Robo: oponente: ESQ a 735 mm
+I (242103) Robo: oponente: ESQ_E_DIR a 729 mm
+I (242130) Robo: oponente: ESQ a 735 mm
+I (242160) Robo: oponente: ESQ_E_DIR a 728 mm
+I (242393) Robo: oponente: ESQ a 738 mm
+I (242420) Robo: oponente: ESQ_E_DIR a 738 mm
+I (242521) Robo: laco: media 4131 us, maximo 6906 us
+I (242543) Robo: oponente: ESQ a 745 mm
+I (242573) Robo: oponente: ESQ_E_DIR a 746 mm
+I (242701) Robo: oponente: DIR a 788 mm
+I (242803) Robo: oponente: nenhum
+I (242863) Robo: oponente: DIR a 729 mm
+I (242890) Robo: oponente: nenhum
+I (242920) Robo: oponente: DIR a 740 mm
+I (243073) Robo: oponente: nenhum
+I (243123) Robo: oponente: DIR a 688 mm
+I (243163) Robo: oponente: nenhum
+I (243521) Robo: laco: media 4102 us, maximo 8688 us
+I (244525) Robo: laco: media 4050 us, maximo 8703 us
+I (245523) Robo: laco: media 4051 us, maximo 8754 us
+I (246523) Robo: laco: media 4051 us, maximo 6304 us
+I (247521) Robo: laco: media 4040 us, maximo 8679 us
+I (248525) Robo: laco: media 4051 us, maximo 8703 us
+I (249523) Robo: laco: media 4034 us, maximo 8754 us
+I (250523) Robo: laco: media 4069 us, maximo 6415 us
+I (251518) Robo: laco: media 4062 us, maximo 8677 us
+I (252523) Robo: laco: media 4036 us, maximo 8738 us
+I (253521) Robo: laco: media 4013 us, maximo 8672 us
+I (254521) Robo: laco: media 4049 us, maximo 6661 us
+I (255518) Robo: laco: media 4065 us, maximo 8698 us
+I (255788) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (256521) Robo: laco: media 4063 us, maximo 9177 us
+I (257518) Robo: laco: media 4034 us, maximo 8760 us
+I (258518) Robo: laco: media 4054 us, maximo 8686 us
+I (259518) Robo: laco: media 4039 us, maximo 8718 us
+I (260523) Robo: laco: media 4064 us, maximo 8720 us
+I (260789) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (261519) Robo: laco: media 4247 us, maximo 8977 us
+I (262519) Robo: laco: media 4380 us, maximo 8971 us
+I (263521) Robo: laco: media 4370 us, maximo 9026 us
+I (264524) Robo: laco: media 4477 us, maximo 9146 us
+I (265519) Robo: laco: media 4469 us, maximo 9099 us
+I (266519) Robo: laco: media 4418 us, maximo 9010 us
+I (267521) Robo: laco: media 4437 us, maximo 9060 us
+I (268521) Robo: laco: media 4340 us, maximo 9144 us
+I (269522) Robo: laco: media 4353 us, maximo 9115 us
+I (270522) Robo: laco: media 4397 us, maximo 9011 us
+I (271521) Robo: laco: media 4304 us, maximo 9043 us
+I (272521) Robo: laco: media 4361 us, maximo 9034 us
+I (273519) Robo: laco: media 4369 us, maximo 9022 us
+I (273784) Robo: oponente: ESQ a 63 mm
+I (273814) Robo: oponente: nenhum
+I (274519) Robo: laco: media 4439 us, maximo 8985 us
+=== sessao (setor 41, seq 42) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1524) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2523) Robo: laco: media 4099 us, maximo 7367 us
+I (3523) Robo: laco: media 4037 us, maximo 8752 us
+I (4523) Robo: laco: media 4030 us, maximo 8735 us
+I (5521) Robo: laco: media 4051 us, maximo 8849 us
+I (6521) Robo: laco: media 4069 us, maximo 6889 us
+I (7523) Robo: laco: media 4061 us, maximo 8719 us
+I (8523) Robo: laco: media 4030 us, maximo 8670 us
+I (9521) Robo: laco: media 4048 us, maximo 6839 us
+I (10521) Robo: laco: media 4051 us, maximo 8693 us
+I (11525) Robo: laco: media 4061 us, maximo 8726 us
+I (12525) Robo: laco: media 4038 us, maximo 8745 us
+I (13521) Robo: laco: media 4018 us, maximo 6843 us
+I (14520) Robo: laco: media 4071 us, maximo 8686 us
+I (15518) Robo: laco: media 4038 us, maximo 8686 us
+I (16521) Robo: laco: media 4103 us, maximo 8727 us
+I (17518) Robo: laco: media 4044 us, maximo 6220 us
+I (18518) Robo: laco: media 4069 us, maximo 8686 us
+I (19518) Robo: laco: media 4077 us, maximo 8719 us
+I (20521) Robo: laco: media 4059 us, maximo 8687 us
+I (21518) Robo: laco: media 4050 us, maximo 6279 us
+I (22518) Robo: laco: media 4091 us, maximo 8685 us
+I (23520) Robo: laco: media 4055 us, maximo 8766 us
+I (24521) Robo: laco: media 4084 us, maximo 8774 us
+I (25518) Robo: laco: media 4036 us, maximo 6308 us
+I (26520) Robo: laco: media 4067 us, maximo 8695 us
+I (27518) Robo: laco: media 4054 us, maximo 8774 us
+I (28521) Robo: laco: media 4083 us, maximo 8761 us
+I (29520) Robo: laco: media 4056 us, maximo 6848 us
+I (30518) Robo: laco: media 4085 us, maximo 8701 us
+I (31518) Robo: laco: media 4061 us, maximo 8795 us
+I (32521) Robo: laco: media 4082 us, maximo 8759 us
+I (33320) Robo: oponente: DIR a 256 mm
+I (33331) Robo: oponente: ESQ_E_DIR a 256 mm
+I (33413) Robo: oponente: CENTRO a 264 mm
+I (33518) Robo: laco: media 4064 us, maximo 6259 us
+I (34143) Robo: oponente: CENTRO_ESQ a 238 mm
+I (34213) Robo: oponente: ESQ a 245 mm
+I (34375) Robo: oponente: nenhum
+I (34518) Robo: laco: media 4111 us, maximo 8743 us
+I (34673) Robo: oponente: ESQ a 556 mm
+I (34681) Robo: oponente: ESQ_E_DIR a 544 mm
+I (35113) Robo: oponente: DIR a 542 mm
+I (35138) Robo: borda: TRAS_ESQ
+I (35451) Robo: oponente: ESQ_E_DIR a 558 mm
+I (35518) Robo: laco: media 4083 us, maximo 9141 us
+I (35850) Robo: oponente: ESQ a 586 mm
+I (36223) Robo: oponente: nenhum
+I (36518) Robo: laco: media 4106 us, maximo 8753 us
+I (36560) Robo: oponente: DIR a 83 mm
+I (36675) Robo: oponente: CENTRO_DIR a 53 mm
+I (36861) Robo: oponente: DIR a 46 mm
+I (36933) Robo: oponente: CENTRO_DIR a 43 mm
+I (37023) Robo: oponente: DIR a 45 mm
+I (37193) Robo: oponente: nenhum
+I (37253) Robo: oponente: DIR a 41 mm
+I (37283) Robo: oponente: nenhum
+I (37310) Robo: oponente: DIR a 40 mm
+I (37430) Robo: oponente: nenhum
+I (37453) Robo: oponente: DIR a 42 mm
+I (37483) Robo: oponente: nenhum
+I (37521) Robo: laco: media 4138 us, maximo 8754 us
+I (37723) Robo: oponente: DIR a 40 mm
+I (37950) Robo: oponente: nenhum
+I (37983) Robo: oponente: DIR a 40 mm
+I (38063) Robo: oponente: nenhum
+I (38210) Robo: oponente: DIR a 41 mm
+I (38243) Robo: oponente: nenhum
+I (38273) Robo: oponente: DIR a 42 mm
+I (38333) Robo: oponente: nenhum
+I (38353) Robo: oponente: CENTRO a 41 mm
+I (38383) Robo: oponente: CENTRO_DIR a 41 mm
+I (38518) Robo: laco: media 4087 us, maximo 6917 us
+I (38921) Robo: oponente: CENTRO a 42 mm
+I (39025) Robo: oponente: CENTRO_DIR a 42 mm
+I (39153) Robo: oponente: DIR a 45 mm
+I (39225) Robo: oponente: CENTRO_DIR a 41 mm
+I (39285) Robo: oponente: DIR a 43 mm
+I (39355) Robo: oponente: CENTRO_DIR a 40 mm
+I (39400) Robo: oponente: CENTRO a 40 mm
+I (39483) Robo: oponente: CENTRO_ESQ a 94 mm
+I (39520) Robo: laco: media 4129 us, maximo 8777 us
+I (39615) Robo: oponente: CENTRO a 103 mm
+I (40521) Robo: laco: media 4076 us, maximo 8809 us
+I (40543) Robo: oponente: ESQ_E_DIR a 81 mm
+I (40701) Robo: oponente: CENTRO a 68 mm
+I (40743) Robo: oponente: CENTRO_ESQ a 272 mm
+I (40773) Robo: oponente: ESQ_E_DIR a 216 mm
+I (40833) Robo: oponente: CENTRO a 272 mm
+I (40893) Robo: oponente: ESQ_E_DIR a 540 mm
+I (40931) Robo: oponente: CENTRO a 538 mm
+I (40991) Robo: oponente: ESQ_E_DIR a 529 mm
+I (41021) Robo: oponente: CENTRO a 512 mm
+I (41051) Robo: oponente: ESQ_E_DIR a 529 mm
+I (41091) Robo: oponente: CENTRO a 520 mm
+I (41153) Robo: oponente: ESQ_E_DIR a 498 mm
+I (41223) Robo: oponente: CENTRO a 472 mm
+I (41311) Robo: oponente: ESQ_E_DIR a 430 mm
+I (41351) Robo: oponente: CENTRO a 416 mm
+I (41518) Robo: laco: media 4132 us, maximo 6922 us
+I (42518) Robo: laco: media 4092 us, maximo 8737 us
+I (42633) Robo: oponente: ESQ_E_DIR a 444 mm
+I (42705) Robo: oponente: CENTRO a 485 mm
+I (42735) Robo: oponente: ESQ_E_DIR a 499 mm
+I (42795) Robo: oponente: DIR a 520 mm
+I (43115) Robo: oponente: nenhum
+I (43518) Robo: laco: media 4099 us, maximo 8790 us
+I (44040) Robo: oponente: DIR a 563 mm
+I (44518) Robo: laco: media 4073 us, maximo 8733 us
+I (44573) Robo: oponente: nenhum
+I (44773) Robo: oponente: DIR a 574 mm
+I (45270) Robo: oponente: nenhum
+I (45521) Robo: laco: media 4092 us, maximo 6684 us
+I (45751) Robo: oponente: ESQ a 698 mm
+I (46115) Robo: oponente: nenhum
+I (46518) Robo: laco: media 4066 us, maximo 8779 us
+I (47055) Robo: oponente: CENTRO_DIR a 52 mm
+I (47085) Robo: oponente: nenhum
+I (47518) Robo: laco: media 4092 us, maximo 8778 us
+I (47575) Robo: oponente: CENTRO a 49 mm
+I (47691) Robo: oponente: nenhum
+I (48518) Robo: laco: media 4080 us, maximo 8791 us
+I (49521) Robo: laco: media 4119 us, maximo 6661 us
+I (50523) Robo: laco: media 4098 us, maximo 8698 us
+I (51518) Robo: laco: media 4043 us, maximo 8715 us
+I (52518) Robo: laco: media 4092 us, maximo 9133 us
+I (52813) Robo: oponente: ESQ a 241 mm
+I (52873) Robo: oponente: ESQ_E_DIR a 81 mm
+I (52993) Robo: oponente: CENTRO a 73 mm
+I (53523) Robo: laco: media 4113 us, maximo 6846 us
+I (53755) Robo: oponente: ESQ_E_DIR a 83 mm
+I (53813) Robo: oponente: DIR a 43 mm
+I (53903) Robo: oponente: nenhum
+I (53930) Robo: oponente: DIR a 48 mm
+I (54518) Robo: laco: media 4078 us, maximo 8763 us
+I (54683) Robo: oponente: nenhum
+I (54740) Robo: oponente: DIR a 40 mm
+I (54860) Robo: oponente: nenhum
+I (54985) Robo: oponente: ESQ a 718 mm
+I (55215) Robo: oponente: ESQ_E_DIR a 40 mm
+I (55245) Robo: oponente: ESQ a 780 mm
+I (55273) Robo: oponente: ESQ_E_DIR a 42 mm
+I (55330) Robo: oponente: ESQ a 775 mm
+I (55350) Robo: oponente: ESQ_E_DIR a 42 mm
+I (55413) Robo: oponente: ESQ a 765 mm
+I (55445) Robo: oponente: ESQ_E_DIR a 40 mm
+I (55518) Robo: laco: media 4112 us, maximo 8809 us
+I (55533) Robo: oponente: ESQ a 731 mm
+I (55563) Robo: oponente: ESQ_E_DIR a 40 mm
+I (55640) Robo: oponente: ESQ a 720 mm
+I (55765) Robo: oponente: ESQ_E_DIR a 41 mm
+I (55793) Robo: oponente: ESQ a 751 mm
+I (55933) Robo: oponente: nenhum
+I (56200) Robo: oponente: DIR a 41 mm
+I (56230) Robo: oponente: nenhum
+I (56253) Robo: oponente: DIR a 41 mm
+I (56283) Robo: oponente: nenhum
+I (56313) Robo: oponente: DIR a 41 mm
+I (56345) Robo: oponente: nenhum
+I (56373) Robo: oponente: DIR a 41 mm
+I (56403) Robo: oponente: nenhum
+I (56460) Robo: oponente: DIR a 40 mm
+I (56490) Robo: oponente: nenhum
+I (56518) Robo: laco: media 4153 us, maximo 8758 us
+I (57213) Robo: oponente: DIR a 44 mm
+I (57303) Robo: oponente: nenhum
+I (57353) Robo: oponente: DIR a 41 mm
+I (57470) Robo: oponente: nenhum
+I (57518) Robo: laco: media 4082 us, maximo 6292 us
+I (57593) Robo: oponente: DIR a 47 mm
+I (57683) Robo: oponente: nenhum
+I (57730) Robo: oponente: DIR a 43 mm
+I (57910) Robo: oponente: nenhum
+I (57943) Robo: oponente: DIR a 70 mm
+I (58053) Robo: oponente: nenhum
+I (58173) Robo: oponente: DIR a 76 mm
+I (58320) Robo: oponente: nenhum
+I (58380) Robo: oponente: DIR a 43 mm
+I (58523) Robo: laco: media 4121 us, maximo 8773 us
+I (58580) Robo: oponente: nenhum
+I (58610) Robo: oponente: DIR a 41 mm
+I (58740) Robo: oponente: nenhum
+I (59245) Robo: oponente: DIR a 58 mm
+I (59350) Robo: oponente: nenhum
+I (59470) Robo: oponente: DIR a 40 mm
+I (59505) Robo: oponente: nenhum
+I (59518) Robo: laco: media 4077 us, maximo 8804 us
+I (59536) Robo: oponente: DIR a 42 mm
+I (59620) Robo: oponente: nenhum
+I (59670) Robo: oponente: DIR a 41 mm
+I (59700) Robo: oponente: nenhum
+I (59883) Robo: oponente: DIR a 40 mm
+I (59910) Robo: oponente: nenhum
+I (59960) Robo: oponente: DIR a 41 mm
+I (60023) Robo: oponente: nenhum
+I (60053) Robo: oponente: DIR a 41 mm
+I (60085) Robo: oponente: nenhum
+I (60518) Robo: laco: media 4167 us, maximo 9104 us
+I (60541) Robo: oponente: ESQ a 666 mm
+I (60743) Robo: oponente: ESQ_E_DIR a 685 mm
+I (61521) Robo: laco: media 4091 us, maximo 8736 us
+I (62518) Robo: laco: media 4050 us, maximo 8741 us
+I (62670) Robo: oponente: ESQ a 743 mm
+I (62883) Robo: oponente: ESQ_E_DIR a 747 mm
+I (62970) Robo: oponente: ESQ a 755 mm
+I (63211) Robo: oponente: nenhum
+I (63518) Robo: laco: media 4103 us, maximo 9147 us
+I (64518) Robo: laco: media 4094 us, maximo 9113 us
+I (65518) Robo: laco: media 4081 us, maximo 6656 us
+I (66523) Robo: laco: media 4080 us, maximo 8708 us
+I (67518) Robo: laco: media 4012 us, maximo 8704 us
+I (68521) Robo: laco: media 4119 us, maximo 9132 us
+I (69523) Robo: laco: media 4130 us, maximo 8694 us
+I (70525) Robo: laco: media 4060 us, maximo 8699 us
+I (71523) Robo: laco: media 4042 us, maximo 8779 us
+I (72521) Robo: laco: media 4067 us, maximo 6872 us
+I (73525) Robo: laco: media 4069 us, maximo 8724 us
+I (74523) Robo: laco: media 4047 us, maximo 8756 us
+I (75521) Robo: laco: media 4058 us, maximo 8709 us
+I (76521) Robo: laco: media 4079 us, maximo 6653 us
+I (77523) Robo: laco: media 4066 us, maximo 8705 us
+I (78525) Robo: laco: media 4066 us, maximo 8746 us
+I (79521) Robo: laco: media 4029 us, maximo 8715 us
+I (80521) Robo: laco: media 4083 us, maximo 6651 us
+I (81523) Robo: laco: media 4075 us, maximo 8704 us
+I (81655) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (82523) Robo: laco: media 4069 us, maximo 8727 us
+I (83523) Robo: laco: media 4067 us, maximo 8730 us
+I (84523) Robo: laco: media 4083 us, maximo 6244 us
+I (85525) Robo: laco: media 4067 us, maximo 8728 us
+I (86525) Robo: laco: media 4047 us, maximo 8766 us
+I (86654) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (86660) Robo: fuga: plano TRAS_ESQ, repeticao 0
+I (86660) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (86874) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (86882) Robo: borda: NENHUM
+I (87524) Robo: laco: media 4335 us, maximo 8975 us
+I (88519) Robo: laco: media 4516 us, maximo 8981 us
+I (89521) Robo: laco: media 4543 us, maximo 9010 us
+I (90526) Robo: laco: media 4583 us, maximo 9053 us
+I (91526) Robo: laco: media 4662 us, maximo 9024 us
+I (92524) Robo: laco: media 4551 us, maximo 6549 us
+I (93519) Robo: laco: media 4456 us, maximo 9024 us
+I (94521) Robo: laco: media 4557 us, maximo 9052 us
+I (95524) Robo: laco: media 4425 us, maximo 9028 us
+I (96521) Robo: laco: media 4396 us, maximo 9018 us
+I (97519) Robo: laco: media 4297 us, maximo 9058 us
+I (98522) Robo: laco: media 4282 us, maximo 9049 us
+I (99519) Robo: laco: media 4277 us, maximo 8972 us
+I (100521) Robo: laco: media 4347 us, maximo 8973 us
+I (100644) Robo: oponente: DIR a 272 mm
+I (100676) Robo: oponente: nenhum
+I (100706) Robo: oponente: DIR a 345 mm
+I (100736) Robo: oponente: nenhum
+I (100791) Robo: oponente: DIR a 324 mm
+I (100821) Robo: oponente: nenhum
+I (100996) Robo: oponente: DIR a 273 mm
+I (101051) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (101521) Robo: laco: media 4324 us, maximo 9127 us
+I (101939) Robo: borda: FRENTE_DIR
+I (101940) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (101940) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (102002) Robo: oponente: CENTRO_DIR a 117 mm
+I (102456) Robo: oponente: DIR a 248 mm
+I (102486) Robo: oponente: CENTRO_DIR a 172 mm
+I (102516) Robo: oponente: DIR a 222 mm
+I (102519) Robo: laco: media 4332 us, maximo 9088 us
+I (102554) Robo: oponente: CENTRO_DIR a 143 mm
+I (102584) Robo: oponente: DIR a 222 mm
+I (102614) Robo: oponente: CENTRO_DIR a 178 mm
+I (102644) Robo: oponente: DIR a 204 mm
+W (102779) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=1 DIR=0
+W (103271) Robo: VL53 sem resposta: recuperando o I2C
+I (103272) Robo: oponente: nenhum
+I (103397) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (103407) Robo: borda: NENHUM
+I (103517) Robo: laco: media 2929 us, maximo 7250 us
+W (103664) Robo: VL53 na queda: ESQ=ok CENTRO=mudo DIR=ok 0x29=RESPONDE (perdeu energia)
+I (103664) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (103666) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (103723) Robo: oponente: DIR a 206 mm
+I (103959) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (104084) Robo: oponente: CENTRO_DIR a 128 mm
+I (104131) Robo: oponente: CENTRO a 130 mm
+I (104186) Robo: oponente: CENTRO_DIR a 129 mm
+I (104451) Robo: borda: FRENTE_DIR
+I (104452) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (104452) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (104474) Robo: borda: FRENTE
+I (104514) Robo: oponente: CENTRO a 110 mm
+I (104519) Robo: laco: media 3878 us, maximo 15107 us
+I (104544) Robo: oponente: CENTRO_DIR a 88 mm
+I (104576) Robo: oponente: CENTRO a 101 mm
+I (104606) Robo: oponente: CENTRO_DIR a 91 mm
+I (104664) Robo: oponente: CENTRO a 103 mm
+I (104694) Robo: oponente: CENTRO_DIR a 91 mm
+I (104711) Robo: oponente: CENTRO a 96 mm
+I (104774) Robo: oponente: CENTRO_DIR a 102 mm
+I (104804) Robo: oponente: CENTRO a 113 mm
+I (105154) Robo: oponente: CENTRO_DIR a 107 mm
+I (105504) Robo: oponente: CENTRO a 128 mm
+I (105522) Robo: laco: media 4389 us, maximo 9073 us
+I (105534) Robo: oponente: CENTRO_DIR a 128 mm
+I (106001) Robo: fuga: plano DIREITA, repeticao 1
+I (106015) Robo: borda: FRENTE_DIR
+I (106321) Robo: oponente: CENTRO a 112 mm
+I (106404) Robo: fuga: plano FRENTE, repeticao 1
+I (106522) Robo: laco: media 4388 us, maximo 9049 us
+I (106726) Robo: oponente: CENTRO_DIR a 115 mm
+I (106784) Robo: oponente: CENTRO a 122 mm
+I (106814) Robo: oponente: CENTRO_DIR a 124 mm
+I (106986) Robo: oponente: CENTRO a 152 mm
+I (107016) Robo: oponente: nenhum
+I (107046) Robo: oponente: DIR a 185 mm
+I (107246) Robo: oponente: nenhum
+I (107451) Robo: oponente: DIR a 292 mm
+I (107481) Robo: oponente: nenhum
+I (107514) Robo: oponente: DIR a 292 mm
+I (107519) Robo: laco: media 4359 us, maximo 9157 us
+I (107694) Robo: oponente: CENTRO_DIR a 118 mm
+I (107714) Robo: oponente: CENTRO a 118 mm
+I (107749) Robo: oponente: CENTRO_DIR a 118 mm
+W (107791) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (107924) Robo: oponente: CENTRO a 100 mm
+I (107984) Robo: oponente: CENTRO_DIR a 102 mm
+I (108011) Robo: oponente: CENTRO a 102 mm
+I (108041) Robo: oponente: CENTRO_DIR a 115 mm
+I (108071) Robo: oponente: CENTRO a 102 mm
+W (108168) Robo: VL53 sem resposta: recuperando o I2C
+I (108170) Robo: oponente: nenhum
+I (108517) Robo: laco: media 2496 us, maximo 6595 us
+I (108687) Robo: fuga: plano DIREITA, repeticao 1
+W (108721) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=mudo
+I (108722) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+I (108723) Robo: oponente: CENTRO a 104 mm
+I (108774) Robo: oponente: CENTRO_DIR a 114 mm
+I (108909) Robo: fuga: plano FRENTE, repeticao 1
+I (108944) Robo: oponente: CENTRO a 108 mm
+I (108974) Robo: oponente: CENTRO_DIR a 67 mm
+I (108992) Robo: oponente: CENTRO a 106 mm
+I (109239) Robo: oponente: nenhum
+W (109279) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=1 DIR=0
+I (109492) Robo: oponente: DIR a 146 mm
+I (109522) Robo: laco: media 2886 us, maximo 7273 us
+I (109742) Robo: oponente: nenhum
+I (109782) Robo: oponente: DIR a 122 mm
+I (110162) Robo: oponente: nenhum
+I (110232) Robo: oponente: DIR a 221 mm
+I (110289) Robo: oponente: nenhum
+W (110329) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=1 DIR=1
+I (110519) Robo: laco: media 2497 us, maximo 4555 us
+W (110718) Robo: VL53 sem resposta: recuperando o I2C
+W (111079) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=mudo
+I (111079) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (111101) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=1 DIR=0
+I (111489) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (111499) Robo: borda: NENHUM
+I (111519) Robo: laco: media 1733 us, maximo 4701 us
+I (112519) Robo: laco: media 2800 us, maximo 4073 us
+W (113081) Robo: VL53 sem resposta: recuperando o I2C
+W (113474) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (113474) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (113476) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (113519) Robo: laco: media 2021 us, maximo 15068 us
+I (114522) Robo: laco: media 4337 us, maximo 6890 us
+I (115524) Robo: laco: media 4421 us, maximo 9005 us
+I (116519) Robo: laco: media 4500 us, maximo 9057 us
+I (117519) Robo: laco: media 4458 us, maximo 9323 us
+I (118519) Robo: laco: media 4550 us, maximo 9328 us
+I (119526) Robo: laco: media 4619 us, maximo 9031 us
+I (120526) Robo: laco: media 4471 us, maximo 9023 us
+I (121521) Robo: laco: media 4496 us, maximo 9027 us
+I (122524) Robo: laco: media 4596 us, maximo 9008 us
+I (123522) Robo: laco: media 4544 us, maximo 9009 us
+I (124526) Robo: laco: media 4318 us, maximo 9050 us
+I (125522) Robo: laco: media 4277 us, maximo 9044 us
+I (125784) Robo: oponente: DIR a 142 mm
+I (125814) Robo: oponente: nenhum
+I (126481) Robo: oponente: DIR a 248 mm
+I (126522) Robo: laco: media 4341 us, maximo 9105 us
+I (126544) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (126792) Robo: oponente: CENTRO_DIR a 130 mm
+I (126954) Robo: borda: FRENTE_ESQ
+I (126954) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (126954) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+W (126969) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (127462) Robo: oponente: DIR a 266 mm
+I (127519) Robo: laco: media 3844 us, maximo 6867 us
+W (127561) Robo: VL53 sem resposta: recuperando o I2C
+I (127562) Robo: oponente: nenhum
+W (128004) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (128004) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (128005) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (128036) Robo: oponente: CENTRO_DIR a 123 mm
+W (128173) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (128175) Robo: oponente: CENTRO a 124 mm
+I (128321) Robo: oponente: CENTRO_DIR a 117 mm
+I (128411) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (128422) Robo: borda: FRENTE_DIR
+I (128423) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (128423) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (128522) Robo: laco: media 2399 us, maximo 13285 us
+I (129354) Robo: oponente: DIR a 178 mm
+I (129392) Robo: oponente: CENTRO_DIR a 161 mm
+I (129422) Robo: oponente: DIR a 216 mm
+I (129521) Robo: laco: media 3580 us, maximo 6526 us
+I (129821) Robo: oponente: nenhum
+W (130001) Robo: VL53 sem resposta: recuperando o I2C
+W (130404) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (130404) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (130405) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (130410) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (130417) Robo: borda: NENHUM
+I (130519) Robo: laco: media 2433 us, maximo 13253 us
+I (131522) Robo: laco: media 4413 us, maximo 9331 us
+I (132274) Robo: oponente: DIR a 202 mm
+I (132334) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (132364) Robo: oponente: nenhum
+I (132364) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (132391) Robo: oponente: DIR a 253 mm
+I (132421) Robo: oponente: nenhum
+I (132483) Robo: oponente: DIR a 223 mm
+I (132522) Robo: laco: media 4353 us, maximo 6655 us
+I (132544) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (132722) Robo: oponente: CENTRO_DIR a 166 mm
+I (132831) Robo: oponente: CENTRO a 133 mm
+I (132861) Robo: oponente: CENTRO_DIR a 128 mm
+I (132891) Robo: oponente: CENTRO a 131 mm
+I (132924) Robo: oponente: CENTRO_DIR a 131 mm
+I (132954) Robo: borda: FRENTE_ESQ
+I (132954) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (132954) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (132974) Robo: oponente: CENTRO a 131 mm
+I (133004) Robo: oponente: CENTRO_DIR a 124 mm
+I (133522) Robo: laco: media 4341 us, maximo 7180 us
+I (133594) Robo: oponente: DIR a 260 mm
+I (133626) Robo: oponente: CENTRO a 169 mm
+I (133654) Robo: oponente: nenhum
+I (134466) Robo: oponente: DIR a 257 mm
+I (134524) Robo: laco: media 4361 us, maximo 9449 us
+I (134662) Robo: oponente: CENTRO_DIR a 139 mm
+W (134769) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (134911) Robo: oponente: CENTRO a 114 mm
+I (134941) Robo: oponente: CENTRO_DIR a 114 mm
+I (134991) Robo: oponente: CENTRO a 120 mm
+I (135021) Robo: oponente: CENTRO_DIR a 120 mm
+I (135054) Robo: oponente: CENTRO a 120 mm
+I (135149) Robo: fuga: plano FRENTE_DIR, repeticao 2
+I (135159) Robo: borda: FRENTE
+I (135521) Robo: laco: media 3692 us, maximo 9046 us
+I (135754) Robo: oponente: CENTRO_DIR a 113 mm
+I (135931) Robo: oponente: CENTRO a 118 mm
+I (135961) Robo: oponente: CENTRO_DIR a 118 mm
+I (136311) Robo: oponente: CENTRO a 130 mm
+I (136344) Robo: oponente: CENTRO_DIR a 134 mm
+I (136463) Robo: oponente: DIR a 232 mm
+I (136502) Robo: oponente: CENTRO_DIR a 140 mm
+I (136521) Robo: laco: media 3573 us, maximo 6557 us
+I (136562) Robo: oponente: DIR a 231 mm
+I (136592) Robo: oponente: CENTRO_DIR a 179 mm
+I (136622) Robo: oponente: DIR a 219 mm
+W (136813) Robo: VL53 sem resposta: recuperando o I2C
+I (136814) Robo: oponente: nenhum
+W (137214) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (137214) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (137215) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (137521) Robo: laco: media 2629 us, maximo 13283 us
+I (137781) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (137792) Robo: borda: NENHUM
+I (138522) Robo: laco: media 4338 us, maximo 9001 us
+I (139519) Robo: laco: media 4406 us, maximo 9030 us
+I (140521) Robo: laco: media 4509 us, maximo 9045 us
+I (141519) Robo: laco: media 4698 us, maximo 9377 us
+I (142521) Robo: laco: media 4686 us, maximo 9367 us
+I (143149) Robo: borda: FRENTE_DIR
+I (143150) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (143150) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (143522) Robo: laco: media 4641 us, maximo 9137 us
+I (144479) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (144489) Robo: borda: NENHUM
+I (144519) Robo: laco: media 4448 us, maximo 9350 us
+I (145519) Robo: laco: media 4328 us, maximo 9345 us
+I (146521) Robo: laco: media 4432 us, maximo 6867 us
+I (147524) Robo: laco: media 4404 us, maximo 8978 us
+I (148496) Robo: oponente: DIR a 230 mm
+I (148526) Robo: laco: media 4352 us, maximo 9099 us
+I (148549) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (148596) Robo: oponente: nenhum
+I (148597) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (148611) Robo: oponente: DIR a 248 mm
+I (148641) Robo: oponente: nenhum
+I (148671) Robo: oponente: DIR a 248 mm
+I (148701) Robo: oponente: nenhum
+I (148731) Robo: oponente: DIR a 248 mm
+I (148786) Robo: oponente: nenhum
+I (148826) Robo: oponente: DIR a 241 mm
+I (148886) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (149504) Robo: oponente: CENTRO_DIR a 140 mm
+I (149521) Robo: laco: media 4269 us, maximo 9379 us
+W (149619) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (149779) Robo: borda: FRENTE_DIR
+I (149780) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (149780) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (150521) Robo: laco: media 3618 us, maximo 7495 us
+I (150694) Robo: oponente: DIR a 219 mm
+I (151239) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (151251) Robo: borda: NENHUM
+W (151311) Robo: VL53 sem resposta: recuperando o I2C
+I (151312) Robo: oponente: nenhum
+I (151517) Robo: laco: media 2893 us, maximo 6527 us
+W (151704) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=RESPONDE (perdeu energia)
+I (151704) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (151706) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (151736) Robo: oponente: DIR a 285 mm
+I (151804) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (152164) Robo: oponente: CENTRO_DIR a 187 mm
+W (152279) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (152521) Robo: laco: media 3506 us, maximo 15647 us
+I (152679) Robo: borda: FRENTE_DIR
+I (152680) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (152680) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (152821) Robo: oponente: CENTRO a 119 mm
+I (152841) Robo: oponente: CENTRO_DIR a 108 mm
+I (152874) Robo: oponente: CENTRO a 129 mm
+I (152904) Robo: oponente: CENTRO_DIR a 108 mm
+I (153521) Robo: laco: media 3564 us, maximo 6564 us
+I (153873) Robo: oponente: DIR a 206 mm
+I (153933) Robo: oponente: CENTRO_DIR a 164 mm
+I (153963) Robo: oponente: DIR a 212 mm
+I (154032) Robo: oponente: CENTRO_DIR a 195 mm
+I (154062) Robo: oponente: DIR a 212 mm
+W (154343) Robo: VL53 sem resposta: recuperando o I2C
+I (154344) Robo: oponente: nenhum
+I (154517) Robo: laco: media 2994 us, maximo 7227 us
+W (154744) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (154744) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (154745) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (154789) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (154802) Robo: borda: NENHUM
+I (155524) Robo: laco: media 3680 us, maximo 13309 us
+I (156521) Robo: laco: media 4504 us, maximo 6582 us
+I (157519) Robo: laco: media 4573 us, maximo 9026 us
+I (158519) Robo: laco: media 4579 us, maximo 9145 us
+I (159524) Robo: laco: media 4343 us, maximo 8996 us
+I (159994) Robo: oponente: DIR a 240 mm
+I (160049) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (160193) Robo: oponente: nenhum
+I (160194) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (160221) Robo: oponente: DIR a 228 mm
+I (160232) Robo: oponente: CENTRO_DIR a 181 mm
+I (160284) Robo: oponente: DIR a 228 mm
+I (160284) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (160322) Robo: oponente: CENTRO_DIR a 160 mm
+I (160341) Robo: oponente: CENTRO a 160 mm
+W (160469) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (160522) Robo: laco: media 4254 us, maximo 6748 us
+I (160541) Robo: oponente: CENTRO_DIR a 127 mm
+I (160571) Robo: oponente: CENTRO a 122 mm
+I (160699) Robo: borda: FRENTE_DIR
+I (160700) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (160700) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (160849) Robo: borda: FRENTE
+I (161522) Robo: laco: media 3567 us, maximo 6575 us
+I (161774) Robo: fuga: plano FRENTE, repeticao 0
+I (162039) Robo: borda: FRENTE_ESQ
+I (162040) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (162524) Robo: oponente: CENTRO_DIR a 132 mm
+I (162524) Robo: laco: media 3579 us, maximo 6556 us
+I (162781) Robo: oponente: CENTRO a 124 mm
+I (162814) Robo: oponente: CENTRO_DIR a 124 mm
+I (162873) Robo: oponente: CENTRO a 144 mm
+I (162933) Robo: oponente: CENTRO_DIR a 132 mm
+I (163522) Robo: laco: media 3566 us, maximo 6516 us
+I (163614) Robo: oponente: CENTRO a 112 mm
+I (163761) Robo: fuga: plano FRENTE, repeticao 0
+I (164051) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (164091) Robo: borda: INCONSISTENTE
+I (164431) Robo: oponente: CENTRO_DIR a 119 mm
+I (164461) Robo: oponente: CENTRO a 117 mm
+I (164524) Robo: laco: media 3978 us, maximo 6797 us
+I (164584) Robo: oponente: CENTRO_DIR a 107 mm
+I (164631) Robo: oponente: CENTRO a 125 mm
+I (164671) Robo: oponente: CENTRO_DIR a 125 mm
+I (164761) Robo: oponente: CENTRO a 122 mm
+I (164791) Robo: oponente: CENTRO_DIR a 116 mm
+I (164904) Robo: oponente: CENTRO a 119 mm
+I (164934) Robo: oponente: CENTRO_DIR a 120 mm
+I (165081) Robo: oponente: CENTRO a 116 mm
+I (165524) Robo: laco: media 3599 us, maximo 6768 us
+I (165772) Robo: fuga: plano FRENTE, repeticao 0
+I (166441) Robo: oponente: CENTRO_DIR a 152 mm
+I (166519) Robo: laco: media 3560 us, maximo 6550 us
+I (166872) Robo: oponente: DIR a 247 mm
+W (167051) Robo: VL53 sem resposta: recuperando o I2C
+I (167052) Robo: oponente: nenhum
+W (167414) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (167414) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (167415) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (167502) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (167512) Robo: borda: NENHUM
+I (167521) Robo: laco: media 2602 us, maximo 13289 us
+I (168519) Robo: laco: media 4325 us, maximo 7119 us
+I (169522) Robo: laco: media 4320 us, maximo 9028 us
+I (170519) Robo: laco: media 4271 us, maximo 9007 us
+I (171519) Robo: laco: media 4286 us, maximo 9355 us
+I (172521) Robo: laco: media 4395 us, maximo 9368 us
+I (173526) Robo: laco: media 4500 us, maximo 9058 us
+I (174524) Robo: laco: media 4410 us, maximo 9027 us
+I (175519) Robo: laco: media 4303 us, maximo 9013 us
+I (176519) Robo: laco: media 4644 us, maximo 9375 us
+I (177524) Robo: laco: media 4712 us, maximo 6873 us
+I (178526) Robo: laco: media 4743 us, maximo 9060 us
+I (179524) Robo: laco: media 4704 us, maximo 9028 us
+I (180524) Robo: laco: media 4530 us, maximo 9039 us
+I (181484) Robo: oponente: DIR a 188 mm
+I (181522) Robo: laco: media 4331 us, maximo 6696 us
+I (181531) Robo: oponente: nenhum
+I (181632) Robo: oponente: CENTRO a 134 mm
+I (181651) Robo: oponente: CENTRO_DIR a 134 mm
+I (181692) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (182001) Robo: oponente: CENTRO a 119 mm
+I (182012) Robo: borda: FRENTE_ESQ
+I (182013) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (182013) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+W (182041) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (182061) Robo: oponente: CENTRO_DIR a 130 mm
+I (182121) Robo: oponente: CENTRO a 118 mm
+I (182181) Robo: oponente: CENTRO_DIR a 111 mm
+I (182243) Robo: oponente: CENTRO a 112 mm
+I (182274) Robo: oponente: CENTRO_DIR a 116 mm
+I (182519) Robo: laco: media 3912 us, maximo 6569 us
+I (182722) Robo: oponente: DIR a 229 mm
+I (182794) Robo: oponente: CENTRO_DIR a 150 mm
+I (183031) Robo: oponente: CENTRO a 110 mm
+I (183084) Robo: oponente: CENTRO_DIR a 126 mm
+I (183114) Robo: oponente: CENTRO a 126 mm
+I (183321) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (183332) Robo: borda: FRENTE
+I (183521) Robo: laco: media 3591 us, maximo 6842 us
+W (184261) Robo: VL53 sem resposta: recuperando o I2C
+I (184262) Robo: oponente: nenhum
+I (184517) Robo: laco: media 2738 us, maximo 6510 us
+I (184647) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+W (184664) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (184664) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (184665) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (184671) Robo: borda: NENHUM
+I (185144) Robo: oponente: DIR a 180 mm
+I (185214) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (185446) Robo: oponente: CENTRO_DIR a 123 mm
+I (185521) Robo: laco: media 3863 us, maximo 13946 us
+I (185704) Robo: oponente: CENTRO a 108 mm
+I (185736) Robo: borda: FRENTE_ESQ
+I (185737) Robo: fuga: plano FRENTE_ESQ, repeticao 1
+I (185737) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (185851) Robo: oponente: CENTRO_DIR a 115 mm
+I (185881) Robo: oponente: CENTRO a 115 mm
+I (185904) Robo: oponente: CENTRO_DIR a 102 mm
+I (186374) Robo: oponente: DIR a 209 mm
+I (186494) Robo: oponente: nenhum
+I (186521) Robo: laco: media 4362 us, maximo 9091 us
+I (186874) Robo: oponente: DIR a 164 mm
+I (187054) Robo: oponente: CENTRO_DIR a 155 mm
+I (187074) Robo: oponente: CENTRO a 155 mm
+I (187104) Robo: oponente: CENTRO_DIR a 155 mm
+I (187281) Robo: oponente: CENTRO a 115 mm
+I (187481) Robo: fuga: plano FRENTE, repeticao 1
+I (187492) Robo: borda: FRENTE
+I (187522) Robo: laco: media 4369 us, maximo 9050 us
+I (188144) Robo: oponente: nenhum
+I (188519) Robo: laco: media 4320 us, maximo 9162 us
+I (188651) Robo: oponente: DIR a 171 mm
+I (189519) Robo: laco: media 4353 us, maximo 9360 us
+I (189534) Robo: oponente: nenhum
+I (190062) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (190074) Robo: borda: NENHUM
+I (190519) Robo: laco: media 4363 us, maximo 6926 us
+I (191526) Robo: laco: media 4362 us, maximo 9031 us
+I (192236) Robo: oponente: DIR a 313 mm
+I (192289) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (192321) Robo: oponente: nenhum
+I (192322) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (192522) Robo: laco: media 4255 us, maximo 9379 us
+I (193524) Robo: laco: media 4296 us, maximo 9012 us
+I (194514) Robo: oponente: DIR a 387 mm
+I (194522) Robo: laco: media 4339 us, maximo 6559 us
+I (194544) Robo: oponente: nenhum
+I (194571) Robo: oponente: DIR a 387 mm
+I (194631) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (195432) Robo: oponente: CENTRO_DIR a 197 mm
+I (195519) Robo: laco: media 4261 us, maximo 9191 us
+W (195549) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (195781) Robo: borda: FRENTE_DIR
+I (195782) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (195782) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (196214) Robo: oponente: CENTRO a 136 mm
+I (196244) Robo: oponente: CENTRO_DIR a 140 mm
+I (196519) Robo: laco: media 3581 us, maximo 6804 us
+I (196914) Robo: oponente: DIR a 262 mm
+I (197241) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (197249) Robo: borda: NENHUM
+I (197522) Robo: laco: media 3593 us, maximo 6842 us
+I (197801) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (198402) Robo: oponente: CENTRO_DIR a 149 mm
+I (198519) Robo: laco: media 3545 us, maximo 6535 us
+I (198649) Robo: borda: FRENTE_ESQ
+I (198650) Robo: fuga: plano FRENTE_ESQ, repeticao 1
+I (198650) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (199174) Robo: oponente: DIR a 251 mm
+I (199524) Robo: laco: media 3605 us, maximo 6956 us
+I (200302) Robo: oponente: CENTRO_DIR a 174 mm
+I (200521) Robo: laco: media 3525 us, maximo 6510 us
+I (200649) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (200664) Robo: borda: FRENTE
+I (200942) Robo: oponente: DIR a 220 mm
+I (201522) Robo: laco: media 3592 us, maximo 6828 us
+I (202522) Robo: laco: media 3552 us, maximo 6526 us
+I (202629) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (202639) Robo: borda: NENHUM
+I (203189) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (203522) Robo: laco: media 3574 us, maximo 6802 us
+I (204072) Robo: oponente: CENTRO_DIR a 170 mm
+I (204519) Robo: laco: media 3537 us, maximo 6563 us
+I (204609) Robo: borda: FRENTE_ESQ
+I (204610) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (204610) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (205332) Robo: oponente: DIR a 290 mm
+I (205524) Robo: laco: media 3600 us, maximo 6830 us
+W (205873) Robo: VL53 sem resposta: recuperando o I2C
+I (205874) Robo: oponente: nenhum
+W (206274) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (206274) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (206275) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (206304) Robo: oponente: DIR a 258 mm
+I (206519) Robo: laco: media 2568 us, maximo 13289 us
+I (207214) Robo: oponente: nenhum
+I (207369) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (207384) Robo: borda: NENHUM
+I (207519) Robo: laco: media 4355 us, maximo 9339 us
+I (208524) Robo: laco: media 4343 us, maximo 9005 us
+I (208624) Robo: oponente: ESQ a 730 mm
+I (208654) Robo: oponente: nenhum
+I (209524) Robo: laco: media 4264 us, maximo 9058 us
+I (210524) Robo: laco: media 4348 us, maximo 9118 us
+I (211522) Robo: laco: media 4337 us, maximo 6724 us
+I (211844) Robo: oponente: ESQ a 761 mm
+I (211902) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (212236) Robo: oponente: nenhum
+I (212237) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (212526) Robo: laco: media 4322 us, maximo 9035 us
+I (212901) Robo: oponente: DIR a 333 mm
+I (212959) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (213522) Robo: laco: media 4256 us, maximo 9028 us
+I (213754) Robo: oponente: ESQ_E_DIR a 76 mm
+I (213814) Robo: oponente: DIR a 227 mm
+I (214172) Robo: borda: FRENTE_DIR
+I (214172) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (214172) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (214214) Robo: oponente: ESQ_E_DIR a 102 mm
+I (214274) Robo: oponente: DIR a 188 mm
+I (214522) Robo: laco: media 4327 us, maximo 9115 us
+I (215522) Robo: laco: media 4361 us, maximo 9048 us
+I (215632) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (215639) Robo: borda: NENHUM
+I (216192) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (216494) Robo: oponente: CENTRO_DIR a 169 mm
+I (216526) Robo: laco: media 4343 us, maximo 9024 us
+W (216661) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (216709) Robo: borda: FRENTE_DIR
+I (216710) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (216710) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (217521) Robo: laco: media 3623 us, maximo 6566 us
+I (217712) Robo: oponente: DIR a 235 mm
+W (218463) Robo: VL53 sem resposta: recuperando o I2C
+I (218464) Robo: oponente: nenhum
+I (218517) Robo: laco: media 3384 us, maximo 7208 us
+I (218817) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (218827) Robo: borda: NENHUM
+W (218874) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (218875) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (218875) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (219522) Robo: laco: media 2999 us, maximo 13954 us
+I (220519) Robo: laco: media 4297 us, maximo 6571 us
+I (220681) Robo: oponente: DIR a 310 mm
+I (220711) Robo: oponente: nenhum
+I (220734) Robo: oponente: DIR a 330 mm
+I (220796) Robo: oponente: ESQ a 185 mm
+I (220797) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (220812) Robo: oponente: nenhum
+I (220812) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+I (221519) Robo: laco: media 4329 us, maximo 9370 us
+I (222519) Robo: laco: media 4341 us, maximo 9366 us
+I (222736) Robo: borda: FRENTE_ESQ
+I (222737) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (222737) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (222832) Robo: oponente: ESQ a 84 mm
+I (222894) Robo: oponente: nenhum
+I (223524) Robo: oponente: ESQ a 127 mm
+I (223524) Robo: laco: media 4478 us, maximo 9200 us
+I (223584) Robo: oponente: nenhum
+I (223634) Robo: oponente: DIR a 253 mm
+I (223694) Robo: oponente: ESQ_E_DIR a 129 mm
+I (223802) Robo: oponente: CENTRO a 156 mm
+I (223939) Robo: oponente: CENTRO_DIR a 113 mm
+W (223979) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=0
+I (224514) Robo: oponente: DIR a 251 mm
+I (224519) Robo: laco: media 3765 us, maximo 6769 us
+I (224544) Robo: oponente: CENTRO_DIR a 131 mm
+I (224573) Robo: oponente: DIR a 251 mm
+W (224603) Robo: VL53 sem resposta: recuperando o I2C
+I (224604) Robo: oponente: nenhum
+W (225054) Robo: VL53 na queda: ESQ=mudo CENTRO=ok DIR=ok 0x29=mudo
+I (225054) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (225055) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (225060) Robo: oponente: CENTRO a 131 mm
+I (225074) Robo: oponente: CENTRO_DIR a 131 mm
+I (225144) Robo: oponente: CENTRO a 137 mm
+I (225376) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (225379) Robo: borda: FRENTE
+I (225519) Robo: laco: media 2598 us, maximo 13327 us
+I (226374) Robo: oponente: CENTRO_DIR a 155 mm
+I (226492) Robo: oponente: DIR a 264 mm
+I (226502) Robo: oponente: ESQ_E_DIR a 264 mm
+I (226522) Robo: laco: media 4394 us, maximo 9414 us
+I (226544) Robo: oponente: DIR a 241 mm
+I (226602) Robo: oponente: ESQ_E_DIR a 257 mm
+I (226624) Robo: oponente: ESQ a 574 mm
+I (226632) Robo: oponente: nenhum
+I (226722) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (226732) Robo: borda: NENHUM
+I (227522) Robo: laco: media 4665 us, maximo 6647 us
+I (228522) Robo: laco: media 4766 us, maximo 8995 us
+=== sessao (setor 51, seq 52) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FD FE=1 FD=0 TE=0 TD=1 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 10 us, maximo 20 us
+I (3145) Robo: laco: media 10 us, maximo 19 us
+I (4145) Robo: laco: media 10 us, maximo 17 us
+I (5145) Robo: laco: media 10 us, maximo 17 us
+I (6145) Robo: laco: media 10 us, maximo 17 us
+I (7145) Robo: laco: media 10 us, maximo 17 us
+I (8145) Robo: laco: media 10 us, maximo 17 us
+I (9145) Robo: laco: media 10 us, maximo 17 us
+I (10145) Robo: laco: media 10 us, maximo 17 us
+I (11145) Robo: laco: media 10 us, maximo 17 us
+I (12145) Robo: laco: media 10 us, maximo 17 us
+I (13145) Robo: laco: media 10 us, maximo 17 us
+I (14145) Robo: laco: media 10 us, maximo 17 us
+I (15145) Robo: laco: media 10 us, maximo 17 us
+I (16145) Robo: laco: media 10 us, maximo 17 us
+I (17145) Robo: laco: media 10 us, maximo 17 us
+I (18145) Robo: laco: media 10 us, maximo 17 us
+I (19145) Robo: laco: media 10 us, maximo 17 us
+I (20145) Robo: laco: media 10 us, maximo 17 us
+I (21145) Robo: laco: media 10 us, maximo 17 us
+I (22145) Robo: laco: media 10 us, maximo 17 us
+I (23145) Robo: laco: media 10 us, maximo 17 us
+I (24145) Robo: laco: media 10 us, maximo 17 us
+I (25145) Robo: laco: media 10 us, maximo 17 us
+I (26145) Robo: laco: media 10 us, maximo 17 us
+I (27145) Robo: laco: media 10 us, maximo 17 us
+I (28145) Robo: laco: media 10 us, maximo 17 us
+I (29145) Robo: laco: media 10 us, maximo 17 us
+I (30145) Robo: laco: media 10 us, maximo 17 us
+I (31145) Robo: laco: media 10 us, maximo 17 us
+I (32145) Robo: laco: media 10 us, maximo 17 us
+I (33145) Robo: laco: media 10 us, maximo 17 us
+I (34145) Robo: laco: media 10 us, maximo 17 us
+I (35145) Robo: laco: media 10 us, maximo 17 us
+I (36145) Robo: laco: media 10 us, maximo 17 us
+I (37145) Robo: laco: media 10 us, maximo 17 us
+I (38145) Robo: laco: media 10 us, maximo 17 us
+I (39145) Robo: laco: media 10 us, maximo 17 us
+I (40145) Robo: laco: media 10 us, maximo 17 us
+I (41145) Robo: laco: media 10 us, maximo 17 us
+I (42145) Robo: laco: media 10 us, maximo 17 us
+I (43145) Robo: laco: media 10 us, maximo 17 us
+I (44145) Robo: laco: media 10 us, maximo 17 us
+I (45145) Robo: laco: media 10 us, maximo 17 us
+I (46145) Robo: laco: media 10 us, maximo 17 us
+I (47145) Robo: laco: media 10 us, maximo 17 us
+I (48145) Robo: laco: media 10 us, maximo 17 us
+I (49145) Robo: laco: media 10 us, maximo 17 us
+I (50145) Robo: laco: media 10 us, maximo 17 us
+I (51145) Robo: laco: media 10 us, maximo 17 us
+I (52145) Robo: laco: media 10 us, maximo 17 us
+I (53145) Robo: laco: media 10 us, maximo 17 us
+I (54145) Robo: laco: media 10 us, maximo 17 us
+I (55145) Robo: laco: media 10 us, maximo 17 us
+I (56145) Robo: laco: media 10 us, maximo 17 us
+I (57145) Robo: laco: media 10 us, maximo 17 us
+I (58145) Robo: laco: media 10 us, maximo 17 us
+I (59145) Robo: laco: media 10 us, maximo 17 us
+I (60145) Robo: laco: media 10 us, maximo 17 us
+I (61145) Robo: laco: media 10 us, maximo 17 us
+I (62145) Robo: laco: media 10 us, maximo 17 us
+I (63145) Robo: laco: media 10 us, maximo 17 us
+I (64145) Robo: laco: media 10 us, maximo 17 us
+I (65145) Robo: laco: media 10 us, maximo 17 us
+I (66145) Robo: laco: media 10 us, maximo 17 us
+I (67145) Robo: laco: media 10 us, maximo 17 us
+I (68145) Robo: laco: media 10 us, maximo 17 us
+I (69145) Robo: laco: media 10 us, maximo 17 us
+I (70145) Robo: laco: media 10 us, maximo 17 us
+I (71145) Robo: laco: media 10 us, maximo 17 us
+I (72145) Robo: laco: media 10 us, maximo 17 us
+I (73145) Robo: laco: media 10 us, maximo 17 us
+I (74145) Robo: laco: media 10 us, maximo 17 us
+I (75145) Robo: laco: media 10 us, maximo 17 us
+I (76145) Robo: laco: media 10 us, maximo 17 us
+I (77145) Robo: laco: media 10 us, maximo 17 us
+I (78145) Robo: laco: media 10 us, maximo 17 us
+I (79145) Robo: laco: media 10 us, maximo 17 us
+I (80145) Robo: laco: media 10 us, maximo 17 us
+I (81145) Robo: laco: media 10 us, maximo 17 us
+I (82145) Robo: laco: media 10 us, maximo 17 us
+I (83145) Robo: laco: media 10 us, maximo 17 us
+I (84145) Robo: laco: media 10 us, maximo 17 us
+I (85145) Robo: laco: media 10 us, maximo 17 us
+I (86145) Robo: laco: media 10 us, maximo 17 us
+I (87145) Robo: laco: media 10 us, maximo 17 us
+I (88145) Robo: laco: media 10 us, maximo 17 us
+I (89145) Robo: laco: media 10 us, maximo 17 us
+I (90145) Robo: laco: media 10 us, maximo 17 us
+I (91145) Robo: laco: media 10 us, maximo 17 us
+I (92145) Robo: laco: media 10 us, maximo 17 us
+I (93145) Robo: laco: media 10 us, maximo 17 us
+I (94145) Robo: laco: media 10 us, maximo 17 us
+I (95145) Robo: laco: media 10 us, maximo 17 us
+I (96145) Robo: laco: media 10 us, maximo 17 us
+I (97145) Robo: laco: media 10 us, maximo 17 us
+I (98145) Robo: laco: media 10 us, maximo 17 us
+I (99145) Robo: laco: media 10 us, maximo 17 us
+I (100145) Robo: laco: media 10 us, maximo 17 us
+I (101145) Robo: laco: media 10 us, maximo 17 us
+I (102145) Robo: laco: media 10 us, maximo 17 us
+I (103145) Robo: laco: media 10 us, maximo 17 us
+I (104145) Robo: laco: media 10 us, maximo 17 us
+I (105145) Robo: laco: media 10 us, maximo 17 us
+I (106145) Robo: laco: media 10 us, maximo 17 us
+I (107145) Robo: laco: media 10 us, maximo 17 us
+I (108145) Robo: laco: media 10 us, maximo 17 us
+I (109145) Robo: laco: media 10 us, maximo 17 us
+I (110145) Robo: laco: media 10 us, maximo 17 us
+I (111145) Robo: laco: media 10 us, maximo 17 us
+I (112145) Robo: laco: media 10 us, maximo 17 us
+I (113145) Robo: laco: media 10 us, maximo 17 us
+I (114145) Robo: laco: media 10 us, maximo 17 us
+I (115145) Robo: laco: media 10 us, maximo 17 us
+I (116145) Robo: laco: media 10 us, maximo 17 us
+I (117145) Robo: laco: media 10 us, maximo 17 us
+I (118145) Robo: laco: media 10 us, maximo 17 us
+I (119145) Robo: laco: media 10 us, maximo 17 us
+I (120145) Robo: laco: media 10 us, maximo 17 us
+I (121145) Robo: laco: media 10 us, maximo 17 us
+I (122145) Robo: laco: media 10 us, maximo 17 us

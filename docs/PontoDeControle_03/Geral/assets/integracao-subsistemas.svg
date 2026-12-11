@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Inter, Roboto, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Integração dos subsistemas do robô de sumô do Grupo 03</title>
+  <desc id="d">Quatro subsistemas (Estruturas, Energia, Eletrônica e Software) ligados ao robô integrado no centro, com as interfaces entre eles: fixação e posição dos sensores, barramentos de 12, 5 e 3,3 volts, pinos GPIO, I2C e PWM, e a massa e tração.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+    <style>
+      .box{rx:14;stroke-width:2}
+      .t{font-size:20px;font-weight:700;fill:#0f172a}
+      .s{font-size:13.5px;fill:#334155}
+      .l{font-size:13px;fill:#0f172a;font-weight:600}
+      .ln{stroke:#475569;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="620" fill="#f8fafc"/>
+  <!-- centro -->
+  <rect x="380" y="235" width="240" height="150" class="box" fill="#164e63" stroke="#0b2e3b"/>
+  <text x="500" y="285" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">Robô integrado</text>
+  <text x="500" y="312" text-anchor="middle" font-size="14" fill="#cffafe">2,57 kg · 200 × 200 mm</text>
+  <text x="500" y="334" text-anchor="middle" font-size="14" fill="#cffafe">autônomo · ESP32-S3</text>
+  <text x="500" y="356" text-anchor="middle" font-size="14" fill="#cffafe">firmware main ce483ec</text>
+  <!-- Estruturas -->
+  <rect x="40" y="40" width="270" height="150" class="box" fill="#fef3c7" stroke="#d97706"/>
+  <text x="60" y="75" class="t">Estruturas</text>
+  <text x="60" y="102" class="s">Chassi em ACM 3 mm, 2 andares</text>
+  <text x="60" y="124" class="s">Rampas em Al 5052-H32</text>
+  <text x="60" y="146" class="s">Rodas de silicone moldadas</text>
+  <text x="60" y="168" class="s">2 rodas motrizes + rodízio esférico</text>
+  <!-- Energia -->
+  <rect x="690" y="40" width="270" height="150" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="710" y="75" class="t">Energia</text>
+  <text x="710" y="102" class="s">Pack Li-ion 3S3P, 12,6 V, 5,4 Ah</text>
+  <text x="710" y="124" class="s">BMS 40 A · fusível · chave geral</text>
+  <text x="710" y="146" class="s">Buck 12→5 V + linear 5→3,3 V</text>
+  <text x="710" y="168" class="s">Autonomia ≈ 14 min a 18 A</text>
+  <!-- Eletrônica -->
+  <rect x="690" y="430" width="270" height="150" class="box" fill="#e0e7ff" stroke="#4f46e5"/>
+  <text x="710" y="465" class="t">Eletrônica</text>
+  <text x="710" y="492" class="s">2 drivers BTS7960 · 2 motores</text>
+  <text x="710" y="514" class="s">4 TCRT5000 (borda)</text>
+  <text x="710" y="536" class="s">2 VL53L1X + 1 VL53L0X (inimigo)</text>
+  <text x="710" y="558" class="s">Placa perfurada soldada · JST/XT60</text>
+  <!-- Software -->
+  <rect x="40" y="430" width="270" height="150" class="box" fill="#fce7f3" stroke="#db2777"/>
+  <text x="60" y="465" class="t">Software</text>
+  <text x="60" y="492" class="s">Máquina de estados + HAL</text>
+  <text x="60" y="514" class="s">Busca · ataque · fuga de borda</text>
+  <text x="60" y="536" class="s">461 testes em host · simulador</text>
+  <text x="60" y="558" class="s">Log gravado na placa</text>
+  <!-- ligações ao centro -->
+  <path class="ln" d="M310 150 L380 260" marker-end="url(#a)"/>
+  <path class="ln" d="M690 150 L620 260" marker-end="url(#a)"/>
+  <path class="ln" d="M690 470 L620 360" marker-end="url(#a)"/>
+  <path class="ln" d="M310 470 L380 360" marker-end="url(#a)"/>
+  <!-- interfaces entre áreas -->
+  <path class="ln" d="M310 90 L690 90" marker-start="url(#a)" marker-end="url(#a)" stroke-dasharray="6 5"/>
+  <text x="500" y="80" text-anchor="middle" class="l">berço da bateria · massa · espaço no 1º andar</text>
+  <path class="ln" d="M825 190 L825 430" marker-start="url(#a)" marker-end="url(#a)" stroke-dasharray="6 5"/>
+  <text x="840" y="300" class="l">barramentos</text>
+  <text x="840" y="318" class="l">12 V · 5 V · 3,3 V</text>
+  <path class="ln" d="M310 520 L690 520" marker-start="url(#a)" marker-end="url(#a)" stroke-dasharray="6 5"/>
+  <text x="500" y="510" text-anchor="middle" class="l">GPIO · PWM 20 kHz · I²C 100 kHz · XSHUT</text>
+  <path class="ln" d="M175 190 L175 430" marker-start="url(#a)" marker-end="url(#a)" stroke-dasharray="6 5"/>
+  <text x="190" y="300" class="l">altura/ângulo dos</text>
+  <text x="190" y="318" class="l">sensores · rodas e rodízio</text>
+  <path class="ln" d="M310 180 L690 440" stroke-dasharray="3 6" stroke="#94a3b8"/>
+  <path class="ln" d="M690 180 L310 440" stroke-dasharray="3 6" stroke="#94a3b8"/>
+  <text x="500" y="420" text-anchor="middle" class="s">suportes dos sensores · roteamento dos cabos · leitura de tensão</text>
+</svg>

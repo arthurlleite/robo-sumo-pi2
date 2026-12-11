@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Banner — Robô de Sumô Autônomo · Grupo 03 · PI2 2026.2</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  @page { size: 90cm 120cm; margin: 0; }
+  :root{
+    --ink:#0f172a; --ink2:#334155; --muted:#64748b; --line:#cbd5e1;
+    --teal:#164e63; --teal2:#0e7490; --teal-l:#ecfeff;
+    --amber:#d97706; --est:#d97706; --ene:#16a34a; --ele:#4f46e5; --sw:#db2777;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#e2e8f0}
+  body{font-family:"Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .poster{width:900px;height:1200px;margin:0 auto;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:relative}
+  /* cabeçalho */
+  header{background:linear-gradient(120deg,#0b2e3b 0%,#164e63 55%,#0e7490 100%);color:#fff;padding:22px 30px 18px;position:relative}
+  header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--est),var(--ene),var(--ele),var(--sw))}
+  .inst{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#a5f3fc;font-weight:600}
+  .inst b{color:#fff}
+  h1{font-size:31px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:10px 0 6px}
+  h1 span{color:#67e8f9}
+  .sub{font-size:13px;color:#cffafe;margin-bottom:10px}
+  .authors{font-size:8.2px;line-height:1.5;color:#e0f2fe}
+  .authors b{color:#fff;font-weight:700}
+  .prof{font-size:8.6px;color:#a5f3fc;margin-top:4px}
+  /* corpo */
+  main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:16px 22px 10px}
+  .col{display:flex;flex-direction:column;gap:10px;min-height:0}
+  section{border:1px solid var(--line);border-radius:10px;padding:8px 11px 9px;background:#fff}
+  section.fill{flex:1}
+  h2{font-size:13.5px;font-weight:800;color:var(--teal);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;display:flex;align-items:center;gap:7px}
+  h2 i{display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--teal2)}
+  p,li{font-size:9.3px;line-height:1.42;color:var(--ink2)}
+  p+p{margin-top:5px}
+  ul{padding-left:13px} li+li{margin-top:2px}
+  strong{color:var(--ink)}
+  figure{margin-top:6px}
+  figure img{width:100%;display:block;border-radius:6px;border:1px solid var(--line);background:#f8fafc}
+  figcaption{font-size:7.6px;color:var(--muted);margin-top:3px;text-align:center}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .two img{height:84px;object-fit:cover}
+  .area h2 i{background:var(--c)} .area{border-top:4px solid var(--c)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}
+  .kpi{background:var(--teal-l);border-radius:8px;padding:6px 6px 5px;text-align:center}
+  .kpi b{display:block;font-size:17px;font-weight:800;color:var(--teal);line-height:1.1}
+  .kpi span{font-size:7.6px;color:var(--ink2);line-height:1.2;display:block;margin-top:2px}
+  table{width:100%;border-collapse:collapse;font-size:8.6px;margin-top:4px}
+  th{background:var(--teal);color:#fff;text-align:left;padding:3px 5px;font-weight:700}
+  td{padding:2.6px 5px;border-bottom:1px solid #e2e8f0;color:var(--ink2)}
+  td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .bar{display:inline-block;height:6px;border-radius:3px;background:var(--teal2);vertical-align:middle}
+  .ok{color:#15803d;font-weight:700}.pa{color:#b45309;font-weight:700}
+  .phases{display:flex;gap:4px;margin-top:6px}
+  .phases div{flex:1;background:#f1f5f9;border-radius:6px;padding:5px 4px;text-align:center;font-size:7.6px;color:var(--ink2);line-height:1.25;border-top:3px solid var(--teal2)}
+  .phases b{display:block;font-size:9px;color:var(--teal)}
+  .refs li{font-size:7.4px;line-height:1.35}
+  footer{background:#0b2e3b;color:#a5f3fc;font-size:8.4px;padding:7px 22px;display:flex;justify-content:space-between}
+  footer b{color:#fff}
+  @media screen and (max-width:940px){ .poster{transform-origin:top left} }
+</style>
+</head>
+<body>
+<div class="poster">
+  <header>
+    <div class="inst"><span style="display:flex;align-items:center;gap:10px"><img src="unb-simbolo.png" alt="Símbolo da UnB" style="height:26px;background:#fff;padding:3px 5px;border-radius:3px"><span><b>Universidade de Brasília</b> · FCTE</span></span><span>Projeto Integrador 2 · FGA0250 · 2026.2</span></div>
+    <h1>Robô de sumô autônomo de 3 kg:<br><span>integração multidisciplinar</span> de estrutura, energia, eletrônica e software</h1>
+    <div class="sub">Grupo 03 · Engenharias Aeroespacial, Automotiva, Eletrônica, Energia e Software</div>
+    <div class="authors">
+      <b>Estruturas:</b> Giovana do Carmo Damasceno, Matheus Marques Araujo, Diego Baracho Rodovalho Varela, Fernanda Queiroz Sotero Caio ·
+      <b>Eletrônica e Energia:</b> Rodrigo Henrique Klein de Borba Oliveira, Pamela Pitombeira de Castro, Guilherme Almeida Quirino, Raphaela Guimarães de Araújo dos Santos, Ana Luiza Komatsu Aroeira, João Artur Leles Ferreira Pinheiro ·
+      <b>Software:</b> Diego Sousa Leite, Pedro Henrique Fernandino da Silva, João Pedro Ferreira Moraes, Enrico Martins Mantoan Zoratto, Danilo Carvalho Antunes, Douglas Marinho Martins, Letícia Resende da Silva, Marco Tulio Soares de Deus, Gustavo Gontijo Lima, Letícia Torres Soares Martins, Rodrigo Mattos de Figueiredo Ayres Bezerra, João Vitor Lopes Ribeiro, Gabriel Lima da Silva, Gabriel Soares dos Anjos ·
+      <b>Gerência:</b> Paulo Henrique Rossi de Borba (Líder Geral), Arthur Carvalho Leite (Gerente de Qualidade)
+    </div>
+    <div class="prof">Professores: Alex Reis · Evandro Leonardo Silva Teixeira · Rhander Viana · Ricardo Matos Chaim · Sandro Augusto Pavlik Haddad · Rafael Castilho Faria Mendes</div>
+  </header>
+
+  <main>
+    <!-- Coluna 1 -->
+    <div class="col">
+      <section>
+        <h2><i></i>Introdução</h2>
+        <p>No sumô de robôs, dois robôs <strong>autônomos</strong> se enfrentam numa arena de 1,80 × 2,20 m com borda branca de 0,2 m: vence quem empurra o adversário para fora. O desafio da disciplina limita o robô a <strong>3 kg</strong> e <strong>20 × 20 cm</strong> na largada, proíbe comunicação externa e exige espera de <strong>5 ± 0,2 s</strong> com LED vermelho antes do combate.</p>
+      </section>
+      <section>
+        <h2><i></i>Objetivo</h2>
+        <p>Projetar, construir e integrar um robô capaz de <strong>localizar e empurrar o adversário</strong> sem cair da arena, aplicando o ciclo de vida do plano de ensino e as práticas do PMBOK com uma equipe de 26 estudantes de cinco engenharias.</p>
+      </section>
+      <section>
+        <h2><i></i>Metodologia</h2>
+        <p>Aprendizagem baseada em projeto; cada requisito verificado por inspeção, análise, demonstração ou teste (NASA, 2016).</p>
+        <div class="phases">
+          <div><b>Fase 1</b>Problema e requisitos</div>
+          <div><b>Fase 2</b>Arquitetura e gestão (PC1)</div>
+          <div><b>Fase 3</b>Subsistemas e testes (PC2)</div>
+          <div><b>Fase 4</b>Integração na arena (PC3)</div>
+        </div>
+        <figure><img src="../assets/integracao-subsistemas.svg" alt="Diagrama de integração dos quatro subsistemas"><figcaption>Figura 1 — Subsistemas e interfaces do robô integrado.</figcaption></figure>
+      </section>
+      <section class="area fill" style="--c:var(--est)">
+        <h2><i></i>Estruturas</h2>
+        <p>Chassi de dois andares em <strong>ACM de 3 mm</strong> (alumínio-polietileno), rampas de ataque em <strong>Al 5052-H32</strong> e rodas moldadas em <strong>silicone Shore A 30</strong> com cubo de PETG. Torque exigido de 7,74 kgf·cm por motor, contra 8,2 kgf·cm do motor escolhido.</p>
+        <figure><img src="../../../PontoDeControle_02/Estruturas/assets/images/Figura21_AssemblyFinal.png" alt="Desenho de conjunto do robô" style="height:112px;object-fit:cover;object-position:96% 62%"><figcaption>Figura 2 — Conjunto em CAD (200 × 199,5 × 90,5 mm).</figcaption></figure>
+        <div class="two" style="margin-top:6px">
+          <figure style="margin:0"><img src="../../../PontoDeControle_02/Estruturas/assets/images/Figura10_Chassi_pronto.png" alt="Chassi fabricado"><figcaption>Chassi fabricado</figcaption></figure>
+          <figure style="margin:0"><img src="../../../PontoDeControle_02/Estruturas/assets/images/Figura16_Rodas_do_robo.png" alt="Rodas de silicone"><figcaption>Rodas moldadas</figcaption></figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="col">
+      <section class="area" style="--c:var(--ene)">
+        <h2><i></i>Energia</h2>
+        <p>Pack <strong>Li-ion 3S3P</strong> (12,6 V, 5400 mAh, BMS 40 A), fusível e chave geral. Buck 12 → 5 V seguido de regulador linear 5 → 3,3 V para tirar o ruído de chaveamento dos sensores (3,286 V medidos).</p>
+        <figure><img src="../../../PontoDeControle_02/Eletronica-Energia/assets/graficos/autonomia-bateria.png" alt="Gráfico de autonomia por corrente" style="height:120px;object-fit:contain"><figcaption>Figura 3 — Autonomia: 14,4 min a 18 A, contra 5 min exigidos.</figcaption></figure>
+      </section>
+      <section class="area" style="--c:var(--ele)">
+        <h2><i></i>Eletrônica</h2>
+        <p><strong>ESP32-S3</strong>, 2 pontes H <strong>BTS7960</strong> (margem de 135 %) e 2 motores 36GP-3530 de 120 rpm. Borda lida por <strong>4 TCRT5000</strong>; adversário por <strong>2 VL53L1X + 1 VL53L0X</strong> (tempo de voo, independe da cor). Circuito final em placa perfurada soldada, com conectores JST e XT60.</p>
+        <div class="two">
+          <figure style="margin:0"><img src="../../../PontoDeControle_02/Eletronica-Energia/assets/circuitoFinal_frente.jpg" alt="Placa do circuito final"><figcaption>Circuito final</figcaption></figure>
+          <figure style="margin:0"><img src="../../../PontoDeControle_02/Eletronica-Energia/assets/integracao-robo-numerado.png" alt="Motores, drivers e alimentação no robô"><figcaption>Potência integrada ao chassi</figcaption></figure>
+        </div>
+        <figure><img src="../../../PontoDeControle_02/Eletronica-Energia/assets/diagrama_final.png" alt="Esquemático final" style="height:92px;object-fit:cover;object-position:top"><figcaption>Figura 4 — Esquemático final integrado.</figcaption></figure>
+      </section>
+      <section class="area fill" style="--c:var(--sw)">
+        <h2><i></i>Software embarcado</h2>
+        <p>Firmware em camadas com <strong>HAL</strong> e máquina de estados (espera → atraso de 5 s → busca → ataque → fuga de borda). Modo degradado religa sensores sem parar a luta, e um <strong>log gravado na placa</strong> permite rever cada queda. O mesmo código roda num <strong>simulador</strong> 3D calibrado com o robô real.</p>
+        <figure><img src="../../../PontoDeControle_03/Software/assets/simulador/02-robo-de-perto.png" alt="Simulador do firmware" style="height:112px;object-fit:cover;object-position:50% 45%"><figcaption>Figura 5 — Simulador do firmware (versão ce483ec).</figcaption></figure>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <div class="col">
+      <section>
+        <h2><i></i>Resultados</h2>
+        <div class="kpis">
+          <div class="kpi"><b>2,57 kg</b><span>massa final, com lastro (limite 3 kg)</span></div>
+          <div class="kpi"><b>461</b><span>testes em host, 460 passam</span></div>
+          <div class="kpi"><b>5,00 s</b><span>atraso de partida (4995–5001 ms)</span></div>
+          <div class="kpi"><b>80 cm</b><span>alcance do VL53 esquerdo</span></div>
+          <div class="kpi"><b>0</b><span>leituras falsas com 4 rodas</span></div>
+          <div class="kpi"><b>53/60</b><span>largadas simuladas com caixa fora</span></div>
+        </div>
+        <table>
+          <tr><th>Requisito</th><th>Situação</th></tr>
+          <tr><td>Massa e dimensões</td><td class="ok">Atendido</td></tr>
+          <tr><td>Autonomia, sem comunicação externa</td><td class="ok">Atendido</td></tr>
+          <tr><td>Autonomia de 5 min (14,4 min a 18 A, por análise)</td><td class="ok">Atendido</td></tr>
+          <tr><td>Espera de 5 s e LEDs</td><td class="ok">Atendido</td></tr>
+          <tr><td>Busca, ataque e empurrão</td><td class="ok">Atendido</td></tr>
+          <tr><td>Tolerância a falhas dos sensores</td><td class="ok">Atendido</td></tr>
+          <tr><td>Fuga de borda sem queda (01/12)</td><td class="ok">Atendido</td></tr>
+          <tr><td>Empurrão: 10 kg (2 rodas) / 5 kg (4 rodas)</td><td class="pa">Parcial</td></tr>
+        </table>
+      </section>
+      <section>
+        <h2><i></i>Custos</h2>
+        <p>Custo total de <strong>R$ 1.973,97</strong>, todo financiado pelo grupo (<strong>R$ 75,92</strong> por integrante), 63,9 % acima da estimativa do PC1.</p>
+        <table>
+          <tr><th>Área</th><th></th><th style="text-align:right">R$</th></tr>
+          <tr><td>Chassi</td><td><span class="bar" style="width:67px"></span></td><td class="n">600,79</td></tr>
+          <tr><td>Montagem</td><td><span class="bar" style="width:62px"></span></td><td class="n">552,68</td></tr>
+          <tr><td>Tração</td><td><span class="bar" style="width:39px"></span></td><td class="n">346,14</td></tr>
+          <tr><td>Energia</td><td><span class="bar" style="width:28px"></span></td><td class="n">247,44</td></tr>
+          <tr><td>Sensores</td><td><span class="bar" style="width:19px"></span></td><td class="n">166,50</td></tr>
+          <tr><td>Outros</td><td><span class="bar" style="width:7px"></span></td><td class="n">60,42</td></tr>
+        </table>
+      </section>
+      <section>
+        <h2><i></i>Discussão</h2>
+        <p>A integração na arena revelou efeitos invisíveis nos ensaios isolados: sensores a 2 cm do chão viam a <strong>faixa branca como adversário</strong>, o robô de 2 rodas inclinava e gerava ~470 leituras falsas por minuto, e sem as rodas dianteiras o robô empurra 10 kg em vez de 5 kg, mas enxerga pior o adversário. A solução foi a estrutura nova, com os sensores inclinados, e um rodízio esférico no lugar das rodas dianteiras.</p>
+      </section>
+      <section class="fill">
+        <h2><i></i>Conclusões</h2>
+        <ul>
+          <li>O robô integrado cumpre as regras de massa, dimensões, autonomia e largada e luta de forma autônoma.</li>
+          <li>Medir antes de mudar e testar no simulador antes da arena foram decisivos.</li>
+          <li>Com a estrutura nova, o robô não caiu no teste final e terminou o torneio de 02/12 em <strong>3º lugar</strong>.</li>
+        </ul>
+        <h2 style="margin-top:8px"><i></i>Referências</h2>
+        <ul class="refs">
+          <li>PMI. <em>Guia PMBOK</em>. 7. ed. PMI, 2021.</li>
+          <li>NASA. <em>Systems Engineering Handbook</em>, SP-2016-6105 Rev. 2, 2016.</li>
+          <li>PAHL, G. et al. <em>Projeto na engenharia</em>. Blücher, 2011.</li>
+          <li>STMICROELECTRONICS. <em>VL53L1X datasheet</em> DS12385.</li>
+          <li>UnB. <em>Plano de ensino PI2</em> e <em>Regulamento do Sumô de Robôs</em>, 2026.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer><span><b>Repositório e documentação:</b> gitlab.com/unb-esw/fga-pi2/semestre-2026-02/grupo-03</span><span>FIT/FGA · 02/12/2026</span></footer>
+</div>
+</body>
+</html>

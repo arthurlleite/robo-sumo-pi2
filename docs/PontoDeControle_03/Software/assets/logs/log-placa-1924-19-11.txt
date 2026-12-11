@@ -1,0 +1,304 @@
+=== sessao (setor 181, seq 182) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FE FE=0 FD=0 TE=0 TD=0 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 10 us, maximo 34 us
+I (3145) Robo: laco: media 10 us, maximo 38 us
+I (4145) Robo: laco: media 10 us, maximo 38 us
+I (5145) Robo: laco: media 10 us, maximo 36 us
+I (6145) Robo: laco: media 10 us, maximo 38 us
+I (7145) Robo: laco: media 10 us, maximo 36 us
+I (8145) Robo: laco: media 10 us, maximo 38 us
+I (9145) Robo: laco: media 10 us, maximo 36 us
+I (10145) Robo: laco: media 10 us, maximo 38 us
+I (11145) Robo: laco: media 10 us, maximo 36 us
+I (12145) Robo: laco: media 10 us, maximo 38 us
+I (13145) Robo: laco: media 10 us, maximo 36 us
+I (14145) Robo: laco: media 10 us, maximo 38 us
+I (15145) Robo: laco: media 10 us, maximo 36 us
+I (16145) Robo: laco: media 10 us, maximo 38 us
+I (17145) Robo: laco: media 10 us, maximo 36 us
+I (18145) Robo: laco: media 10 us, maximo 38 us
+I (19145) Robo: laco: media 10 us, maximo 36 us
+I (20145) Robo: laco: media 10 us, maximo 38 us
+I (21145) Robo: laco: media 10 us, maximo 36 us
+I (22145) Robo: laco: media 10 us, maximo 38 us
+I (23145) Robo: laco: media 10 us, maximo 36 us
+I (24145) Robo: laco: media 10 us, maximo 38 us
+I (25145) Robo: laco: media 10 us, maximo 36 us
+I (26145) Robo: laco: media 10 us, maximo 38 us
+I (27145) Robo: laco: media 10 us, maximo 36 us
+I (28145) Robo: laco: media 10 us, maximo 38 us
+I (29145) Robo: laco: media 10 us, maximo 36 us
+I (30145) Robo: laco: media 10 us, maximo 38 us
+I (31145) Robo: laco: media 10 us, maximo 36 us
+I (32145) Robo: laco: media 10 us, maximo 38 us
+I (33145) Robo: laco: media 10 us, maximo 36 us
+I (34145) Robo: laco: media 10 us, maximo 38 us
+I (35145) Robo: laco: media 10 us, maximo 36 us
+I (36145) Robo: laco: media 10 us, maximo 38 us
+I (37145) Robo: laco: media 10 us, maximo 36 us
+I (38145) Robo: laco: media 10 us, maximo 38 us
+I (39145) Robo: laco: media 10 us, maximo 36 us
+I (40145) Robo: laco: media 10 us, maximo 38 us
+I (41145) Robo: laco: media 10 us, maximo 36 us
+I (42145) Robo: laco: media 10 us, maximo 38 us
+=== sessao (setor 182, seq 183) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2521) Robo: laco: media 4114 us, maximo 7348 us
+I (3523) Robo: laco: media 4008 us, maximo 8711 us
+I (4521) Robo: laco: media 4003 us, maximo 8669 us
+I (5523) Robo: laco: media 4040 us, maximo 8673 us
+I (6521) Robo: laco: media 4055 us, maximo 6845 us
+I (7018) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (7523) Robo: laco: media 4040 us, maximo 9214 us
+I (8523) Robo: laco: media 4006 us, maximo 8726 us
+I (9521) Robo: laco: media 4032 us, maximo 8682 us
+I (10518) Robo: laco: media 4078 us, maximo 6739 us
+I (11518) Robo: laco: media 4012 us, maximo 8772 us
+I (12020) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (12522) Robo: laco: media 4213 us, maximo 9008 us
+I (13519) Robo: laco: media 4312 us, maximo 9020 us
+I (14521) Robo: laco: media 4370 us, maximo 9010 us
+I (15519) Robo: laco: media 3859 us, maximo 6650 us
+I (16521) Robo: laco: media 3895 us, maximo 6554 us
+I (17524) Robo: laco: media 4469 us, maximo 9022 us
+I (18519) Robo: laco: media 4362 us, maximo 6675 us
+I (18764) Robo: oponente: ESQ a 355 mm
+I (18819) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (18981) Robo: oponente: ESQ_E_DIR a 148 mm
+I (19004) Robo: oponente: CENTRO_ESQ a 163 mm
+I (19034) Robo: oponente: CENTRO a 163 mm
+I (19064) Robo: oponente: CENTRO_ESQ a 132 mm
+I (19096) Robo: oponente: CENTRO a 132 mm
+I (19156) Robo: oponente: CENTRO_ESQ a 122 mm
+I (19224) Robo: oponente: CENTRO a 115 mm
+I (19271) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (19285) Robo: borda: FRENTE_ESQ
+I (19285) Robo: oponente: CENTRO_ESQ a 115 mm
+I (19285) Robo: fuga: plano FRENTE_ESQ, repeticao 0
+I (19286) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (19301) Robo: oponente: CENTRO a 115 mm
+I (19384) Robo: oponente: CENTRO_DIR a 110 mm
+I (19414) Robo: oponente: CENTRO a 110 mm
+I (19454) Robo: oponente: CENTRO_DIR a 109 mm
+I (19501) Robo: oponente: CENTRO a 115 mm
+I (19519) Robo: laco: media 3978 us, maximo 9369 us
+I (19621) Robo: oponente: CENTRO_DIR a 114 mm
+I (19806) Robo: oponente: CENTRO a 104 mm
+I (19861) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (19992) Robo: oponente: ESQ_E_DIR a 193 mm
+I (20034) Robo: oponente: CENTRO a 139 mm
+I (20151) Robo: oponente: CENTRO_ESQ a 122 mm
+I (20184) Robo: oponente: CENTRO a 116 mm
+I (20399) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (20501) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (20502) Robo: fuga: plano FRENTE, repeticao 0
+I (20515) Robo: borda: FRENTE
+I (20519) Robo: laco: media 4038 us, maximo 9389 us
+I (20774) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -100
+I (20994) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -100
+I (21494) Robo: oponente: CENTRO_ESQ a 119 mm
+I (21512) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (21521) Robo: laco: media 4027 us, maximo 9095 us
+I (21551) Robo: oponente: CENTRO a 107 mm
+I (22171) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (22172) Robo: fuga: plano DIREITA, repeticao 0
+I (22180) Robo: borda: FRENTE_DIR
+I (22194) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (22200) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (22254) Robo: oponente: ESQ_E_DIR a 228 mm
+I (22284) Robo: oponente: CENTRO a 137 mm
+I (22359) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (22519) Robo: laco: media 4027 us, maximo 7230 us
+I (22924) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (23021) Robo: oponente: CENTRO_ESQ a 112 mm
+I (23131) Robo: oponente: CENTRO a 115 mm
+I (23140) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (23212) Robo: oponente: CENTRO_DIR a 104 mm
+I (23286) Robo: oponente: CENTRO_ESQ a 113 mm
+I (23414) Robo: oponente: CENTRO a 123 mm
+I (23459) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (23519) Robo: laco: media 4018 us, maximo 9086 us
+I (23951) Robo: oponente: CENTRO_DIR a 122 mm
+I (23992) Robo: oponente: DIR a 197 mm
+I (24002) Robo: oponente: ESQ_E_DIR a 197 mm
+I (24011) Robo: oponente: ESQ a 371 mm
+I (24179) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (24196) Robo: borda: NENHUM
+I (24197) Robo: oponente: ESQ_E_DIR a 180 mm
+I (24222) Robo: oponente: CENTRO a 135 mm
+I (24271) Robo: oponente: CENTRO_ESQ a 135 mm
+I (24301) Robo: oponente: CENTRO a 128 mm
+I (24442) Robo: oponente: ESQ_E_DIR a 180 mm
+I (24484) Robo: oponente: CENTRO a 137 mm
+I (24504) Robo: oponente: ESQ_E_DIR a 215 mm
+I (24522) Robo: laco: media 4042 us, maximo 9374 us
+I (24574) Robo: oponente: ESQ a 228 mm
+I (24741) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (25399) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 30 80
+I (25414) Robo: borda: FRENTE_ESQ
+I (25415) Robo: fuga: plano FRENTE_ESQ, repeticao 1
+I (25415) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (25504) Robo: oponente: ESQ_E_DIR a 428 mm
+I (25504) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (25519) Robo: laco: media 3931 us, maximo 7260 us
+I (25534) Robo: oponente: ESQ a 428 mm
+I (25566) Robo: oponente: DIR a 776 mm
+I (25624) Robo: oponente: ESQ_E_DIR a 496 mm
+I (25651) Robo: oponente: ESQ a 496 mm
+I (25681) Robo: oponente: ESQ_E_DIR a 496 mm
+I (25695) Robo: oponente: DIR a 694 mm
+I (25734) Robo: oponente: nenhum
+I (25742) Robo: bordas FE0 FD0 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (25751) Robo: borda: ESQUERDA
+I (25814) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (25841) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (26014) Robo: oponente: ESQ a 185 mm
+I (26131) Robo: oponente: ESQ_E_DIR a 185 mm
+I (26152) Robo: oponente: CENTRO a 169 mm
+I (26519) Robo: laco: media 4070 us, maximo 9138 us
+I (26544) Robo: oponente: CENTRO_ESQ a 116 mm
+I (26544) Robo: fuga: plano ESQUERDA, repeticao 1
+I (26574) Robo: oponente: CENTRO a 116 mm
+I (26592) Robo: oponente: CENTRO_DIR a 116 mm
+I (26672) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (26724) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (26724) Robo: fuga: plano FRENTE_ESQ, repeticao 1
+I (26732) Robo: borda: FRENTE_ESQ
+I (26751) Robo: oponente: CENTRO a 107 mm
+I (26784) Robo: oponente: CENTRO_DIR a 105 mm
+I (26864) Robo: oponente: CENTRO a 98 mm
+I (26894) Robo: oponente: CENTRO_DIR a 98 mm
+I (26932) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores -100 -30
+I (27254) Robo: oponente: CENTRO a 129 mm
+I (27446) Robo: oponente: CENTRO_ESQ a 127 mm
+I (27481) Robo: oponente: CENTRO a 127 mm
+I (27516) Robo: oponente: CENTRO_ESQ a 129 mm
+I (27519) Robo: laco: media 4074 us, maximo 9138 us
+I (27534) Robo: oponente: ESQ a 214 mm
+I (27549) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (27604) Robo: oponente: CENTRO_ESQ a 166 mm
+I (27631) Robo: oponente: CENTRO a 166 mm
+I (27902) Robo: oponente: CENTRO_DIR a 109 mm
+I (28069) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28124) Robo: oponente: CENTRO a 117 mm
+I (28156) Robo: oponente: CENTRO_DIR a 43 mm
+I (28184) Robo: oponente: CENTRO a 97 mm
+I (28404) Robo: oponente: nenhum
+I (28519) Robo: laco: media 4035 us, maximo 9201 us
+I (28604) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28610) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28632) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28640) Robo: borda: INCONSISTENTE
+I (28692) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (28700) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (28711) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (28739) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (28750) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (28802) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28881) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28892) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28899) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28911) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28932) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (28941) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (28959) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (28982) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29001) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29010) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29024) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29084) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29099) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29114) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29129) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29142) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29159) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29171) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29184) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29214) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29231) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29244) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29259) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29279) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (29519) Robo: laco: media 4290 us, maximo 9153 us
+I (29952) Robo: fuga: plano FRENTE, repeticao 1
+I (30519) Robo: laco: media 4219 us, maximo 6906 us
+I (31519) Robo: laco: media 4069 us, maximo 9057 us
+I (32519) Robo: laco: media 4132 us, maximo 9405 us
+=== sessao (setor 185, seq 186) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FE FE=0 FD=0 TE=0 TD=0 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 9 us, maximo 35 us
+I (3145) Robo: laco: media 9 us, maximo 39 us
+I (4145) Robo: laco: media 9 us, maximo 39 us
+I (5145) Robo: laco: media 9 us, maximo 37 us
+I (6145) Robo: laco: media 9 us, maximo 39 us
+I (7145) Robo: laco: media 9 us, maximo 37 us
+I (8145) Robo: laco: media 9 us, maximo 39 us
+I (9145) Robo: laco: media 9 us, maximo 37 us
+I (10145) Robo: laco: media 9 us, maximo 39 us
+I (11145) Robo: laco: media 9 us, maximo 37 us
+I (12145) Robo: laco: media 9 us, maximo 39 us
+I (13145) Robo: laco: media 9 us, maximo 37 us
+I (14145) Robo: laco: media 9 us, maximo 39 us
+I (15145) Robo: laco: media 9 us, maximo 37 us
+I (16145) Robo: laco: media 9 us, maximo 39 us
+I (17145) Robo: laco: media 9 us, maximo 37 us
+I (18145) Robo: laco: media 9 us, maximo 39 us
+I (19145) Robo: laco: media 9 us, maximo 37 us
+I (20145) Robo: laco: media 9 us, maximo 39 us
+I (21145) Robo: laco: media 9 us, maximo 37 us
+I (22145) Robo: laco: media 9 us, maximo 39 us
+I (23145) Robo: laco: media 9 us, maximo 37 us
+I (24145) Robo: laco: media 9 us, maximo 39 us
+I (25145) Robo: laco: media 9 us, maximo 37 us
+I (26145) Robo: laco: media 9 us, maximo 39 us
+I (27145) Robo: laco: media 9 us, maximo 37 us
+I (28145) Robo: laco: media 9 us, maximo 39 us
+I (29145) Robo: laco: media 9 us, maximo 37 us
+I (30145) Robo: laco: media 9 us, maximo 39 us
+I (31145) Robo: laco: media 9 us, maximo 37 us
+I (32145) Robo: laco: media 9 us, maximo 39 us
+I (33145) Robo: laco: media 9 us, maximo 37 us
+I (34145) Robo: laco: media 9 us, maximo 39 us
+I (35145) Robo: laco: media 9 us, maximo 37 us
+I (36145) Robo: laco: media 9 us, maximo 39 us
+I (37145) Robo: laco: media 9 us, maximo 37 us
+I (38145) Robo: laco: media 9 us, maximo 39 us
+I (39145) Robo: laco: media 9 us, maximo 37 us
+I (40145) Robo: laco: media 9 us, maximo 39 us
+I (41145) Robo: laco: media 9 us, maximo 37 us
+I (42145) Robo: laco: media 9 us, maximo 39 us
+I (43145) Robo: laco: media 9 us, maximo 37 us
+I (44145) Robo: laco: media 9 us, maximo 39 us
+I (45145) Robo: laco: media 9 us, maximo 37 us
+I (46145) Robo: laco: media 9 us, maximo 39 us
+I (47145) Robo: laco: media 9 us, maximo 37 us
+I (48145) Robo: laco: media 9 us, maximo 39 us
+I (49145) Robo: laco: media 9 us, maximo 37 us
+I (50145) Robo: laco: media 9 us, maximo 39 us
+I (51145) Robo: laco: media 9 us, maximo 37 us
+I (52145) Robo: laco: media 9 us, maximo 39 us
+I (53145) Robo: laco: media 9 us, maximo 37 us
+I (54145) Robo: laco: media 9 us, maximo 39 us
+I (55145) Robo: laco: media 9 us, maximo 37 us
+I (56145) Robo: laco: media 9 us, maximo 39 us
+I (57145) Robo: laco: media 9 us, maximo 37 us
+I (58145) Robo: laco: media 9 us, maximo 39 us
+I (59145) Robo: laco: media 9 us, maximo 37 us
+I (60145) Robo: laco: media 9 us, maximo 39 us
+I (61145) Robo: laco: media 9 us, maximo 37 us
+I (62145) Robo: laco: media 9 us, maximo 39 us
+I (63145) Robo: laco: media 9 us, maximo 37 us
+I (64145) Robo: laco: media 9 us, maximo 39 us
+I (65145) Robo: laco: media 9 us, maximo 37 us
+I (66145) Robo: laco: media 9 us, maximo 39 us
+I (67145) Robo: laco: media 9 us, maximo 37 us

@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="sumo-fsm-v2" name="Maquina de Estados">
+    <mxGraphModel dx="1605" dy="1207" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="Máquina de Estados — Robô de Sumô Autônomo" vertex="1">
+          <mxGeometry height="40" width="920" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="composite" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=15;fontStyle=1;fillColor=#F7F7F7;strokeColor=#9E9E9E;dashed=1;fontColor=#616161;" value="COMBATE" vertex="1">
+          <mxGeometry height="330" width="920" x="300" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="inicio" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="745" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s_init" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#5A5A5A;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;INICIALIZACAO&lt;/b&gt;&#xa;Autoteste dos sensores" vertex="1">
+          <mxGeometry height="80" width="280" x="620" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="s_falha" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#B03030;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;FALHA&lt;/b&gt;&#xa;Motores desabilitados" vertex="1">
+          <mxGeometry height="80" width="240" x="1060" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="s_espera" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#7F8C8D;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;ESPERA&lt;/b&gt;&#xa;LED vermelho aceso" vertex="1">
+          <mxGeometry height="80" width="280" x="620" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="s_atraso" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#C9A227;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;ATRASO_PARTIDA&lt;/b&gt;&#xa;Imóvel, LED vermelho aceso" vertex="1">
+          <mxGeometry height="80" width="280" x="620" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="s_busca" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#2E7D6B;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;BUSCA&lt;/b&gt;&#xa;Varredura, LED verde aceso" vertex="1">
+          <mxGeometry height="80" width="250" x="635" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="s_fuga" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#E8963C;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;FUGA_BORDA&lt;/b&gt;&#xa;Recua e reorienta" vertex="1">
+          <mxGeometry height="80" width="250" x="340" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="s_ataque" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#A0522D;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;ATAQUE&lt;/b&gt;&#xa;Empurra o oponente" vertex="1">
+          <mxGeometry height="80" width="250" x="930" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="s_parada" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=14;fillColor=#8B2D2D;strokeColor=none;fontColor=#FFFFFF;" value="&lt;b&gt;PARADA_SEGURA&lt;/b&gt;&#xa;Motores parados e desabilitados" vertex="1">
+          <mxGeometry height="80" width="280" x="620" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="fim" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="745" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" source="inicio" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#424242;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s_init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" edge="1" parent="1" source="s_init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#424242;strokeWidth=2;fontSize=13;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_espera" value="autoteste concluído">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" edge="1" parent="1" source="s_init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B03030;strokeWidth=2;fontSize=13;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_falha" value="falha no autoteste">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" edge="1" parent="1" source="s_espera" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#424242;strokeWidth=2;fontSize=13;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_atraso" value="botão de partida pressionado">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" edge="1" parent="1" source="s_atraso" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#424242;strokeWidth=2;fontSize=13;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_busca" value="5 s ± 0,2 s decorridos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" edge="1" parent="1" source="s_busca" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#A0522D;strokeWidth=2;fontSize=13;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_ataque" value="oponente detectado">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="908" y="700" />
+              <mxPoint x="908" y="808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t6" edge="1" parent="1" source="s_ataque" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#A0522D;strokeWidth=2;fontSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_busca" value="perde contato">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1055" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t7" edge="1" parent="1" source="s_busca" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#E8963C;strokeWidth=2;fontSize=13;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_fuga" value="borda detectada">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="612" y="700" />
+              <mxPoint x="612" y="808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t8" edge="1" parent="1" source="s_fuga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#E8963C;strokeWidth=2;fontSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_busca" value="manobra concluída">
+          <mxGeometry relative="1" x="0.0867" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="465" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9" edge="1" parent="1" source="s_ataque" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#E8963C;strokeWidth=3;fontSize=13;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_fuga" value="borda detectada (prioritária)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" edge="1" parent="1" source="composite" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#8B2D2D;strokeWidth=2;fontSize=13;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="s_parada" value="falha detectada">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t11" edge="1" parent="1" source="s_parada" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#424242;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t12" edge="1" parent="1" source="s_falha" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B03030;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="fim">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1380" y="190" />
+              <mxPoint x="1380" y="1135" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nota_kill" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=16;verticalAlign=top;align=left;spacingLeft=10;fontSize=12;fillColor=#FAFAFA;strokeColor=#9E9E9E;" value="&lt;b&gt;Chave de segurança (kill switch)&lt;/b&gt;&#xa;Não gera transição: corta a alimentação. O sistema é&#xa;desenergizado, e não levado a um estado.&#xa;Ao religar, parte de INICIALIZACAO e só se move após&#xa;novo acionamento do botão de partida." vertex="1">
+          <mxGeometry height="130" width="400" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="legenda" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=16;verticalAlign=top;align=left;spacingLeft=10;fontSize=12;fillColor=#FAFAFA;strokeColor=#9E9E9E;" value="&lt;b&gt;Legenda&lt;/b&gt;&#xa;● círculo cheio: estado inicial&#xa;◉ círculo duplo: estado final&#xa;COMBATE: estado composto — a seta que sai da sua borda&#xa;vale para qualquer estado interno." vertex="1">
+          <mxGeometry height="130" width="400" x="80" y="960" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

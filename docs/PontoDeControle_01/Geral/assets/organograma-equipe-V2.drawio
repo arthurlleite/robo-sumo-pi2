@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Organograma" id="0">
+    <mxGraphModel dx="1338" dy="1154" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lider" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5e6b8;strokeColor=#b8860b;fontStyle=1;" value="Líder Geral: &lt;br&gt;Paulo Henrique Rossi de Borba" vertex="1">
+          <mxGeometry height="56" width="300" x="495" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gq" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cceff0;strokeColor=#0891b2;fontStyle=1;" value="Gerente de Qualidade:&lt;br&gt;Arthur Carvalho Leite" vertex="1">
+          <mxGeometry height="56" width="300" x="495" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e_lider_gq" edge="1" parent="1" source="lider" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" target="gq">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iVYXSMvT2Mva1H-Q4ly_-1" edge="1" parent="1" source="area0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="area0_list">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fdebd3;strokeColor=#e67e22;fontStyle=1;" value="Coordenadora da Área de AEROESPACIAL:&amp;nbsp;&lt;div&gt;Giovana do Carmo Damasceno&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="290" x="20" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gq_area0" edge="1" parent="1" source="gq" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="area0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area0_list" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#fdebd3;strokeColor=#e67e22;" value="- Matheus Marques Araujo&amp;nbsp;&lt;div&gt;- Diego Baracho Rodovalho Varela&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Fernanda Queiroz Sotero Caio&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="290" x="20" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="iVYXSMvT2Mva1H-Q4ly_-2" edge="1" parent="1" source="area1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="area1_list">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f2e6;strokeColor=#1e8f5f;fontStyle=1;" value="Coordenadora da Área de ENERGIA: &lt;br&gt;Pamela Pitombeira de Castro" vertex="1">
+          <mxGeometry height="56" width="290" x="340" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gq_area1" edge="1" parent="1" source="gq" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" target="area1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area1_list" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#d9f2e6;strokeColor=#1e8f5f;" value="- Guilherme Almeida Quirino" vertex="1">
+          <mxGeometry height="35" width="290" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="area2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontStyle=1;" value="&amp;nbsp;Coordenador da Área de ELETRÔNICA:&lt;br&gt;&amp;nbsp;Rodrigo H. Klein de Borba Oliveira" vertex="1">
+          <mxGeometry height="56" width="290" x="660" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gq_area2" edge="1" parent="1" source="gq" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" target="area2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area2_list" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#dbeafe;strokeColor=#2563eb;" value="- João Artur Leles Ferreira Pinheiro&amp;nbsp;&lt;div&gt;- Arthur Carvalho Leite (Gerente de Qualidade)&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Paulo Henrique Rossi de Borba (Líder Geral)&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Raphaela Guimarães de Araújo dos Santos&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Ana Luiza Komatsu Aroeira&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="290" x="660" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="iVYXSMvT2Mva1H-Q4ly_-4" edge="1" parent="1" source="area3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="area3_list">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede4f7;strokeColor=#7c3aed;fontStyle=1;" value="Coordenador da Área de SOFTWARE:&lt;div&gt;Diego Sousa Leite&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="290" x="980" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gq_area3" edge="1" parent="1" source="gq" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="area3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="area3_list" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#ede4f7;strokeColor=#7c3aed;" value="- Pedro Henrique Fenandino da Silva&amp;nbsp;&lt;div&gt;- João Pedro Ferreira Moraes&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Enrico Martins Mantoan Zoratto&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Danilo Carvalho Antunes&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Douglas Marinho Martins&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Letícia Resende da Silva&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Marco Tulio Soares de Deus&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Gustavo Gontijo Lima&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Letícia Torres Soares Martins&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Rodrigo Mattos de Figueiredo Ayres Bezerra&amp;nbsp;&lt;/div&gt;&lt;div&gt;- João Vitor Lopes Ribeiro&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Gabriel Lima da Silva - Gabriel Soares dos Anjos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="202" width="290" x="980" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="iVYXSMvT2Mva1H-Q4ly_-3" edge="1" parent="1" source="area2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.496;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="area2_list">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

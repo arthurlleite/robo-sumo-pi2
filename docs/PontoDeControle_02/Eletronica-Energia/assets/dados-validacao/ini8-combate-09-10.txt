@@ -1,0 +1,2260 @@
+# INI-8 (#90) no protótipo de inimigo, 09/10/2026, firmware combate prototipo-inimigo (main f3249fc)
+
+## Passo 1: boot
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15836
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (29) boot: compile time Oct  9 2026 19:10:09
+I (29) boot: Multicore bootloader
+I (31) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (41) boot.esp32: SPI Flash Size : 4MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c218h ( 49688) map
+I (105) esp_image: segment 1: paddr=0001c240 vaddr=3ffb0000 size=0290ch ( 10508) load
+I (109) esp_image: segment 2: paddr=0001eb54 vaddr=40080000 size=014c4h (  5316) load
+I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=18ba4h (101284) map
+I (151) esp_image: segment 4: paddr=00038bcc vaddr=400814c4 size=0c45ch ( 50268) load
+I (171) esp_image: segment 5: paddr=00045030 vaddr=50000000 size=00020h (    32) load
+I (178) boot: Loaded app from partition at offset 0x10000
+I (178) boot: Disabling RNG early entropy source...
+I (189) cpu_start: Multicore app
+I (197) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+I (198) cpu_start: Pro cpu start user code
+I (198) cpu_start: cpu freq: 160000000 Hz
+I (200) app_init: Application information:
+I (203) app_init: Project name:     robo_sumo
+I (207) app_init: App version:      1
+I (211) app_init: Compile time:     Oct  9 2026 19:10:05
+I (216) app_init: ELF file SHA256:  a17315118...
+I (220) app_init: ESP-IDF:          v5.5.5
+I (224) efuse_init: Min chip rev:     v0.0
+I (228) efuse_init: Max chip rev:     v3.99 
+I (232) efuse_init: Chip rev:         v3.1
+I (236) heap_init: Initializing. RAM available for dynamic allocation:
+I (242) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (247) heap_init: At 3FFB3770 len 0002C890 (178 KiB): DRAM
+I (252) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (258) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (263) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+W (270) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+I (282) spi_flash: detected chip: generic
+I (285) spi_flash: flash io: dio
+I (289) main_task: Started on CPU0
+I (291) main_task: Calling app_main()
+I (294) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (304) main_task: Returned from app_main()
+E (505) i2c.master: I2C bus is still busy but software timeout detected
+W (505) i2c.common: GPIO 21 is not usable, maybe conflict with others
+W (506) i2c.common: GPIO 22 is not usable, maybe conflict with others
+W (670) Robo: Sensores de oponente: 2 de 3 prontos (ESP_ERR_NOT_FOUND)
+I (673) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (673) Robo: VL53 CENTRO: SEM_RESPOSTA, id 0x0000 (esperado 0xEACC)
+I (677) Robo: VL53 DIR: OK, id 0xEACC (esperado 0xEACC)
+W (682) Robo: Autoteste dos VL53: 2 de 3 OK
+I (693) Robo: oponente: ESQ a 607 mm
+I (693) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (703) Robo: oponente: DIR a 576 mm
+W (728) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=1 DIR=0
+I (1678) Robo: laco: media 3399 us, maximo 7085 us
+I (1962) Robo: oponente: ESQ a 572 mm
+I (2678) Robo: laco: media 3384 us, maximo 6580 us
+I (2742) Robo: oponente: DIR a 579 mm
+I (3522) Robo: oponente: ESQ a 573 mm
+I (3678) Robo: laco: media 3348 us, maximo 6442 us
+I (3722) Robo: oponente: DIR a 575 mm
+I (4602) Robo: oponente: ESQ a 561 mm
+I (4678) Robo: laco: media 3348 us, maximo 6440 us
+I (4692) Robo: oponente: DIR a 576 mm
+I (4792) Robo: oponente: ESQ a 561 mm
+I (4892) Robo: oponente: DIR a 577 mm
+I (5678) Robo: laco: media 3388 us, maximo 6572 us
+I (5688) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (5698) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (5772) Robo: oponente: ESQ a 569 mm
+I (6062) Robo: oponente: DIR a 577 mm
+I (6622) Robo: oponente: ESQ a 577 mm
+I (6652) Robo: oponente: DIR a 578 mm
+I (6678) Robo: laco: media 3384 us, maximo 6483 us
+I (6712) Robo: oponente: ESQ a 579 mm
+I (6752) Robo: oponente: DIR a 579 mm
+I (7042) Robo: oponente: ESQ a 567 mm
+I (7142) Robo: oponente: DIR a 577 mm
+I (7242) Robo: oponente: ESQ a 567 mm
+I (7332) Robo: oponente: DIR a 577 mm
+I (7678) Robo: laco: media 3384 us, maximo 6464 us
+
+## Passos 2 a 5
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:01  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02  us, maximo 6485 us
+16:34:02 ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:ets Jul 29 2019 12:21:46
+16:34:02 
+16:34:02 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+16:34:02 configsip: 0, SPIWP:0xee
+16:34:02 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+16:34:02 mode:DIO, clock div:2
+16:34:02 load:0x3fff0030,len:6280
+16:34:02 load:0x40078000,len:15836
+16:34:02 ho 0 tail 12 room 4
+16:34:02 load:0x40080400,len:3920
+16:34:02 entry 0x40080644
+16:34:02 I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+16:34:02 I (29) boot: compile time Oct  9 2026 19:10:09
+16:34:02 I (29) boot: Multicore bootloader
+16:34:02 I (31) boot: chip revision: v3.1
+16:34:02 I (33) boot.esp32: SPI Speed      : 40MHz
+16:34:02 I (37) boot.esp32: SPI Mode       : DIO
+16:34:02 I (41) boot.esp32: SPI Flash Size : 4MB
+16:34:02 I (44) boot: Enabling RNG early entropy source...
+16:34:02 I (49) boot: Partition Table:
+16:34:02 I (51) boot: ## Label            Usage          Type ST Offset   Length
+16:34:02 I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+16:34:02 I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+16:34:02 I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+16:34:02 I (77) boot: End of partition table
+16:34:02 I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c218h ( 49688) map
+16:34:02 I (105) esp_image: segment 1: paddr=0001c240 vaddr=3ffb0000 size=0290ch ( 10508) load
+16:34:02 I (109) esp_image: segment 2: paddr=0001eb54 vaddr=40080000 size=014c4h (  5316) load
+16:34:02 I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=18ba4h (101284) map
+16:34:02 I (151) esp_image: segment 4: paddr=00038bcc vaddr=400814c4 size=0c45ch ( 50268) load
+16:34:02 I (171) esp_image: segment 5: paddr=00045030 vaddr=50000000 size=00020h (    32) load
+16:34:02 I (178) boot: Loaded app from partition at offset 0x10000
+16:34:02 I (178) boot: Disabling RNG early entropy source...
+16:34:02 I (189) cpu_start: Multicore app
+16:34:02 I (197) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+16:34:02 I (198) cpu_start: Pro cpu start user code
+16:34:02 I (198) cpu_start: cpu freq: 160000000 Hz
+16:34:02 I (200) app_init: Application information:
+16:34:02 I (203) app_init: Project name:     robo_sumo
+16:34:02 I (207) app_init: App version:      1
+16:34:02 I (211) app_init: Compile time:     Oct  9 2026 19:10:05
+16:34:02 I (216) app_init: ELF file SHA256:  a17315118...
+16:34:02 I (220) app_init: ESP-IDF:          v5.5.5
+16:34:02 I (224) efuse_init: Min chip rev:     v0.0
+16:34:02 I (228) efuse_init: Max chip rev:     v3.99 
+16:34:02 I (232) efuse_init: Chip rev:         v3.1
+16:34:02 I (236) heap_init: Initializing. RAM available for dynamic allocation:
+16:34:02 I (242) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+16:34:02 I (247) heap_init: At 3FFB3770 len 0002C890 (178 KiB): DRAM
+16:34:02 I (252) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+16:34:02 I (258) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+16:34:02 I (263) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+16:34:02 W (270) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+16:34:02 I (282) spi_flash: detected chip: generic
+16:34:02 I (285) spi_flash: flash io: dio
+16:34:02 I (289) main_task: Started on CPU0
+16:34:02 I (291) main_task: Calling app_main()
+16:34:02 I (294) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+16:34:02 I (304) main_task: Returned from app_main()
+16:34:02 E (462) i2c.master: I2C bus is still busy but software timeout detected
+16:34:02 W (462) i2c.common: GPIO 21 is not usable, maybe conflict with others
+16:34:02 W (463) i2c.common: GPIO 22 is not usable, maybe conflict with others
+16:34:02 W (584) Robo: Sensores de oponente: 2 de 3 prontos (ESP_ERR_NOT_FOUND)
+16:34:02 I (586) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+16:34:02 I (587) Robo: VL53 CENTRO: SEM_RESPOSTA, id 0x0000 (esperado 0xEACC)
+16:34:02 I (590) Robo: VL53 DIR: OK, id 0xEACC (esperado 0xEACC)
+16:34:02 W (595) Robo: Autoteste dos VL53: 2 de 3 OK
+16:34:02 I (610) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+16:34:02 W (641) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=1 DIR=0
+16:34:03 I (1595) Robo: laco: media 3430 us, maximo 10740 us
+16:34:04 I (2595) Robo: laco: media 3381 us, maximo 6448 us
+16:34:05 I (3591) Robo: laco: media 3343 us, maximo 10219 us
+16:34:06 I (4591) Robo: laco: media 3344 us, maximo 10315 us
+16:34:07 I (5591) Robo: laco: media 3343 us, maximo 10255 us
+16:34:07 I (5611) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+16:34:08 I (6591) Robo: laco: media 3380 us, maximo 10248 us
+16:34:09 I (7591) Robo: laco: media 3415 us, maximo 6685 us
+16:34:10 I (8595) Robo: laco: media 3415 us, maximo 6682 us
+16:34:11 I (9591) Robo: laco: media 3377 us, maximo 6464 us
+16:34:12 I (10591) Robo: laco: media 3376 us, maximo 6464 us
+16:34:13 I (11591) Robo: laco: media 3415 us, maximo 6485 us
+16:34:14 I (12591) Robo: laco: media 3376 us, maximo 6462 us
+16:34:15 I (13591) Robo: laco: media 3376 us, maximo 6462 us
+16:34:16 I (14591) Robo: laco: media 3377 us, maximo 6462 us
+16:34:17 I (15599) Robo: laco: media 3453 us, maximo 10248 us
+16:34:18 I (16591) Robo: laco: media 3377 us, maximo 10289 us
+16:34:19 I (17591) Robo: laco: media 3377 us, maximo 10290 us
+16:34:20 I (18591) Robo: laco: media 3376 us, maximo 6464 us
+16:34:21 I (19591) Robo: laco: media 3376 us, maximo 6464 us
+16:34:22 I (20591) Robo: laco: media 3415 us, maximo 6685 us
+16:34:23 I (21591) Robo: laco: media 3377 us, maximo 6500 us
+16:34:24 I (22595) Robo: laco: media 3415 us, maximo 6682 us
+16:34:25 I (23591) Robo: laco: media 3377 us, maximo 6464 us
+16:34:26 I (24591) Robo: laco: media 3415 us, maximo 6485 us
+16:34:27 I (25591) Robo: laco: media 3376 us, maximo 6462 us
+16:34:28 I (26591) Robo: laco: media 3376 us, maximo 6462 us
+16:34:29 I (27591) Robo: laco: media 3376 us, maximo 10248 us
+16:34:30 I (28595) Robo: laco: media 3415 us, maximo 10319 us
+16:34:31 I (29595) Robo: laco: media 3415 us, maximo 6690 us
+16:34:32 I (30591) Robo: laco: media 3377 us, maximo 6464 us
+16:34:33 I (31365) Robo: oponente: DIR a 793 mm
+16:34:33 I (31365) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:33 I (31555) Robo: oponente: nenhum
+16:34:33 I (31555) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:33 I (31591) Robo: laco: media 3380 us, maximo 6474 us
+16:34:34 I (32255) Robo: oponente: DIR a 800 mm
+16:34:34 I (32255) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:34 I (32355) Robo: oponente: nenhum
+16:34:34 I (32355) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:34 I (32455) Robo: oponente: DIR a 765 mm
+16:34:34 I (32455) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:34 I (32591) Robo: laco: media 3378 us, maximo 6474 us
+16:34:35 I (33045) Robo: oponente: nenhum
+16:34:35 I (33045) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:35 I (33145) Robo: oponente: DIR a 762 mm
+16:34:35 I (33145) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:35 I (33591) Robo: laco: media 3413 us, maximo 6666 us
+16:34:36 I (34325) Robo: oponente: nenhum
+16:34:36 I (34325) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:36 I (34425) Robo: oponente: DIR a 758 mm
+16:34:36 I (34425) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:36 I (34591) Robo: laco: media 3374 us, maximo 6474 us
+16:34:37 I (35591) Robo: laco: media 3368 us, maximo 6463 us
+16:34:37 I (35605) Robo: oponente: nenhum
+16:34:37 I (35605) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:37 I (36005) Robo: oponente: DIR a 777 mm
+16:34:37 I (36005) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:38 I (36295) Robo: oponente: nenhum
+16:34:38 I (36295) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:38 I (36395) Robo: oponente: DIR a 763 mm
+16:34:38 I (36395) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:38 I (36495) Robo: oponente: nenhum
+16:34:38 I (36495) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:38 I (36595) Robo: oponente: DIR a 763 mm
+16:34:38 I (36595) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:38 I (36595) Robo: laco: media 3421 us, maximo 6654 us
+16:34:38 I (36785) Robo: oponente: nenhum
+16:34:38 I (36785) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:38 I (36985) Robo: oponente: DIR a 759 mm
+16:34:38 I (36985) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:39 I (37591) Robo: laco: media 3414 us, maximo 6500 us
+16:34:40 I (38591) Robo: laco: media 3368 us, maximo 10241 us
+16:34:41 I (39591) Robo: laco: media 3368 us, maximo 10294 us
+16:34:42 I (40591) Robo: laco: media 3369 us, maximo 10294 us
+16:34:43 I (41595) Robo: laco: media 3407 us, maximo 6484 us
+16:34:43 I (41815) Robo: oponente: nenhum
+16:34:43 I (41815) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:34:43 I (41915) Robo: oponente: DIR a 703 mm
+16:34:43 I (41915) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:34:44 I (42591) Robo: laco: media 3374 us, maximo 6474 us
+16:34:45 I (43595) Robo: laco: media 3407 us, maximo 6663 us
+16:34:46 I (44591) Robo: laco: media 3369 us, maximo 6463 us
+16:34:47 I (45591) Robo: laco: media 3368 us, maximo 6463 us
+16:34:48 I (46591) Robo: laco: media 3407 us, maximo 6666 us
+16:34:49 I (47591) Robo: laco: media 3368 us, maximo 6462 us
+16:34:50 I (48591) Robo: laco: media 3368 us, maximo 6462 us
+16:34:51 I (49591) Robo: laco: media 3369 us, maximo 6501 us
+16:34:52 I (50599) Robo: laco: media 3445 us, maximo 10241 us
+16:34:53 I (51591) Robo: laco: media 3368 us, maximo 10294 us
+16:34:54 I (52591) Robo: laco: media 3369 us, maximo 10241 us
+16:34:55 I (53591) Robo: laco: media 3369 us, maximo 6463 us
+16:34:56 I (54595) Robo: laco: media 3407 us, maximo 6463 us
+16:34:57 I (55591) Robo: laco: media 3369 us, maximo 6462 us
+16:34:58 I (56591) Robo: laco: media 3369 us, maximo 6501 us
+16:34:59 I (57595) Robo: laco: media 3407 us, maximo 6663 us
+16:35:00 I (58591) Robo: laco: media 3369 us, maximo 6463 us
+16:35:01 I (59591) Robo: laco: media 3407 us, maximo 6666 us
+16:35:02 I (60591) Robo: laco: media 3368 us, maximo 6463 us
+16:35:03 I (61591) Robo: laco: media 3368 us, maximo 10241 us
+16:35:04 I (62591) Robo: laco: media 3368 us, maximo 10294 us
+16:35:04 I (62805) Robo: oponente: nenhum
+16:35:04 I (62805) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:05 I (63209) Robo: oponente: DIR a 404 mm
+16:35:05 I (63209) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:05 I (63595) Robo: laco: media 3412 us, maximo 10312 us
+16:35:06 I (64595) Robo: laco: media 3407 us, maximo 6670 us
+16:35:07 I (65375) Robo: oponente: nenhum
+16:35:07 I (65375) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:07 I (65591) Robo: laco: media 3371 us, maximo 6468 us
+16:35:07 I (65875) Robo: oponente: DIR a 709 mm
+16:35:07 I (65875) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:07 I (65945) Robo: oponente: ESQ a 395 mm
+16:35:08 I (66045) Robo: oponente: nenhum
+16:35:08 I (66045) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:08 I (66065) Robo: oponente: DIR a 709 mm
+16:35:08 I (66065) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:08 I (66135) Robo: oponente: ESQ a 395 mm
+16:35:08 I (66235) Robo: oponente: DIR a 458 mm
+16:35:08 I (66335) Robo: oponente: ESQ a 395 mm
+16:35:08 I (66435) Robo: oponente: DIR a 438 mm
+16:35:08 I (66535) Robo: oponente: ESQ a 377 mm
+16:35:08 I (66591) Robo: laco: media 3393 us, maximo 6519 us
+16:35:08 I (66855) Robo: oponente: DIR a 381 mm
+16:35:09 I (67015) Robo: oponente: ESQ a 376 mm
+16:35:09 I (67591) Robo: laco: media 3374 us, maximo 6464 us
+16:35:09 I (67645) Robo: oponente: DIR a 387 mm
+16:35:09 I (67805) Robo: oponente: ESQ a 376 mm
+16:35:09 I (67995) Robo: oponente: DIR a 383 mm
+16:35:10 I (68385) Robo: oponente: ESQ a 377 mm
+16:35:10 I (68475) Robo: oponente: DIR a 385 mm
+16:35:10 I (68591) Robo: laco: media 3419 us, maximo 6667 us
+16:35:11 I (69365) Robo: oponente: ESQ a 392 mm
+16:35:11 I (69465) Robo: oponente: DIR a 394 mm
+16:35:11 I (69591) Robo: laco: media 3373 us, maximo 6462 us
+16:35:12 I (70055) Robo: oponente: ESQ a 373 mm
+16:35:12 I (70145) Robo: oponente: DIR a 392 mm
+16:35:12 I (70345) Robo: oponente: ESQ a 373 mm
+16:35:12 I (70435) Robo: oponente: DIR a 392 mm
+16:35:12 I (70535) Robo: oponente: ESQ a 384 mm
+16:35:12 I (70591) Robo: laco: media 3381 us, maximo 6501 us
+16:35:12 I (70635) Robo: oponente: DIR a 391 mm
+16:35:13 I (71225) Robo: oponente: ESQ a 371 mm
+16:35:13 I (71315) Robo: oponente: DIR a 395 mm
+16:35:13 I (71415) Robo: oponente: ESQ a 379 mm
+16:35:13 I (71595) Robo: laco: media 3417 us, maximo 6658 us
+16:35:13 I (71615) Robo: oponente: DIR a 386 mm
+16:35:14 I (72595) Robo: laco: media 3409 us, maximo 6485 us
+16:35:15 I (73275) Robo: oponente: ESQ a 394 mm
+16:35:15 I (73375) Robo: oponente: DIR a 395 mm
+16:35:15 I (73591) Robo: laco: media 3374 us, maximo 10295 us
+16:35:16 I (74259) Robo: oponente: ESQ a 392 mm
+16:35:16 I (74349) Robo: oponente: DIR a 436 mm
+16:35:16 I (74591) Robo: laco: media 3374 us, maximo 10294 us
+16:35:17 I (75139) Robo: oponente: ESQ a 457 mm
+16:35:17 I (75225) Robo: oponente: DIR a 475 mm
+16:35:17 I (75429) Robo: oponente: nenhum
+16:35:17 I (75429) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:17 I (75591) Robo: laco: media 3376 us, maximo 10294 us
+16:35:18 I (76595) Robo: laco: media 3406 us, maximo 10239 us
+16:35:18 I (76615) Robo: oponente: DIR a 658 mm
+16:35:18 I (76615) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:18 I (76715) Robo: oponente: nenhum
+16:35:18 I (76715) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:18 I (76915) Robo: oponente: DIR a 658 mm
+16:35:18 I (76915) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:19 I (76995) Robo: oponente: ESQ a 450 mm
+16:35:19 I (77275) Robo: oponente: DIR a 444 mm
+16:35:19 I (77591) Robo: laco: media 3383 us, maximo 6659 us
+16:35:20 I (78591) Robo: laco: media 3407 us, maximo 6663 us
+16:35:21 I (79591) Robo: laco: media 3368 us, maximo 6463 us
+16:35:22 I (80591) Robo: laco: media 3368 us, maximo 6463 us
+16:35:23 I (81345) Robo: oponente: nenhum
+16:35:23 I (81345) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:23 I (81395) Robo: oponente: ESQ a 407 mm
+16:35:23 I (81395) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:23 I (81485) Robo: oponente: nenhum
+16:35:23 I (81485) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:23 I (81591) Robo: laco: media 3415 us, maximo 6658 us
+16:35:24 I (82591) Robo: laco: media 3368 us, maximo 6455 us
+16:35:25 I (83591) Robo: laco: media 3368 us, maximo 6456 us
+16:35:26 I (84425) Robo: oponente: ESQ a 436 mm
+16:35:26 I (84425) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:26 I (84515) Robo: oponente: nenhum
+16:35:26 I (84515) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:26 I (84595) Robo: laco: media 3412 us, maximo 6677 us
+16:35:26 I (84615) Robo: oponente: ESQ a 436 mm
+16:35:26 I (84615) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:26 I (84705) Robo: oponente: nenhum
+16:35:26 I (84705) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:27 I (85591) Robo: laco: media 3412 us, maximo 10241 us
+16:35:28 I (86591) Robo: laco: media 3368 us, maximo 10282 us
+16:35:29 I (87591) Robo: laco: media 3368 us, maximo 10282 us
+16:35:30 I (88591) Robo: laco: media 3368 us, maximo 10282 us
+16:35:31 I (89595) Robo: laco: media 3406 us, maximo 6480 us
+16:35:32 I (90591) Robo: laco: media 3368 us, maximo 6456 us
+16:35:33 I (91595) Robo: laco: media 3406 us, maximo 6677 us
+16:35:34 I (92591) Robo: laco: media 3368 us, maximo 6455 us
+16:35:35 I (93215) Robo: oponente: ESQ a 382 mm
+16:35:35 I (93215) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:35 I (93305) Robo: oponente: nenhum
+16:35:35 I (93305) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:35 I (93415) Robo: oponente: ESQ a 425 mm
+16:35:35 I (93415) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:35 I (93505) Robo: oponente: nenhum
+16:35:35 I (93505) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:35 I (93591) Robo: laco: media 3380 us, maximo 6481 us
+16:35:35 I (93905) Robo: oponente: ESQ a 407 mm
+16:35:35 I (93905) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:35 I (93995) Robo: oponente: nenhum
+16:35:35 I (93995) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:36 I (94195) Robo: oponente: ESQ a 407 mm
+16:35:36 I (94195) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:36 I (94285) Robo: oponente: nenhum
+16:35:36 I (94285) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:36 I (94485) Robo: oponente: ESQ a 406 mm
+16:35:36 I (94485) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:36 I (94591) Robo: laco: media 3422 us, maximo 6665 us
+16:35:37 I (94875) Robo: oponente: nenhum
+16:35:37 I (94875) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:37 I (94975) Robo: oponente: ESQ a 409 mm
+16:35:37 I (94975) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:37 I (95265) Robo: oponente: nenhum
+16:35:37 I (95265) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:37 I (95365) Robo: oponente: ESQ a 426 mm
+16:35:37 I (95365) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:37 I (95591) Robo: laco: media 3380 us, maximo 6482 us
+16:35:38 I (96591) Robo: laco: media 3368 us, maximo 6462 us
+16:35:39 I (97591) Robo: laco: media 3369 us, maximo 10242 us
+16:35:39 I (97909) Robo: oponente: nenhum
+16:35:39 I (97909) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:40 I (98005) Robo: oponente: ESQ a 426 mm
+16:35:40 I (98005) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:40 I (98599) Robo: laco: media 3451 us, maximo 10242 us
+16:35:41 I (99591) Robo: laco: media 3368 us, maximo 10295 us
+16:35:42 I (100591) Robo: laco: media 3368 us, maximo 10242 us
+16:35:43 I (101591) Robo: laco: media 3369 us, maximo 6464 us
+16:35:44 I (102591) Robo: laco: media 3368 us, maximo 6464 us
+16:35:45 I (103591) Robo: laco: media 3407 us, maximo 6667 us
+16:35:46 I (104591) Robo: laco: media 3369 us, maximo 6500 us
+16:35:47 I (105591) Robo: laco: media 3407 us, maximo 6662 us
+16:35:48 I (106591) Robo: laco: media 3368 us, maximo 6464 us
+16:35:49 I (107591) Robo: laco: media 3407 us, maximo 6667 us
+16:35:50 I (108591) Robo: laco: media 3368 us, maximo 6462 us
+16:35:51 I (109591) Robo: laco: media 3369 us, maximo 6462 us
+16:35:52 I (110591) Robo: laco: media 3368 us, maximo 10242 us
+16:35:53 I (111599) Robo: laco: media 3445 us, maximo 10311 us
+16:35:54 I (112591) Robo: laco: media 3369 us, maximo 10242 us
+16:35:55 I (113591) Robo: laco: media 3368 us, maximo 6464 us
+16:35:56 I (114525) Robo: oponente: nenhum
+16:35:56 I (114525) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:56 I (114591) Robo: laco: media 3371 us, maximo 6467 us
+16:35:56 I (114625) Robo: oponente: ESQ a 412 mm
+16:35:56 I (114625) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:57 I (115591) Robo: laco: media 3372 us, maximo 6481 us
+16:35:58 I (116085) Robo: oponente: nenhum
+16:35:58 I (116085) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:58 I (116185) Robo: oponente: ESQ a 410 mm
+16:35:58 I (116185) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:58 I (116385) Robo: oponente: nenhum
+16:35:58 I (116385) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:58 I (116485) Robo: oponente: ESQ a 411 mm
+16:35:58 I (116485) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:58 I (116591) Robo: laco: media 3419 us, maximo 6667 us
+16:35:58 I (116775) Robo: oponente: nenhum
+16:35:58 I (116775) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:58 I (116875) Robo: oponente: ESQ a 420 mm
+16:35:58 I (116875) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:59 I (117255) Robo: oponente: nenhum
+16:35:59 I (117255) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:59 I (117365) Robo: oponente: ESQ a 414 mm
+16:35:59 I (117365) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:35:59 I (117465) Robo: oponente: nenhum
+16:35:59 I (117465) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:35:59 I (117591) Robo: laco: media 3383 us, maximo 6481 us
+16:35:59 I (117655) Robo: oponente: ESQ a 414 mm
+16:35:59 I (117655) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:00 I (118135) Robo: oponente: nenhum
+16:36:00 I (118135) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:00 I (118245) Robo: oponente: ESQ a 424 mm
+16:36:00 I (118245) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:00 I (118345) Robo: oponente: nenhum
+16:36:00 I (118345) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:00 I (118595) Robo: laco: media 3419 us, maximo 6489 us
+16:36:00 I (118635) Robo: oponente: ESQ a 382 mm
+16:36:00 I (118635) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:00 I (118735) Robo: oponente: nenhum
+16:36:00 I (118735) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:01 I (119125) Robo: oponente: ESQ a 448 mm
+16:36:01 I (119125) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:01 I (119215) Robo: oponente: nenhum
+16:36:01 I (119215) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:01 I (119315) Robo: oponente: ESQ a 448 mm
+16:36:01 I (119315) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:01 I (119405) Robo: oponente: nenhum
+16:36:01 I (119405) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:01 I (119515) Robo: oponente: ESQ a 434 mm
+16:36:01 I (119515) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:01 I (119591) Robo: laco: media 3389 us, maximo 6482 us
+16:36:01 I (119705) Robo: oponente: nenhum
+16:36:01 I (119705) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:01 I (119805) Robo: oponente: ESQ a 410 mm
+16:36:01 I (119805) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:02 I (120095) Robo: oponente: nenhum
+16:36:02 I (120095) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:02 I (120195) Robo: oponente: ESQ a 408 mm
+16:36:02 I (120195) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:02 I (120385) Robo: oponente: nenhum
+16:36:02 I (120385) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:02 I (120591) Robo: laco: media 3421 us, maximo 6484 us
+16:36:02 I (120885) Robo: oponente: ESQ a 412 mm
+16:36:02 I (120885) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:03 I (120975) Robo: oponente: nenhum
+16:36:03 I (120975) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:03 I (121591) Robo: laco: media 3374 us, maximo 10239 us
+16:36:03 I (121859) Robo: oponente: ESQ a 445 mm
+16:36:03 I (121859) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:04 I (122049) Robo: oponente: nenhum
+16:36:04 I (122049) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:04 I (122591) Robo: laco: media 3375 us, maximo 10302 us
+16:36:04 I (122939) Robo: oponente: ESQ a 435 mm
+16:36:04 I (122939) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:05 I (123039) Robo: oponente: nenhum
+16:36:05 I (123039) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:05 I (123591) Robo: laco: media 3374 us, maximo 10297 us
+16:36:06 I (124305) Robo: oponente: ESQ a 435 mm
+16:36:06 I (124305) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:06 I (124495) Robo: oponente: nenhum
+16:36:06 I (124495) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:06 I (124595) Robo: laco: media 3412 us, maximo 10240 us
+16:36:06 I (124695) Robo: oponente: ESQ a 419 mm
+16:36:06 I (124695) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:06 I (124785) Robo: oponente: nenhum
+16:36:06 I (124785) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:06 I (124895) Robo: oponente: ESQ a 419 mm
+16:36:06 I (124895) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:06 I (124985) Robo: oponente: nenhum
+16:36:06 I (124985) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:07 I (125475) Robo: oponente: ESQ a 448 mm
+16:36:07 I (125475) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:07 I (125565) Robo: oponente: nenhum
+16:36:07 I (125565) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:07 I (125591) Robo: laco: media 3386 us, maximo 6715 us
+16:36:08 I (126255) Robo: oponente: ESQ a 437 mm
+16:36:08 I (126255) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:08 I (126355) Robo: oponente: nenhum
+16:36:08 I (126355) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:08 I (126591) Robo: laco: media 3413 us, maximo 6671 us
+16:36:08 I (126645) Robo: oponente: ESQ a 410 mm
+16:36:08 I (126645) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:08 I (126845) Robo: oponente: nenhum
+16:36:08 I (126845) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:08 I (126945) Robo: oponente: ESQ a 438 mm
+16:36:08 I (126945) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:09 I (127045) Robo: oponente: nenhum
+16:36:09 I (127045) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:09 I (127235) Robo: oponente: ESQ a 438 mm
+16:36:09 I (127235) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:09 I (127335) Robo: oponente: nenhum
+16:36:09 I (127335) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:09 I (127525) Robo: oponente: ESQ a 421 mm
+16:36:09 I (127525) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:09 I (127591) Robo: laco: media 3390 us, maximo 6482 us
+16:36:09 I (127625) Robo: oponente: nenhum
+16:36:09 I (127625) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:09 I (127925) Robo: oponente: ESQ a 386 mm
+16:36:09 I (127925) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:09 I (128015) Robo: oponente: nenhum
+16:36:09 I (128015) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:10 I (128595) Robo: laco: media 3415 us, maximo 6481 us
+16:36:11 I (129055) Robo: oponente: DIR a 694 mm
+16:36:11 I (129055) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:11 I (129591) Robo: laco: media 3372 us, maximo 6474 us
+16:36:12 I (130591) Robo: laco: media 3368 us, maximo 6462 us
+16:36:13 I (131591) Robo: laco: media 3368 us, maximo 6463 us
+16:36:14 I (132015) Robo: oponente: nenhum
+16:36:14 I (132015) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:14 I (132591) Robo: laco: media 3371 us, maximo 6673 us
+16:36:15 I (133591) Robo: laco: media 3444 us, maximo 10492 us
+16:36:16 I (134591) Robo: laco: media 3368 us, maximo 10282 us
+16:36:17 I (135591) Robo: laco: media 3368 us, maximo 10282 us
+16:36:18 I (136591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:19 I (137595) Robo: laco: media 3406 us, maximo 6480 us
+16:36:20 I (138591) Robo: laco: media 3368 us, maximo 6456 us
+16:36:21 I (139591) Robo: laco: media 3368 us, maximo 6677 us
+16:36:22 I (140591) Robo: laco: media 3406 us, maximo 6677 us
+16:36:23 I (141591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:24 I (142591) Robo: laco: media 3406 us, maximo 6677 us
+16:36:25 I (143591) Robo: laco: media 3368 us, maximo 6456 us
+16:36:26 I (144591) Robo: laco: media 3368 us, maximo 10240 us
+16:36:27 I (145591) Robo: laco: media 3368 us, maximo 10240 us
+16:36:28 I (146595) Robo: laco: media 3444 us, maximo 10492 us
+16:36:29 I (147591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:30 I (148591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:31 I (149591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:32 I (150595) Robo: laco: media 3406 us, maximo 6480 us
+16:36:33 I (151591) Robo: laco: media 3368 us, maximo 6456 us
+16:36:34 I (152591) Robo: laco: media 3368 us, maximo 6456 us
+16:36:35 I (153595) Robo: laco: media 3406 us, maximo 6677 us
+16:36:36 I (154591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:37 I (155591) Robo: laco: media 3406 us, maximo 6677 us
+16:36:38 I (156591) Robo: laco: media 3368 us, maximo 10240 us
+16:36:39 I (157591) Robo: laco: media 3368 us, maximo 10241 us
+16:36:40 I (158591) Robo: laco: media 3368 us, maximo 10282 us
+16:36:41 I (159591) Robo: laco: media 3406 us, maximo 6677 us
+16:36:42 I (160591) Robo: laco: media 3406 us, maximo 6677 us
+16:36:43 I (161591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:44 I (162591) Robo: laco: media 3368 us, maximo 6455 us
+16:36:45 I (163595) Robo: laco: media 3406 us, maximo 6480 us
+16:36:46 I (164591) Robo: laco: media 3368 us, maximo 6456 us
+16:36:47 I (165425) Robo: oponente: DIR a 674 mm
+16:36:47 I (165425) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:47 I (165515) Robo: oponente: nenhum
+16:36:47 I (165515) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:47 I (165591) Robo: laco: media 3374 us, maximo 6474 us
+16:36:48 I (166591) Robo: laco: media 3368 us, maximo 6489 us
+16:36:49 I (167595) Robo: laco: media 3407 us, maximo 6677 us
+16:36:50 I (168591) Robo: laco: media 3406 us, maximo 10240 us
+16:36:50 I (168779) Robo: oponente: DIR a 699 mm
+16:36:50 I (168779) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:50 I (168879) Robo: oponente: nenhum
+16:36:50 I (168879) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:50 I (168975) Robo: oponente: DIR a 699 mm
+16:36:50 I (168975) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:36:51 I (169179) Robo: oponente: ESQ a 458 mm
+16:36:51 I (169269) Robo: oponente: DIR a 454 mm
+16:36:51 I (169469) Robo: oponente: ESQ a 443 mm
+16:36:51 I (169569) Robo: oponente: DIR a 446 mm
+16:36:51 I (169591) Robo: laco: media 3388 us, maximo 10302 us
+16:36:51 I (169655) Robo: oponente: ESQ a 440 mm
+16:36:51 I (169755) Robo: oponente: DIR a 448 mm
+16:36:52 I (170591) Robo: laco: media 3374 us, maximo 10243 us
+16:36:52 I (170735) Robo: oponente: ESQ a 434 mm
+16:36:53 I (171125) Robo: oponente: DIR a 447 mm
+16:36:53 I (171325) Robo: oponente: ESQ a 443 mm
+16:36:53 I (171515) Robo: oponente: DIR a 446 mm
+16:36:53 I (171591) Robo: laco: media 3379 us, maximo 6498 us
+16:36:53 I (171805) Robo: oponente: ESQ a 441 mm
+16:36:54 I (172005) Robo: oponente: DIR a 447 mm
+16:36:54 I (172105) Robo: oponente: ESQ a 437 mm
+16:36:54 I (172295) Robo: oponente: DIR a 447 mm
+16:36:54 I (172395) Robo: oponente: ESQ a 436 mm
+16:36:54 I (172595) Robo: oponente: DIR a 449 mm
+16:36:54 I (172595) Robo: laco: media 3419 us, maximo 6485 us
+16:36:54 I (172685) Robo: oponente: ESQ a 448 mm
+16:36:54 I (172785) Robo: oponente: DIR a 449 mm
+16:36:55 I (173275) Robo: oponente: ESQ a 445 mm
+16:36:55 I (173591) Robo: laco: media 3377 us, maximo 6463 us
+16:36:55 I (173665) Robo: oponente: DIR a 447 mm
+16:36:56 I (174055) Robo: oponente: ESQ a 445 mm
+16:36:56 I (174155) Robo: oponente: DIR a 447 mm
+16:36:56 I (174545) Robo: oponente: ESQ a 447 mm
+16:36:56 I (174595) Robo: oponente: DIR a 444 mm
+16:36:56 I (174595) Robo: laco: media 3417 us, maximo 6663 us
+16:36:56 I (174645) Robo: oponente: ESQ a 442 mm
+16:36:57 I (175591) Robo: laco: media 3372 us, maximo 6464 us
+16:36:57 I (175615) Robo: oponente: DIR a 447 mm
+16:36:57 I (175715) Robo: oponente: ESQ a 410 mm
+16:36:57 I (175915) Robo: oponente: DIR a 447 mm
+16:36:58 I (176205) Robo: oponente: ESQ a 440 mm
+16:36:58 I (176595) Robo: oponente: DIR a 451 mm
+16:36:58 I (176595) Robo: laco: media 3417 us, maximo 6484 us
+16:36:58 I (176755) Robo: oponente: nenhum
+16:36:58 I (176755) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:36:59 I (177591) Robo: laco: media 3371 us, maximo 6464 us
+16:37:00 I (178591) Robo: laco: media 3368 us, maximo 6456 us
+16:37:01 I (179035) Robo: oponente: DIR a 564 mm
+16:37:01 I (179035) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:01 I (179429) Robo: oponente: nenhum
+16:37:01 I (179429) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:01 I (179591) Robo: laco: media 3374 us, maximo 10240 us
+16:37:02 I (180591) Robo: laco: media 3368 us, maximo 10252 us
+16:37:03 I (181591) Robo: laco: media 3444 us, maximo 10492 us
+16:37:04 I (182591) Robo: laco: media 3368 us, maximo 10240 us
+16:37:05 I (183591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:06 I (184591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:07 I (185591) Robo: laco: media 3406 us, maximo 6677 us
+16:37:08 I (186085) Robo: oponente: ESQ a 46 mm
+16:37:08 I (186085) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:08 I (186591) Robo: laco: media 3372 us, maximo 6481 us
+16:37:08 I (186755) Robo: oponente: nenhum
+16:37:08 I (186755) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:09 I (187591) Robo: laco: media 3371 us, maximo 6500 us
+16:37:10 I (188591) Robo: laco: media 3406 us, maximo 6677 us
+16:37:11 I (189595) Robo: laco: media 3406 us, maximo 6480 us
+16:37:12 I (190591) Robo: laco: media 3368 us, maximo 6456 us
+16:37:13 I (191591) Robo: laco: media 3368 us, maximo 10241 us
+16:37:14 I (192591) Robo: laco: media 3368 us, maximo 10282 us
+16:37:15 I (193591) Robo: laco: media 3368 us, maximo 10240 us
+16:37:16 I (194595) Robo: laco: media 3445 us, maximo 6677 us
+16:37:17 I (195591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:18 I (196591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:19 I (197591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:20 I (198591) Robo: laco: media 3406 us, maximo 6480 us
+16:37:21 I (199591) Robo: laco: media 3368 us, maximo 6456 us
+16:37:22 I (200591) Robo: laco: media 3368 us, maximo 6456 us
+16:37:23 I (201595) Robo: laco: media 3406 us, maximo 6489 us
+16:37:24 I (202595) Robo: laco: media 3406 us, maximo 6480 us
+16:37:25 I (203591) Robo: laco: media 3368 us, maximo 10240 us
+16:37:26 I (204591) Robo: laco: media 3368 us, maximo 10282 us
+16:37:27 I (205591) Robo: laco: media 3368 us, maximo 10240 us
+16:37:28 I (206591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:28 I (206705) Robo: oponente: ESQ a 102 mm
+16:37:28 I (206705) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:29 I (207591) Robo: laco: media 3410 us, maximo 6677 us
+16:37:30 I (208591) Robo: laco: media 3369 us, maximo 6500 us
+16:37:31 I (209245) Robo: oponente: nenhum
+16:37:31 I (209245) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:31 I (209591) Robo: laco: media 3409 us, maximo 6655 us
+16:37:32 I (210591) Robo: laco: media 3368 us, maximo 6454 us
+16:37:33 I (211591) Robo: laco: media 3406 us, maximo 6677 us
+16:37:34 I (212255) Robo: oponente: DIR a 87 mm
+16:37:34 I (212255) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:34 I (212591) Robo: laco: media 3372 us, maximo 6500 us
+16:37:35 I (213325) Robo: oponente: nenhum
+16:37:35 I (213325) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:35 I (213591) Robo: laco: media 3371 us, maximo 6484 us
+16:37:36 I (214591) Robo: laco: media 3368 us, maximo 10241 us
+16:37:37 I (215599) Robo: laco: media 3444 us, maximo 10308 us
+16:37:38 I (216591) Robo: laco: media 3368 us, maximo 10282 us
+16:37:39 I (217591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:40 I (218591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:41 I (219591) Robo: laco: media 3368 us, maximo 6455 us
+16:37:42 I (220591) Robo: laco: media 3406 us, maximo 6677 us
+16:37:43 I (221591) Robo: laco: media 3368 us, maximo 6456 us
+16:37:44 I (222015) Robo: oponente: DIR a 464 mm
+16:37:44 I (222015) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:44 I (222591) Robo: laco: media 3372 us, maximo 6489 us
+16:37:45 I (222995) Robo: oponente: nenhum
+16:37:45 I (222995) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:45 I (223591) Robo: laco: media 3409 us, maximo 6663 us
+16:37:46 I (224591) Robo: laco: media 3406 us, maximo 6677 us
+16:37:47 I (225165) Robo: oponente: DIR a 362 mm
+16:37:47 I (225165) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:47 I (225591) Robo: laco: media 3372 us, maximo 10241 us
+16:37:48 I (226045) Robo: oponente: nenhum
+16:37:48 I (226045) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:48 I (226549) Robo: oponente: DIR a 180 mm
+16:37:48 I (226549) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:37:48 I (226591) Robo: laco: media 3373 us, maximo 10260 us
+16:37:49 I (227039) Robo: oponente: nenhum
+16:37:49 I (227039) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:37:49 I (227591) Robo: laco: media 3371 us, maximo 10303 us
+16:37:50 I (228595) Robo: laco: media 3407 us, maximo 10303 us
+16:37:51 I (229595) Robo: laco: media 3407 us, maximo 6681 us
+16:37:52 I (230591) Robo: laco: media 3369 us, maximo 6456 us
+16:37:53 I (231591) Robo: laco: media 3369 us, maximo 6456 us
+16:37:54 I (232591) Robo: laco: media 3369 us, maximo 6456 us
+16:37:55 I (233591) Robo: laco: media 3407 us, maximo 6678 us
+16:37:56 I (234591) Robo: laco: media 3368 us, maximo 6454 us
+16:37:57 I (235591) Robo: laco: media 3369 us, maximo 6454 us
+16:37:58 I (236595) Robo: laco: media 3407 us, maximo 6674 us
+16:37:59 I (237591) Robo: laco: media 3407 us, maximo 10240 us
+16:38:00 I (238591) Robo: laco: media 3368 us, maximo 10240 us
+16:38:01 I (239591) Robo: laco: media 3368 us, maximo 10281 us
+16:38:02 I (240591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:03 I (241595) Robo: laco: media 3407 us, maximo 6477 us
+16:38:04 I (242591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:05 I (243595) Robo: laco: media 3407 us, maximo 6674 us
+16:38:06 I (244591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:07 I (245591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:08 I (246591) Robo: laco: media 3407 us, maximo 6678 us
+16:38:09 I (247591) Robo: laco: media 3368 us, maximo 6454 us
+16:38:10 I (248591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:11 I (249591) Robo: laco: media 3369 us, maximo 10240 us
+16:38:12 I (250591) Robo: laco: media 3445 us, maximo 10495 us
+16:38:13 I (251591) Robo: laco: media 3368 us, maximo 10240 us
+16:38:14 I (252591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:15 I (253591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:16 I (254595) Robo: laco: media 3407 us, maximo 6477 us
+16:38:17 I (255591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:18 I (256591) Robo: laco: media 3369 us, maximo 6492 us
+16:38:19 I (257595) Robo: laco: media 3407 us, maximo 6674 us
+16:38:20 I (258591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:21 I (259591) Robo: laco: media 3407 us, maximo 6678 us
+16:38:22 I (260591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:23 I (261591) Robo: laco: media 3368 us, maximo 10240 us
+16:38:24 I (262591) Robo: laco: media 3368 us, maximo 10281 us
+16:38:25 I (263591) Robo: laco: media 3407 us, maximo 10302 us
+16:38:26 I (264595) Robo: laco: media 3407 us, maximo 6674 us
+16:38:27 I (265591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:28 I (266591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:29 I (267595) Robo: laco: media 3407 us, maximo 6477 us
+16:38:30 I (268591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:31 I (269591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:32 I (270591) Robo: laco: media 3369 us, maximo 6492 us
+16:38:33 I (271595) Robo: laco: media 3407 us, maximo 6675 us
+16:38:34 I (272591) Robo: laco: media 3407 us, maximo 6681 us
+16:38:35 I (273591) Robo: laco: media 3368 us, maximo 10240 us
+16:38:36 I (274591) Robo: laco: media 3368 us, maximo 10281 us
+16:38:37 I (275591) Robo: laco: media 3369 us, maximo 10240 us
+16:38:38 I (276595) Robo: laco: media 3407 us, maximo 6477 us
+16:38:39 I (277591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:40 I (278591) Robo: laco: media 3407 us, maximo 6674 us
+16:38:41 I (279591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:42 I (280595) Robo: laco: media 3407 us, maximo 6456 us
+16:38:43 I (281591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:43 I (281645) Robo: oponente: DIR a 78 mm
+16:38:43 I (281645) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:44 I (282145) Robo: oponente: nenhum
+16:38:44 I (282145) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:44 I (282535) Robo: oponente: DIR a 73 mm
+16:38:44 I (282535) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:44 I (282591) Robo: laco: media 3377 us, maximo 6500 us
+16:38:44 I (282725) Robo: oponente: nenhum
+16:38:44 I (282725) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:45 I (283591) Robo: laco: media 3371 us, maximo 6464 us
+16:38:46 I (284591) Robo: laco: media 3369 us, maximo 10240 us
+16:38:47 I (285591) Robo: laco: media 3445 us, maximo 10492 us
+16:38:47 I (285789) Robo: oponente: DIR a 156 mm
+16:38:47 I (285789) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:48 I (286179) Robo: oponente: nenhum
+16:38:48 I (286179) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:48 I (286591) Robo: laco: media 3375 us, maximo 10282 us
+16:38:49 I (287591) Robo: laco: media 3369 us, maximo 6468 us
+16:38:50 I (288255) Robo: oponente: DIR a 96 mm
+16:38:50 I (288255) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:50 I (288445) Robo: oponente: nenhum
+16:38:50 I (288445) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:50 I (288525) Robo: oponente: ESQ a 128 mm
+16:38:50 I (288525) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:50 I (288591) Robo: laco: media 3378 us, maximo 6511 us
+16:38:50 I (288715) Robo: oponente: nenhum
+16:38:50 I (288715) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:51 I (289595) Robo: laco: media 3409 us, maximo 6467 us
+16:38:52 I (290591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:53 I (291455) Robo: oponente: ESQ a 120 mm
+16:38:53 I (291455) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:53 I (291591) Robo: laco: media 3372 us, maximo 6498 us
+16:38:53 I (291645) Robo: oponente: nenhum
+16:38:53 I (291645) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:53 I (291905) Robo: oponente: DIR a 87 mm
+16:38:53 I (291905) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:54 I (292395) Robo: oponente: nenhum
+16:38:54 I (292395) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:54 I (292591) Robo: laco: media 3415 us, maximo 6662 us
+16:38:55 I (293591) Robo: laco: media 3369 us, maximo 6454 us
+16:38:56 I (294591) Robo: laco: media 3407 us, maximo 6677 us
+16:38:57 I (295591) Robo: laco: media 3369 us, maximo 6456 us
+16:38:58 I (296591) Robo: laco: media 3369 us, maximo 10240 us
+16:38:58 I (296639) Robo: oponente: DIR a 645 mm
+16:38:58 I (296639) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:58 I (296729) Robo: oponente: nenhum
+16:38:58 I (296729) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:58 I (296829) Robo: oponente: DIR a 645 mm
+16:38:58 I (296829) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:59 I (296929) Robo: oponente: nenhum
+16:38:59 I (296929) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:59 I (297129) Robo: oponente: DIR a 503 mm
+16:38:59 I (297129) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:59 I (297225) Robo: oponente: nenhum
+16:38:59 I (297225) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:38:59 I (297419) Robo: oponente: DIR a 418 mm
+16:38:59 I (297419) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:38:59 I (297591) Robo: laco: media 3390 us, maximo 10318 us
+16:38:59 I (297615) Robo: oponente: nenhum
+16:38:59 I (297615) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:39:00 I (298595) Robo: laco: media 3447 us, maximo 10240 us
+16:39:01 I (298995) Robo: oponente: DIR a 405 mm
+16:39:01 I (298995) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:39:01 I (299585) Robo: oponente: nenhum
+16:39:01 I (299585) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:39:01 I (299591) Robo: laco: media 3374 us, maximo 6475 us
+16:39:02 I (300591) Robo: laco: media 3368 us, maximo 6464 us
+16:39:03 I (301591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:04 I (302595) Robo: laco: media 3407 us, maximo 6480 us
+16:39:05 I (303591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:06 I (304591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:07 I (305595) Robo: laco: media 3407 us, maximo 6489 us
+16:39:08 I (306591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:09 I (307591) Robo: laco: media 3407 us, maximo 6677 us
+16:39:10 I (308591) Robo: laco: media 3368 us, maximo 10241 us
+16:39:11 I (309591) Robo: laco: media 3368 us, maximo 10282 us
+16:39:12 I (310591) Robo: laco: media 3369 us, maximo 10282 us
+16:39:13 I (311591) Robo: laco: media 3407 us, maximo 10240 us
+16:39:14 I (312595) Robo: laco: media 3407 us, maximo 6490 us
+16:39:15 I (313591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:16 I (314591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:17 I (315595) Robo: laco: media 3407 us, maximo 6480 us
+16:39:18 I (316591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:19 I (317591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:20 I (318591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:21 I (319595) Robo: laco: media 3407 us, maximo 6489 us
+16:39:22 I (320591) Robo: laco: media 3407 us, maximo 10240 us
+16:39:23 I (321591) Robo: laco: media 3368 us, maximo 10282 us
+16:39:24 I (322591) Robo: laco: media 3369 us, maximo 10240 us
+16:39:25 I (323591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:26 I (324595) Robo: laco: media 3407 us, maximo 6480 us
+16:39:27 I (325591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:28 I (326595) Robo: laco: media 3407 us, maximo 6677 us
+16:39:29 I (327591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:30 I (328595) Robo: laco: media 3407 us, maximo 6455 us
+16:39:31 I (329591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:32 I (330591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:33 I (331591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:34 I (332591) Robo: laco: media 3368 us, maximo 10240 us
+16:39:35 I (333591) Robo: laco: media 3445 us, maximo 10492 us
+16:39:36 I (334591) Robo: laco: media 3369 us, maximo 10282 us
+16:39:37 I (335591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:38 I (336591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:39 I (337595) Robo: laco: media 3407 us, maximo 6480 us
+16:39:40 I (338591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:41 I (339591) Robo: laco: media 3369 us, maximo 6456 us
+16:39:42 I (340595) Robo: laco: media 3407 us, maximo 6677 us
+16:39:43 I (341591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:44 I (342591) Robo: laco: media 3407 us, maximo 6677 us
+16:39:45 I (343591) Robo: laco: media 3369 us, maximo 10240 us
+16:39:46 I (344591) Robo: laco: media 3368 us, maximo 10240 us
+16:39:47 I (345591) Robo: laco: media 3368 us, maximo 10282 us
+16:39:48 I (346591) Robo: laco: media 3407 us, maximo 10240 us
+16:39:49 I (347595) Robo: laco: media 3407 us, maximo 6677 us
+16:39:50 I (348591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:51 I (349591) Robo: laco: media 3369 us, maximo 6455 us
+16:39:52 I (350595) Robo: laco: media 3407 us, maximo 6455 us
+16:39:53 I (351095) Robo: oponente: ESQ a 124 mm
+16:39:53 I (351095) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:39:53 I (351591) Robo: laco: media 3372 us, maximo 6482 us
+16:39:54 I (351865) Robo: oponente: nenhum
+16:39:54 I (351865) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:39:54 I (352591) Robo: laco: media 3371 us, maximo 6467 us
+16:39:55 I (353591) Robo: laco: media 3369 us, maximo 6489 us
+16:39:56 I (354591) Robo: laco: media 3407 us, maximo 6677 us
+16:39:57 I (355591) Robo: laco: media 3407 us, maximo 6677 us
+16:39:58 I (356591) Robo: laco: media 3368 us, maximo 10282 us
+16:39:59 I (357591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:00 I (358591) Robo: laco: media 3369 us, maximo 10240 us
+16:40:01 I (359591) Robo: laco: media 3407 us, maximo 6480 us
+16:40:02 I (360591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:03 I (361591) Robo: laco: media 3407 us, maximo 6677 us
+16:40:04 I (362591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:05 I (363595) Robo: laco: media 3407 us, maximo 6455 us
+16:40:06 I (364591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:07 I (365591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:08 I (366591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:09 I (367591) Robo: laco: media 3369 us, maximo 10240 us
+16:40:10 I (368591) Robo: laco: media 3445 us, maximo 10492 us
+16:40:11 I (369591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:12 I (370591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:13 I (371591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:14 I (372595) Robo: laco: media 3407 us, maximo 6480 us
+16:40:15 I (373591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:16 I (374591) Robo: laco: media 3369 us, maximo 6489 us
+16:40:17 I (375591) Robo: laco: media 3407 us, maximo 6677 us
+16:40:18 I (376595) Robo: laco: media 3407 us, maximo 6455 us
+16:40:19 I (377591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:20 I (378591) Robo: laco: media 3369 us, maximo 6457 us
+16:40:21 I (379591) Robo: laco: media 3368 us, maximo 10240 us
+16:40:22 I (380591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:23 I (381591) Robo: laco: media 3407 us, maximo 10240 us
+16:40:24 I (382591) Robo: laco: media 3407 us, maximo 6677 us
+16:40:25 I (383591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:26 I (384591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:27 I (385595) Robo: laco: media 3407 us, maximo 6480 us
+16:40:28 I (386591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:29 I (387591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:30 I (388591) Robo: laco: media 3369 us, maximo 6489 us
+16:40:31 I (389595) Robo: laco: media 3445 us, maximo 6677 us
+16:40:32 I (390591) Robo: laco: media 3369 us, maximo 10240 us
+16:40:33 I (391591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:34 I (392591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:35 I (393591) Robo: laco: media 3369 us, maximo 10282 us
+16:40:36 I (394591) Robo: laco: media 3407 us, maximo 6677 us
+16:40:37 I (395595) Robo: laco: media 3407 us, maximo 6490 us
+16:40:38 I (396591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:39 I (397591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:40 I (398595) Robo: laco: media 3407 us, maximo 6480 us
+16:40:41 I (399591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:42 I (400591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:43 I (401591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:44 I (402595) Robo: laco: media 3407 us, maximo 10240 us
+16:40:45 I (403591) Robo: laco: media 3406 us, maximo 10241 us
+16:40:46 I (404591) Robo: laco: media 3369 us, maximo 10282 us
+16:40:47 I (405591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:48 I (406591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:49 I (407591) Robo: laco: media 3407 us, maximo 6677 us
+16:40:50 I (408591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:51 I (409595) Robo: laco: media 3407 us, maximo 6490 us
+16:40:52 I (410591) Robo: laco: media 3369 us, maximo 6455 us
+16:40:53 I (411595) Robo: laco: media 3407 us, maximo 6480 us
+16:40:54 I (412591) Robo: laco: media 3369 us, maximo 6456 us
+16:40:55 I (413591) Robo: laco: media 3369 us, maximo 10240 us
+16:40:56 I (414591) Robo: laco: media 3368 us, maximo 10241 us
+16:40:57 I (415591) Robo: laco: media 3368 us, maximo 10282 us
+16:40:58 I (416595) Robo: laco: media 3445 us, maximo 10492 us
+16:40:59 I (417591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:00 I (418591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:01 I (419591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:02 I (420105) Robo: oponente: ESQ a 126 mm
+16:41:02 I (420105) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:41:02 I (420395) Robo: oponente: nenhum
+16:41:02 I (420395) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:41:02 I (420545) Robo: oponente: DIR a 94 mm
+16:41:02 I (420545) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:41:02 I (420591) Robo: laco: media 3416 us, maximo 6677 us
+16:41:03 I (421425) Robo: oponente: nenhum
+16:41:03 I (421425) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:41:03 I (421591) Robo: laco: media 3371 us, maximo 6464 us
+16:41:04 I (422591) Robo: laco: media 3368 us, maximo 6456 us
+16:41:05 I (423505) Robo: oponente: DIR a 109 mm
+16:41:05 I (423505) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:41:05 I (423591) Robo: laco: media 3372 us, maximo 6713 us
+16:41:06 I (424185) Robo: oponente: nenhum
+16:41:06 I (424185) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:41:06 I (424205) Robo: oponente: ESQ a 125 mm
+16:41:06 I (424205) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:41:06 I (424591) Robo: laco: media 3413 us, maximo 6663 us
+16:41:06 I (424695) Robo: oponente: nenhum
+16:41:06 I (424695) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:41:07 I (425591) Robo: laco: media 3410 us, maximo 10240 us
+16:41:08 I (426591) Robo: laco: media 3368 us, maximo 10282 us
+16:41:09 I (427591) Robo: laco: media 3369 us, maximo 10282 us
+16:41:10 I (428591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:11 I (429591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:12 I (430595) Robo: laco: media 3407 us, maximo 6677 us
+16:41:13 I (431591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:14 I (432591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:15 I (433591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:16 I (434591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:17 I (435591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:18 I (436591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:19 I (437599) Robo: laco: media 3445 us, maximo 10240 us
+16:41:20 I (438591) Robo: laco: media 3368 us, maximo 10282 us
+16:41:21 I (439591) Robo: laco: media 3369 us, maximo 10240 us
+16:41:22 I (440591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:23 I (441591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:24 I (442591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:25 I (443591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:26 I (444595) Robo: laco: media 3407 us, maximo 6677 us
+16:41:27 I (445591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:28 I (446591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:29 I (447591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:30 I (448591) Robo: laco: media 3369 us, maximo 10240 us
+16:41:31 I (449591) Robo: laco: media 3368 us, maximo 10282 us
+16:41:32 I (450595) Robo: laco: media 3407 us, maximo 10308 us
+16:41:33 I (451595) Robo: laco: media 3407 us, maximo 6684 us
+16:41:34 I (452591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:35 I (453591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:36 I (454591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:37 I (455591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:38 I (456591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:39 I (457591) Robo: laco: media 3369 us, maximo 6489 us
+16:41:40 I (458595) Robo: laco: media 3407 us, maximo 6677 us
+16:41:41 I (459591) Robo: laco: media 3407 us, maximo 10240 us
+16:41:42 I (460591) Robo: laco: media 3368 us, maximo 10240 us
+16:41:43 I (461591) Robo: laco: media 3368 us, maximo 10282 us
+16:41:44 I (462591) Robo: laco: media 3369 us, maximo 10240 us
+16:41:45 I (463595) Robo: laco: media 3407 us, maximo 6480 us
+16:41:46 I (464591) Robo: laco: media 3369 us, maximo 6489 us
+16:41:47 I (465591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:48 I (466591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:49 I (467591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:50 I (468591) Robo: laco: media 3407 us, maximo 6677 us
+16:41:51 I (469591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:52 I (470591) Robo: laco: media 3369 us, maximo 6456 us
+16:41:53 I (471591) Robo: laco: media 3369 us, maximo 6490 us
+16:41:54 I (472591) Robo: laco: media 3445 us, maximo 10492 us
+16:41:55 I (473591) Robo: laco: media 3368 us, maximo 10282 us
+16:41:56 I (474591) Robo: laco: media 3369 us, maximo 10282 us
+16:41:57 I (475591) Robo: laco: media 3369 us, maximo 6455 us
+16:41:58 I (476595) Robo: laco: media 3407 us, maximo 6480 us
+16:41:59 I (477591) Robo: laco: media 3369 us, maximo 6456 us
+16:42:00 I (478591) Robo: laco: media 3369 us, maximo 6490 us
+16:42:01 I (479591) Robo: laco: media 3407 us, maximo 6677 us
+16:42:02 I (480591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:03 I (481591) Robo: laco: media 3407 us, maximo 6677 us
+16:42:04 I (482591) Robo: laco: media 3369 us, maximo 6456 us
+16:42:05 I (483591) Robo: laco: media 3368 us, maximo 10240 us
+16:42:06 I (484591) Robo: laco: media 3368 us, maximo 10240 us
+16:42:07 I (485591) Robo: laco: media 3407 us, maximo 10240 us
+16:42:08 I (486591) Robo: laco: media 3407 us, maximo 6677 us
+16:42:09 I (487591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:10 I (488591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:11 I (489595) Robo: laco: media 3407 us, maximo 6480 us
+16:42:12 I (490591) Robo: laco: media 3369 us, maximo 6456 us
+16:42:13 I (491591) Robo: laco: media 3369 us, maximo 6456 us
+16:42:14 I (492595) Robo: laco: media 3407 us, maximo 6490 us
+16:42:15 I (493591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:16 I (494591) Robo: laco: media 3407 us, maximo 10240 us
+16:42:17 I (495591) Robo: laco: media 3368 us, maximo 10241 us
+16:42:18 I (496591) Robo: laco: media 3368 us, maximo 10282 us
+16:42:19 I (497591) Robo: laco: media 3369 us, maximo 10282 us
+16:42:20 I (498591) Robo: laco: media 3407 us, maximo 6677 us
+16:42:21 I (499595) Robo: laco: media 3407 us, maximo 6490 us
+16:42:22 I (500591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:23 I (501591) Robo: laco: media 3369 us, maximo 6455 us
+16:42:24 I (502595) Robo: laco: media 3407 us, maximo 6480 us
+16:42:25 I (503591) Robo: laco: media 3369 us, maximo 6456 us
+
+## Passo 8: módulo bom no CENTRO
+16:43:38 ets Jul 29 2019 12:21:46
+16:43:38 
+16:43:38 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+16:43:38 configsip: 0, SPIWP:0xee
+16:43:38 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+16:43:38 mode:DIO, clock div:2
+16:43:38 load:0x3fff0030,len:6280
+16:43:38 load:0x40078000,len:15836
+16:43:38 ho 0 tail 12 room 4
+16:43:38 load:0x40080400,len:3920
+16:43:38 entry 0x40080644
+16:43:38 I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+16:43:38 I (29) boot: compile time Oct  9 2026 19:10:09
+16:43:38 I (29) boot: Multicore bootloader
+16:43:38 I (31) boot: chip revision: v3.1
+16:43:38 I (33) boot.esp32: SPI Speed      : 40MHz
+16:43:38 I (37) boot.esp32: SPI Mode       : DIO
+16:43:38 I (41) boot.esp32: SPI Flash Size : 4MB
+16:43:38 I (44) boot: Enabling RNG early entropy source...
+16:43:38 I (49) boot: Partition Table:
+16:43:38 I (51) boot: ## Label            Usage          Type ST Offset   Length
+16:43:38 I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+16:43:38 I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+16:43:38 I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+16:43:38 I (77) boot: End of partition table
+16:43:38 I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c218h ( 49688) map
+16:43:38 I (105) esp_image: segment 1: paddr=0001c240 vaddr=3ffb0000 size=0290ch ( 10508) load
+16:43:38 I (109) esp_image: segment 2: paddr=0001eb54 vaddr=40080000 size=014c4h (  5316) load
+16:43:38 I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=18ba4h (101284) map
+16:43:38 I (151) esp_image: segment 4: paddr=00038bcc vaddr=400814c4 size=0c45ch ( 50268) load
+16:43:38 I (171) esp_image: segment 5: paddr=00045030 vaddr=50000000 size=00020h (    32) load
+16:43:38 I (178) boot: Loaded app from partition at offset 0x10000
+16:43:38 I (178) boot: Disabling RNG early entropy source...
+16:43:38 I (189) cpu_start: Multicore app
+16:43:38 I (197) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+16:43:38 I (198) cpu_start: Pro cpu start user code
+16:43:38 I (198) cpu_start: cpu freq: 160000000 Hz
+16:43:38 I (200) app_init: Application information:
+16:43:38 I (203) app_init: Project name:     robo_sumo
+16:43:38 I (207) app_init: App version:      1
+16:43:38 I (211) app_init: Compile time:     Oct  9 2026 19:10:05
+16:43:38 I (216) app_init: ELF file SHA256:  a17315118...
+16:43:38 I (220) app_init: ESP-IDF:          v5.5.5
+16:43:38 I (224) efuse_init: Min chip rev:     v0.0
+16:43:38 I (228) efuse_init: Max chip rev:     v3.99 
+16:43:38 I (232) efuse_init: Chip rev:         v3.1
+16:43:38 I (236) heap_init: Initializing. RAM available for dynamic allocation:
+16:43:38 I (242) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+16:43:38 I (247) heap_init: At 3FFB3770 len 0002C890 (178 KiB): DRAM
+16:43:38 I (252) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+16:43:38 I (258) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+16:43:38 I (263) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+16:43:38 W (270) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+16:43:38 I (282) spi_flash: detected chip: generic
+16:43:38 I (285) spi_flash: flash io: dio
+16:43:38 I (289) main_task: Started on CPU0
+16:43:38 I (291) main_task: Calling app_main()
+16:43:38 I (294) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+16:43:38 I (304) main_task: Returned from app_main()
+16:43:38 W (484) Robo: Sensores de oponente: 1 de 3 prontos (ESP_ERR_NOT_FOUND)
+16:43:38 I (486) Robo: VL53 ESQ: SEM_RESPOSTA, id 0x0000 (esperado 0xEACC)
+16:43:38 I (486) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+16:43:38 I (490) Robo: VL53 DIR: SEM_RESPOSTA, id 0x0000 (esperado 0xEACC)
+16:43:38 W (496) Robo: Autoteste dos VL53: 1 de 3 OK
+16:43:38 I (506) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+16:43:38 W (541) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=0 DIR=1
+16:43:39 I (1491) Robo: laco: media 1755 us, maximo 5659 us
+16:43:40 I (2491) Robo: laco: media 1707 us, maximo 5168 us
+16:43:41 I (3491) Robo: laco: media 1707 us, maximo 5164 us
+16:43:42 I (4491) Robo: laco: media 1745 us, maximo 5314 us
+16:43:43 I (4685) Robo: oponente: CENTRO a 213 mm
+16:43:43 I (4785) Robo: oponente: nenhum
+16:43:43 I (5491) Robo: laco: media 1711 us, maximo 5176 us
+16:43:43 I (5501) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+16:43:44 I (6491) Robo: laco: media 1737 us, maximo 5198 us
+16:43:45 I (7491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:46 I (8495) Robo: laco: media 1772 us, maximo 5214 us
+16:43:47 I (9491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:48 I (10491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:49 I (11491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:50 I (12495) Robo: laco: media 1772 us, maximo 5190 us
+16:43:51 I (13491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:52 I (14491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:53 I (15491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:54 I (16491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:55 I (17491) Robo: laco: media 1773 us, maximo 5429 us
+16:43:56 I (18491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:57 I (19491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:58 I (20491) Robo: laco: media 1734 us, maximo 5190 us
+16:43:59 I (21495) Robo: laco: media 1772 us, maximo 5214 us
+16:44:00 I (22491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:01 I (23491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:02 I (24491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:03 I (25495) Robo: laco: media 1772 us, maximo 5190 us
+16:44:04 I (26491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:04 I (26585) Robo: oponente: CENTRO a 105 mm
+16:44:04 I (26585) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:05 I (26765) Robo: oponente: nenhum
+16:44:05 I (26765) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:05 I (27491) Robo: laco: media 1741 us, maximo 5222 us
+16:44:06 I (28491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:07 I (29491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:08 I (30491) Robo: laco: media 1773 us, maximo 5429 us
+16:44:09 I (31491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:10 I (32491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:11 I (33491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:12 I (34495) Robo: laco: media 1772 us, maximo 5213 us
+16:44:13 I (35491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:14 I (36491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:15 I (37491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:16 I (38495) Robo: laco: media 1772 us, maximo 5190 us
+16:44:17 I (39491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:18 I (40491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:19 I (41491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:20 I (42491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:21 I (43491) Robo: laco: media 1773 us, maximo 5429 us
+16:44:22 I (44491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:23 I (45491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:24 I (46491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:25 I (47495) Robo: laco: media 1772 us, maximo 5214 us
+16:44:26 I (48491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:27 I (49491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:28 I (50491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:29 I (51495) Robo: laco: media 1772 us, maximo 5190 us
+16:44:30 I (52491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:31 I (53491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:32 I (54491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:33 I (55491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:34 I (56491) Robo: laco: media 1773 us, maximo 5429 us
+16:44:35 I (57491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:36 I (58491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:37 I (58935) Robo: oponente: CENTRO a 206 mm
+16:44:37 I (58935) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:37 I (59125) Robo: oponente: nenhum
+16:44:37 I (59125) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:37 I (59325) Robo: oponente: CENTRO a 178 mm
+16:44:37 I (59325) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:37 I (59491) Robo: laco: media 1743 us, maximo 5208 us
+16:44:37 I (59515) Robo: oponente: nenhum
+16:44:37 I (59515) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:38 I (60491) Robo: laco: media 1775 us, maximo 5227 us
+16:44:39 I (61491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:40 I (62491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:41 I (63491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:42 I (63815) Robo: oponente: CENTRO a 164 mm
+16:44:42 I (63815) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:42 I (63915) Robo: oponente: nenhum
+16:44:42 I (63915) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:42 I (64495) Robo: laco: media 1778 us, maximo 5227 us
+16:44:43 I (65491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:44 I (66491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:44 I (66655) Robo: oponente: CENTRO a 142 mm
+16:44:44 I (66655) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:45 I (66845) Robo: oponente: nenhum
+16:44:45 I (66845) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:45 I (67491) Robo: laco: media 1740 us, maximo 5207 us
+16:44:46 I (68315) Robo: oponente: CENTRO a 144 mm
+16:44:46 I (68315) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:46 I (68415) Robo: oponente: nenhum
+16:44:46 I (68415) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:46 I (68491) Robo: laco: media 1740 us, maximo 5227 us
+16:44:46 I (68505) Robo: oponente: CENTRO a 145 mm
+16:44:46 I (68505) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:47 I (68695) Robo: oponente: nenhum
+16:44:47 I (68695) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:47 I (69491) Robo: laco: media 1778 us, maximo 5420 us
+16:44:48 I (70491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:49 I (71491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:50 I (72491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:51 I (73491) Robo: laco: media 1772 us, maximo 5214 us
+16:44:52 I (74491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:53 I (75491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:54 I (76491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:55 I (77015) Robo: oponente: CENTRO a 189 mm
+16:44:55 I (77015) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:55 I (77105) Robo: oponente: nenhum
+16:44:55 I (77105) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:55 I (77305) Robo: oponente: CENTRO a 189 mm
+16:44:55 I (77305) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:55 I (77405) Robo: oponente: nenhum
+16:44:55 I (77405) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:55 I (77491) Robo: laco: media 1746 us, maximo 5227 us
+16:44:56 I (77695) Robo: oponente: CENTRO a 145 mm
+16:44:56 I (77695) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:56 I (77785) Robo: oponente: nenhum
+16:44:56 I (77785) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:56 I (77995) Robo: oponente: CENTRO a 176 mm
+16:44:56 I (77995) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:56 I (78185) Robo: oponente: nenhum
+16:44:56 I (78185) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:56 I (78285) Robo: oponente: CENTRO a 176 mm
+16:44:56 I (78285) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+16:44:56 I (78475) Robo: oponente: nenhum
+16:44:56 I (78475) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+16:44:56 I (78491) Robo: laco: media 1790 us, maximo 5424 us
+16:44:57 I (79491) Robo: laco: media 1734 us, maximo 5198 us
+16:44:58 I (80491) Robo: laco: media 1734 us, maximo 5190 us
+16:44:59 I (81491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:00 I (82491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:01 I (83491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:02 I (84491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:03 I (85491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:04 I (86491) Robo: laco: media 1772 us, maximo 5213 us
+16:45:05 I (87491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:06 I (88491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:07 I (89491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:08 I (90495) Robo: laco: media 1772 us, maximo 5214 us
+16:45:09 I (91491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:10 I (92491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:11 I (93491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:12 I (94491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:13 I (95491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:14 I (96491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:15 I (97491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:16 I (98491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:17 I (99491) Robo: laco: media 1772 us, maximo 5213 us
+16:45:18 I (100491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:19 I (101491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:20 I (102491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:21 I (103495) Robo: laco: media 1772 us, maximo 5213 us
+16:45:22 I (104491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:23 I (105491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:24 I (106491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:25 I (107491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:26 I (108491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:27 I (109491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:28 I (110491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:29 I (111491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:30 I (112491) Robo: laco: media 1772 us, maximo 5213 us
+16:45:31 I (113491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:32 I (114491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:33 I (115491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:34 I (116495) Robo: laco: media 1772 us, maximo 5214 us
+16:45:35 I (117491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:36 I (118491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:37 I (119491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:38 I (120491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:39 I (121491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:40 I (122491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:41 I (123491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:42 I (124491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:43 I (125491) Robo: laco: media 1772 us, maximo 5213 us
+16:45:44 I (126491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:45 I (127491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:46 I (128491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:47 I (129495) Robo: laco: media 1772 us, maximo 5214 us
+16:45:48 I (130491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:49 I (131491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:50 I (132491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:51 I (133491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:52 I (134491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:53 I (135491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:54 I (136491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:55 I (137491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:56 I (138491) Robo: laco: media 1773 us, maximo 5429 us
+16:45:57 I (139491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:58 I (140491) Robo: laco: media 1734 us, maximo 5190 us
+16:45:59 I (141491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:00 I (142495) Robo: laco: media 1772 us, maximo 5213 us
+16:46:01 I (143491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:02 I (144491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:03 I (145491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:04 I (146491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:05 I (147491) Robo: laco: media 1773 us, maximo 5429 us
+16:46:06 I (148491) Robo: laco: media 1734 us, maximo 5191 us
+16:46:07 I (149491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:08 I (150491) Robo: laco: media 1734 us, maximo 5191 us
+16:46:09 I (151491) Robo: laco: media 1772 us, maximo 5213 us
+16:46:10 I (152491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:11 I (153491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:12 I (154491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:13 I (155495) Robo: laco: media 1772 us, maximo 5214 us
+16:46:14 I (156491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:15 I (157491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:16 I (158491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:17 I (159491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:18 I (160491) Robo: laco: media 1773 us, maximo 5429 us
+16:46:19 I (161491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:20 I (162491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:21 I (163491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:22 I (164491) Robo: laco: media 1772 us, maximo 5213 us
+16:46:23 I (165491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:24 I (166491) Robo: laco: media 1734 us, maximo 5190 us
+16:46:25 I (167491) Robo: laco: media 1734 us, maximo 5190 us

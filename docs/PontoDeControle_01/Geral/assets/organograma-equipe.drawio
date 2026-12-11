@@ -1,0 +1,41 @@
+<mxfile host="app.diagrams.net"><diagram name="Organograma"><mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="600" math="0" shadow="0"><root><mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="lider" value="LIDER GERAL
+Gustavo Gontijo Lima - 231011426 - Guga301104" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5e6b8;strokeColor=#b8860b;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="495.0" y="20" width="300" height="56" as="geometry"/></mxCell>
+<mxCell id="gq" value="GERENTE DE QUALIDADE
+Arthur Carvalho Leite - 222037595 - arthurlleite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cceff0;strokeColor=#0891b2;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="495.0" y="126" width="300" height="56" as="geometry"/></mxCell>
+<mxCell id="e_lider_gq" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" edge="1" parent="1" source="lider" target="gq"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="area0" value="ÁREA: AEROESPACIAL
+Coordenadora: Giovana do Carmo Damasceno" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fdebd3;strokeColor=#e67e22;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="232" width="290" height="56" as="geometry"/></mxCell>
+<mxCell id="e_gq_area0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" edge="1" parent="1" source="gq" target="area0"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="area0_list" value="- Matheus Marques Araujo
+- Diego Baracho Rodovalho Varela
+- Fernanda Queiroz Sotero Caio" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#fdebd3;strokeColor=#e67e22;" vertex="1" parent="1"><mxGeometry x="20" y="298" width="290" height="65" as="geometry"/></mxCell>
+<mxCell id="area1" value="ÁREA: ENERGIA
+Coordenadora: Pamela Pitombeira de Castro" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f2e6;strokeColor=#1e8f5f;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="340" y="232" width="290" height="56" as="geometry"/></mxCell>
+<mxCell id="e_gq_area1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" edge="1" parent="1" source="gq" target="area1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="area1_list" value="- Guilherme Almeida Quirino" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#d9f2e6;strokeColor=#1e8f5f;" vertex="1" parent="1"><mxGeometry x="340" y="298" width="290" height="35" as="geometry"/></mxCell>
+<mxCell id="area2" value="ÁREA: ELETRÔNICA
+Coordenador: Rodrigo H. Klein de Borba Oliveira" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="660" y="232" width="290" height="56" as="geometry"/></mxCell>
+<mxCell id="e_gq_area2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" edge="1" parent="1" source="gq" target="area2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="area2_list" value="- João Artur Leles Ferreira Pinheiro
+- Arthur Carvalho Leite — Gerente de Qualidade
+- Paulo Henrique Rossi de Borba — apoio à Aero
+- Raphaela Guimarães de Araújo dos Santos
+- Ana Luiza Komatsu Aroeira" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1"><mxGeometry x="660" y="298" width="290" height="95" as="geometry"/></mxCell>
+<mxCell id="area3" value="ÁREA: SOFTWARE
+Coordenador: Diego Sousa Leite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede4f7;strokeColor=#7c3aed;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="980" y="232" width="290" height="56" as="geometry"/></mxCell>
+<mxCell id="e_gq_area3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;" edge="1" parent="1" source="gq" target="area3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="area3_list" value="- Pedro Henrique Fenandino da Silva
+- João Pedro Ferreira Moraes
+- Enrico Martins Mantoan Zoratto
+- Danilo Carvalho Antunes
+- Douglas Marinho Martins
+- Letícia Resende da Silva
+- Marco Tulio Soares de Deus
+- Gustavo Gontijo Lima — também Líder Geral
+- Letícia Torres Soares Martins
+- Rodrigo Mattos de Figueiredo Ayres Bezerra
+- João Vitor Lopes Ribeiro
+- Gabriel Lima da Silva
+- Gabriel Soares dos Anjos" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fillColor=#ede4f7;strokeColor=#7c3aed;" vertex="1" parent="1"><mxGeometry x="980" y="298" width="290" height="215" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>

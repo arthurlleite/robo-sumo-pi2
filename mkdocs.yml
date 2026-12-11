@@ -1,0 +1,172 @@
+site_name: Grupo 03 - Documentação
+site_description: Documentação do Projeto Integrador 2 - Grupo 03
+site_author: Grupo 03
+site_url: https://arthurlleite.github.io/robo-sumo-pi2/
+docs_dir: docs
+
+repo_name: arthurlleite/robo-sumo-pi2
+repo_url: https://github.com/arthurlleite/robo-sumo-pi2
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Mudar para o modo escuro
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para o modo claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.integrate
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - toc:
+      permalink: true
+      separator: "-"
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      type: timeago
+      locale: pt
+
+nav:
+  - Início: index.md
+  - Ponto de Controle 01:
+      - Geral:
+          - Visão Geral: PontoDeControle_01/Geral/visao-geral.md
+          - Termo de Abertura: PontoDeControle_01/Geral/termo-abertura.md
+          - EAP: PontoDeControle_01/Geral/eap.md
+          - Tempo: PontoDeControle_01/Geral/tempo.md
+          - Recursos Humanos: PontoDeControle_01/Geral/recursos-humanos.md
+          - Riscos: PontoDeControle_01/Geral/riscos.md
+          - Orçamento e Custos: PontoDeControle_01/Geral/orcamento-custos.md
+          - Partes Interessadas: PontoDeControle_01/Geral/partes-interessadas.md
+          - Relatório e Apresentação do PC1: PontoDeControle_01/Geral/relatorio-e-apresentacao.md
+      - Eletrônica e Energia:
+          - Visão Geral de Eletrônica e Energia: PontoDeControle_01/Eletronica-Energia/index.md
+          - Requisitos Funcionais - Eletrônica/Energia: PontoDeControle_01/Eletronica-Energia/requisitos_elet.md
+          - Componentes: PontoDeControle_01/Eletronica-Energia/componentes.md
+          - Diagramas e Esquemáticos: PontoDeControle_01/Eletronica-Energia/diagramas_esquematicos.md
+          - Dimensionamento do Sistema de Alimentação: PontoDeControle_01/Eletronica-Energia/dimensionamento-energetico.md
+          - Motores e Drivers: PontoDeControle_01/Eletronica-Energia/motores-e-drivers.md
+          - Detecção do Inimigo: PontoDeControle_01/Eletronica-Energia/deteccao_inimigo.md
+          - Sensor de Borda: PontoDeControle_01/Eletronica-Energia/sensor-borda-especificacao.md
+      - Estruturas:
+          - Visão Geral de Estruturas: PontoDeControle_01/Estruturas/index.md
+          - Requisitos Estruturais: PontoDeControle_01/Estruturas/requisitos_estruturas.md
+          - CAD e Desenhos Técnicos: PontoDeControle_01/Estruturas/desenhos_cad.md
+          - Materiais e Custos: PontoDeControle_01/Estruturas/materiais-e-custos.md
+      - Software:
+          - Visão Geral de Software: PontoDeControle_01/Software/index.md
+          - Diagrama de Casos de Uso: PontoDeControle_01/Software/diagrama-casos-de-uso.md
+          - Diagrama de Classes: PontoDeControle_01/Software/diagrama-de-classes.md
+          - Diagrama de Protocolos de Comunicação: PontoDeControle_01/Software/diagrama-protocolos-comunicacao.md
+          - Diagrama Funcional / Máquina de Estados: PontoDeControle_01/Software/diagrama-maquina-de-estados.md
+  - Ponto de Controle 02:
+      - Visão Geral do PC2: PontoDeControle_02/index.md
+      - Geral:
+          - Custos e Gastos Realizados: PontoDeControle_02/Geral/custos.md
+          - Reuniões: PontoDeControle_02/Geral/reunioes.md
+          - Autoavaliação: PontoDeControle_02/Geral/autoavaliacao.md
+          - Relatório e Apresentação do PC2: PontoDeControle_02/Geral/relatorio-e-apresentacao.md
+      - Eletrônica e Energia:
+          - Visão Geral de Eletrônica e Energia: PontoDeControle_02/Eletronica-Energia/index.md
+          - Protótipos e Esquemático: PontoDeControle_02/Eletronica-Energia/diagrama-prototipo.md
+          - Esquemático Final: PontoDeControle_02/Eletronica-Energia/diagrama-final.md
+          - Memória de Cálculo: PontoDeControle_02/Eletronica-Energia/memoria-de-calculo.md
+          - Justificativa Técnica dos Componentes: PontoDeControle_02/Eletronica-Energia/justificativa-componentes.md
+          - Teste do Circuito de Alimentação: PontoDeControle_02/Eletronica-Energia/teste-circuito-alimentacao.md
+          - Validação por Testes de Software: PontoDeControle_02/Eletronica-Energia/validacao-por-testes-de-software.md
+          - Plano de Testes de Motores e Drivers: PontoDeControle_02/Eletronica-Energia/plano-testes-motores-drivers.md
+          - Registro de Testes de Motores e Drivers: PontoDeControle_02/Eletronica-Energia/registro-testes-motores-drivers.md
+          - Plano de Testes do Sensoriamento de Borda: PontoDeControle_02/Eletronica-Energia/plano-testes-sensor-borda.md
+          - Registro de Testes do Sensoriamento de Borda: PontoDeControle_02/Eletronica-Energia/registro-testes-borda.md
+          - Plano de Testes de Indicadores e Interação: PontoDeControle_02/Eletronica-Energia/plano-testes-indicadores.md
+          - Registro de Testes de Indicadores e Interação: PontoDeControle_02/Eletronica-Energia/registro-testes-indicadores.md
+          - Plano de Testes do Sensoriamento do Inimigo: PontoDeControle_02/Eletronica-Energia/plano-testes-inimigo.md
+          - Registro de Testes do Sensoriamento do Inimigo: PontoDeControle_02/Eletronica-Energia/registro-testes-inimigo.md
+      - Software:
+          - Visão Geral de Software: PontoDeControle_02/Software/index.md
+          - Estratégia de Combate v1: PontoDeControle_02/Software/estrategia-de-combate-v1.md
+          - Diagrama de Classes: PontoDeControle_02/Software/diagrama-de-classes.md
+          - Diagrama de Protocolos de Comunicação: PontoDeControle_02/Software/diagrama-protocolos-comunicacao.md
+          - Diagrama Funcional / Máquina de Estados: PontoDeControle_02/Software/diagrama-maquina-de-estados.md
+          - Controle do Motor: PontoDeControle_02/Software/controle-do-motor.md
+          - Sensor de Borda: PontoDeControle_02/Software/sensor-de-borda.md
+          - Sensor Inimigo: PontoDeControle_02/Software/sensor-inimigo.md
+          - Integração: PontoDeControle_02/Software/integracao.md
+      - Estruturas:
+          - Introdução e Mudanças: PontoDeControle_02/Estruturas/introducao_mudancas.md
+          - Desenhos Técnicos: PontoDeControle_02/Estruturas/DesenhosTecnicos.md
+          - Projeto Mecânico: PontoDeControle_02/Estruturas/Projeto_Mecanico.md
+          - Sistema de Propulsão: PontoDeControle_02/Estruturas/Sistema_de_Propulsão.md
+          - Cálculo Estrutural: PontoDeControle_02/Estruturas/Cálculo_Estrutural.md
+          - Fabricação e Testes: PontoDeControle_02/Estruturas/Fabricação_e_Testes.md
+          - Massa e Lista de Compras: PontoDeControle_02/Estruturas/Massa_e_Lista_de_Compras.md
+  - Ponto de Controle 03:
+      - Visão Geral do PC3: PontoDeControle_03/index.md
+      - Geral:
+          - Integração dos Subsistemas: PontoDeControle_03/Geral/integracao.md
+          - Ensaios do Robô Integrado: PontoDeControle_03/Geral/ensaios-robo-integrado.md
+          - Custos Finais: PontoDeControle_03/Geral/custos.md
+          - Banner do Projeto: PontoDeControle_03/Geral/banner.md
+          - Vídeo do Projeto: PontoDeControle_03/Geral/video.md
+          - Autoavaliação: PontoDeControle_03/Geral/autoavaliacao.md
+      - Energia:
+          - Alimentação com o Robô Integrado: PontoDeControle_03/Energia/testes-alimentacao-integrada.md
+      - Eletrônica:
+          - Sistema Final: PontoDeControle_03/Eletronica/sistema_final.md
+      - Software:
+          - Software no PC3: PontoDeControle_03/Software/index.md
+          - Testes de Integração na Arena: PontoDeControle_03/Software/testes-na-arena.md
+          - Fuga de Borda e Quedas: PontoDeControle_03/Software/fuga-de-borda-e-quedas.md
+          - Log na Placa e Diagnóstico: PontoDeControle_03/Software/log-e-diagnostico.md
+          - Simulador do Firmware: PontoDeControle_03/Software/simulador.md
+      - Estruturas:
+          - Introdução e Mudanças: PontoDeControle_03/estruturas/introducao_mudancas.md
+          - Visão Geral da Estrutura: PontoDeControle_03/estruturas/visao_geral.md
+          - Desenhos Técnicos: PontoDeControle_03/estruturas/desenhos.md
+          - Sistema de Propulsão: PontoDeControle_03/estruturas/propulsao.md
+          - Rodas: PontoDeControle_03/estruturas/rodas.md
+          - Cálculo Estrutural: PontoDeControle_03/estruturas/calculo_estrutural.md
+          - Fabricação: PontoDeControle_03/estruturas/fabricacao.md
+          - Testes: PontoDeControle_03/estruturas/teste.md
+  - Relatórios e Apresentações: relatorios-e-apresentacoes/index.md

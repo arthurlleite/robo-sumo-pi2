@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuga da borda em 3D</title>
+<style>
+:root{--bg:#0f1216;--fg:#e9ecef;--dim:#9aa4ae;--acc:#e8a33d;--ok:#43d17a;--risk:#e5484d;--line:#2a3038}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.4 "IBM Plex Sans",system-ui,sans-serif}
+#app{display:grid;grid-template-columns:300px 1fr;height:100%}
+aside{border-right:1px solid var(--line);padding:16px;overflow:auto}
+h1{font-size:18px;margin:0 0 4px}
+.sub{color:var(--dim);margin:0 0 16px;font-size:13px}
+.grp{font:600 11px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:16px 0 8px}
+button{font:inherit;color:var(--fg);background:#1a1f25;border:1px solid var(--line);border-radius:4px;padding:6px 10px;cursor:pointer;text-align:left}
+button:hover{border-color:#4a535e}
+button[aria-pressed=true]{border-color:var(--acc);background:#2a2216}
+.lista{display:grid;gap:6px}
+#stage{position:relative}
+canvas{display:block;width:100%;height:100%}
+.hud{position:absolute;left:16px;top:16px;background:rgba(15,18,22,.85);border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:260px}
+.hud .t{font:600 16px/1.3 "IBM Plex Sans",sans-serif;margin:0 0 6px}
+.hud .c{color:var(--dim);margin:0 0 10px;max-width:360px}
+.sens{display:grid;grid-template-columns:repeat(2,64px);gap:6px;font:12px "IBM Plex Mono",monospace}
+.sens span{border:1px solid var(--line);border-radius:3px;padding:4px 6px;text-align:center}
+.sens span.on{background:var(--acc);color:#111;border-color:var(--acc)}
+.leit{font:600 13px "IBM Plex Mono",monospace;margin-top:8px}
+.ctl{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:10px;align-items:center;background:rgba(15,18,22,.85);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.ctl input[type=range]{flex:1}
+.ctl .tm{font:12px "IBM Plex Mono",monospace;color:var(--dim);min-width:70px;text-align:right}
+@media (max-width:760px){#app{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{border-right:0;border-bottom:1px solid var(--line);max-height:38vh}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app">
+<aside>
+<h1>Fuga da borda em 3D</h1>
+<p class="sub">Arraste para girar a câmera, role para dar zoom. Cinza = nosso robô (frente branca); preto com faixa verde = adversário. Quadradinho laranja embaixo = sensor no branco.</p>
+<p class="grp">Fugas</p><div class="lista" id="fugas"></div>
+<p class="grp">Empurrões</p><div class="lista" id="emp"></div>
+</aside>
+<div id="stage">
+<div class="hud"><p class="t" id="tit"></p><p class="c" id="cap"></p>
+<div class="sens"><span id="sFE">FE</span><span id="sFD">FD</span><span id="sTE">TE</span><span id="sTD">TD</span></div>
+<p class="leit" id="leit"></p></div>
+<div class="ctl"><button id="play">▶ Tocar</button><input type="range" id="scrub" min="0" max="1000" value="0"><span class="tm" id="tm">0,0 s</span>
+<button id="vel">1×</button></div>
+</div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+const MEIA=1.1, PRETO=0.9, ALT=0.05;
+const stage=document.getElementById('stage');
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true;
+stage.prepend(renderer.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x0f1216);
+const cam=new THREE.PerspectiveCamera(40,1,0.05,50);
+cam.position.set(1.4,1.6,2.4);
+const ctl=new OrbitControls(cam,renderer.domElement); ctl.target.set(0,0,0.7); ctl.enableDamping=true;
+scene.add(new THREE.HemisphereLight(0xffffff,0x334455,0.9));
+const sol=new THREE.DirectionalLight(0xffffff,1.6); sol.position.set(1.5,3,1.5); sol.castShadow=true;
+sol.shadow.mapSize.set(2048,2048); Object.assign(sol.shadow.camera,{left:-2,right:2,top:2,bottom:-2}); scene.add(sol);
+
+const piso=new THREE.Mesh(new THREE.PlaneGeometry(8,8),new THREE.MeshStandardMaterial({color:0xb9b4aa,roughness:.95}));
+piso.rotation.x=-Math.PI/2; piso.receiveShadow=true; scene.add(piso);
+const tabua=new THREE.Mesh(new THREE.BoxGeometry(2*MEIA,ALT,2*MEIA),[...Array(6)].map((_,i)=>new THREE.MeshStandardMaterial({color:i===2?0xecebe6:0x3a3f46,roughness:.6})));
+tabua.position.y=ALT/2; tabua.receiveShadow=true; scene.add(tabua);
+const preto=new THREE.Mesh(new THREE.PlaneGeometry(2*PRETO,2*PRETO),new THREE.MeshStandardMaterial({color:0x16191d,roughness:.35,metalness:.1}));
+preto.rotation.x=-Math.PI/2; preto.position.y=ALT+0.0005; preto.receiveShadow=true; scene.add(preto);
+
+function robo(cor,alt,frente){
+  const g=new THREE.Group();
+  const mat=new THREE.MeshStandardMaterial({color:cor,roughness:.55,metalness:.25});
+  if(frente){
+    // nosso: corpo preto 19,4 x 17 cm, placa de alumínio vertical na frente, pá baixa, rodas brancas
+    const corpo=new THREE.Mesh(new THREE.BoxGeometry(0.194,0.085,0.172),mat); corpo.position.set(0,0.0475,-0.012); corpo.castShadow=true; g.add(corpo);
+    const alu=new THREE.MeshStandardMaterial({color:0xc9ced3,metalness:.8,roughness:.35});
+    const placa=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.1,0.004),alu); placa.position.set(0,0.055,0.076); placa.castShadow=true; g.add(placa);
+    const pa=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.003,0.03),alu); pa.position.set(0,0.008,0.088); pa.rotation.x=0.35; g.add(pa);
+    for(const x of [-0.06,0,0.06]){const w=new THREE.Mesh(new THREE.BoxGeometry(0.012,0.008,0.002),new THREE.MeshStandardMaterial({color:0x111111}));w.position.set(x,0.016,0.079);g.add(w);}
+    const roda=new THREE.MeshStandardMaterial({color:0xe9ebe6,roughness:.7});
+    for(const [x,z] of [[0.09,0.012],[-0.09,0.012],[0.09,-0.05],[-0.09,-0.05]]){const r=new THREE.Mesh(new THREE.CylinderGeometry(0.0275,0.0275,0.02,24),roda);r.rotation.z=Math.PI/2;r.position.set(x,0.0275,z);r.castShadow=true;g.add(r);}
+    const topo=new THREE.Mesh(new THREE.BoxGeometry(0.06,0.012,0.05),new THREE.MeshStandardMaterial({color:0x111111}));topo.position.set(-0.05,0.096,-0.05);g.add(topo);
+    const bt=new THREE.Mesh(new THREE.CylinderGeometry(0.009,0.009,0.006,16),new THREE.MeshStandardMaterial({color:0xe5484d,emissive:0x661010}));bt.position.set(-0.05,0.105,-0.05);g.add(bt);
+  } else {
+    const corpo=new THREE.Mesh(new THREE.BoxGeometry(0.2,alt,0.2),mat); corpo.position.y=alt/2+0.004; corpo.castShadow=true; g.add(corpo);
+  }
+  scene.add(g); return g;
+}
+const nos=robo(0x202328,0.09,true);
+// TCRT5000 do Fusion: 17,8 cm entre lados, 12,6 cm entre frente e trás, frente 6,2 cm atrás da ponta
+const sensores=[[0.089,0.0367],[-0.089,0.0367],[0.089,-0.0893],[-0.089,-0.0893]].map(([lx,lz])=>{
+  const m=new THREE.Mesh(new THREE.BoxGeometry(0.02,0.006,0.02),new THREE.MeshStandardMaterial({color:0x222222,emissive:0x000000}));
+  m.position.set(lx,0.004,lz); nos.add(m); return {m,lx,lz};
+});
+const adv=robo(0x2b3036,0.11,false);
+const led=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.012,0.012),new THREE.MeshStandardMaterial({color:0x43d17a,emissive:0x43d17a,emissiveIntensity:1.2}));
+led.position.set(0,0.09,0.101); adv.add(led);
+
+// keyframes: t (s), nós [x,z,graus,y,inclinação], adv [x,z,graus,y,incl] ou null, legenda
+const R=(x,z,g,y=0,i=0)=>[x,z,g,y,i];
+const CEN={
+ fe_fd:{g:'fugas',nome:'FE + FD: chega de frente',k:[
+  [0,R(0,0.55,0),null,'Busca: anda para a frente.'],[1.2,R(0,0.86,0),null,'A frente inteira entra na faixa.'],
+  [1.4,R(0,0.86,0),null,'Freio.'],[2.4,R(0,0.62,0),null,'Ré reta 500 ms.'],[3.8,R(0,0.62,180),null,'Gira 1,2 s (giro longo da FRENTE).'],[4.6,R(0,0.62,180),null,'Fim: volta a procurar.']]},
+ fe:{g:'fugas',nome:'Só um canto da frente',k:[
+  [0,R(-0.25,0.55,25),null,'Busca: anda torto em direção à borda.'],[1.0,R(-0.13,0.82,25),null,'Só um canto da frente toca a faixa.'],
+  [1.2,R(-0.13,0.82,25),null,'Freio.'],[2.2,R(-0.15,0.6,0),null,'Ré em curva: tira o canto e endireita.'],[3.2,R(-0.15,0.6,-110),null,'Gira para longe do canto.'],[4,R(-0.15,0.6,-110),null,'Fim.']]},
+ canto3:{g:'fugas',nome:'FE + FD + TE: chegou num canto',k:[
+  [0,R(0.55,0.55,40),null,'Indo em direção ao canto da arena.'],[1.2,R(0.82,0.82,40),null,'Frente e um lado na faixa: 3 sensores no branco.'],
+  [1.4,R(0.82,0.82,40),null,'Freio.'],[2.4,R(0.6,0.66,10),null,'Ré em curva na direção do único sensor no preto.'],[3.4,R(0.6,0.66,-80),null,'Gira para longe do canto.'],[4.2,R(0.6,0.66,-80),null,'Fim: de frente para a arena.']]},
+ tras:{g:'fugas',nome:'TE + TD: borda atrás',k:[
+  [0,R(0,0.55,180),null,'De ré (ou empurrado) em direção à borda.'],[1,R(0,0.84,180),null,'A traseira entra na faixa.'],[1.6,R(0,0.62,180),null,'Avança 200 ms.'],[2.4,R(0,0.62,180),null,'Fim.']]},
+ lado:{g:'fugas',nome:'FE + TE: lado inteiro na faixa',k:[
+  [0,R(-0.4,0.8,90),null,'Andando paralelo à borda.'],[0.8,R(-0.2,0.86,90),null,'O lado inteiro encosta na faixa.'],[1.8,R(-0.2,0.86,-90+360),null,'Gira no lugar para dentro da arena.'],[2.6,R(-0.2,0.86,180),null,'Gira até ficar de frente para dentro.'],[3.4,R(-0.2,0.6,180),null,'Avança.'],[4,R(-0.2,0.6,180),null,'Fim.']]},
+ p1:{g:'emp',nome:'Nós empurramos e ele cai',k:[
+  [0,R(0,0.25,0),R(0,0.47,180),'Colados ainda no preto: ATAQUE a 100%.'],[1.6,R(0,0.62,0),R(0,0.84,180),'Ele entra na faixa; nós ainda no preto.'],
+  [2.6,R(0,0.86,0),R(0,1.08,180),'Nossa frente na faixa com ele colado: segue empurrando.'],[3.2,R(0,0.9,0),R(0,1.25,180,0,0.9),'Ele cai da tábua: o alvo some.'],
+  [3.4,R(0,0.9,0),R(0,1.32,180,-0.02,1.4),'Freio.'],[4.4,R(0,0.66,0),R(0,1.32,180,-0.02,1.4),'Ré.'],[5.6,R(0,0.66,180),R(0,1.32,180,-0.02,1.4),'Gira. Fim.']]},
+ p2:{g:'emp',nome:'Empurramos até os 4 no branco',k:[
+  [0,R(0,0.45,0),R(0,0.67,180),'Colados: ATAQUE.'],[1.6,R(0,0.86,0),R(0,1.08,180),'Frente na faixa: segue empurrando.'],
+  [2.2,R(0,0.99,0),R(0,1.3,180,-0.02,1.3),'Ele cai; nossa traseira entra na faixa: 4 no branco.'],[2.4,R(0,0.99,0),R(0,1.3,180,-0.02,1.3),'4 no branco = INCONSISTENTE: usa o 1º lado, FRENTE.'],
+  [3.4,R(0,0.75,0),R(0,1.3,180,-0.02,1.3),'Ré.'],[4.6,R(0,0.75,180),R(0,1.3,180,-0.02,1.3),'Gira. Fim.']]},
+ p4:{g:'emp',nome:'Ele nos empurra de costas',k:[
+  [0,R(0,0.5,180),R(0,0.28,0),'Ele empurra; nós mandamos para a frente (contra ele).'],[1.6,R(0,0.84,180),R(0,0.62,0),'Nossa traseira entra na faixa: TRAS, avança a 100%.'],
+  [3,R(0,1.02,180),R(0,0.8,0),'Ele é mais forte: seguimos sendo empurrados.'],[3.6,R(0,1.08,180),R(0,0.86,0),'A traseira passa da beirada e lê preto: entrou primeiro na faixa, então continua valendo como borda e segue avançando.'],
+  [4.4,R(0,1.24,180,-0.02,-1.2),R(0,1.0,0),'Se ele continuar mais forte, caímos: o software só pode empurrar.']]},
+ p5:{g:'emp',nome:'Ele nos empurra de lado',k:[
+  [0,R(0,0.55,90),R(0,0.3,0),'Ele empurra nosso lado.'],[1.6,R(0,0.85,90),R(0,0.6,0),'O lado inteiro na faixa: ESQUERDA ou DIREITA.'],
+  [2.6,R(0,0.85,180),R(0,0.62,0),'Gira no lugar para dentro: fica de frente para ele.'],[3.6,R(0,0.7,180),R(0,0.47,0),'Avança contra ele.']]},
+ p6:{g:'emp',nome:'Ele nos empurra de volta na faixa',k:[
+  [0,R(0,0.62,0),R(0,0.84,180),'Empurrando.'],[1,R(0,0.86,0),R(0,1.04,180),'Nossa frente na faixa: segue empurrando.'],
+  [2.4,R(0,0.66,0),R(0,0.88,180),'Ele vence e nos empurra de volta: a frente volta ao preto.'],[2.6,R(0,0.66,0),R(0,0.88,180),'A frente saiu do branco: marca beirada, mesmo com ele colado.'],
+  [3.4,R(0,0.48,0),R(0,0.70,180),'FRENTE: ré para dentro da arena.'],[4.2,R(0,0.48,0),R(0,0.70,180),'Ré completa: a trava limpa a marca e o ataque volta.']]},
+
+ fe_fd_td:{g:'fugas',nome:'FE + FD + TD: canto do outro lado',k:[
+  [0,R(-0.55,0.55,-40),null,'Indo para o canto da arena.'],[1.2,R(-0.8,0.8,-40),null,'Frente e um lado na faixa: 3 no branco.'],
+  [1.4,R(-0.8,0.8,-40),null,'Freio.'],[2.4,R(-0.6,0.64,-10),null,'Ré em curva para o lado do único sensor no preto.'],[3.4,R(-0.6,0.64,80),null,'Gira para longe do canto.'],[4.2,R(-0.6,0.64,80),null,'Fim.']]},
+ te:{g:'fugas',nome:'Só um canto de trás (de ré, torto)',k:[
+  [0,R(0.2,0.55,205),null,'De ré e torto em direção à borda.'],[1,R(0.13,0.85,205),null,'Só um canto de trás toca a faixa.'],[1.7,R(0.2,0.62,190),null,'Avança em curva, para longe do canto.'],[2.4,R(0.2,0.62,190),null,'Fim.']]},
+ diag:{g:'fugas',nome:'Atravessado na quina (diagonal)',k:[
+  [0,R(0.6,0.6,45),null,'Indo direto para a quina da arena.'],[1.1,R(0.86,0.86,45),null,'Frente e traseira em lados opostos acesas: leitura sem sentido.'],
+  [1.3,R(0.86,0.86,45),null,'INCONSISTENTE: usa o primeiro lado que tocou, a frente.'],[2.3,R(0.66,0.66,45),null,'Ré.'],[3.5,R(0.66,0.66,225),null,'Gira longo.'],[4.2,R(0.66,0.66,225),null,'Fim.']]},
+ busca:{g:'fugas',nome:'Busca: anda ~25 cm e varre 30°',k:[
+  [0,R(0,-0.25,0),null,'Busca: anda reto 1,3 s (~25 cm, a 60%).'],[1.3,R(0,0,0),null,'Para de andar.'],[1.45,R(0,0,30),null,'Varre 30° para um lado.'],
+  [1.75,R(0,0,-30),null,'Varre 60° para o outro.'],[1.9,R(0,0,0),null,'Volta ao centro.'],[3.2,R(0,0.25,0),null,'Anda mais ~25 cm.'],[3.35,R(0,0.25,-30),null,'Varre de novo (começa pelo outro lado).'],[3.65,R(0,0.25,30),null,''],[3.8,R(0,0.25,0),null,'E assim por diante.']]},
+ p7:{g:'emp',nome:'Empurra-empurra travado no meio',k:[
+  [0,R(0,-0.3,0),R(0,0.4,180),'Os dois se veem.'],[0.9,R(0,-0.1,0),R(0,0.1,180),'Batida de frente.'],[1.6,R(0,-0.11,0),R(0,0.09,180),'Ninguém cede: ATAQUE a 100%, sem borda.'],
+  [2.4,R(0,-0.09,0),R(0,0.11,180),'Segue empurrando até alguém ceder.'],[3.4,R(0,0.1,0),R(0,0.3,180),'Ele cede: empurramos.']]},
+ p8:{g:'emp',nome:'Ele escapa de lado na borda',k:[
+  [0,R(0,0.3,0),R(0,0.62,180),'Atacando, ele perto da borda.'],[0.9,R(0,0.52,0),R(0,0.74,180),'Colados.'],[1.4,R(0,0.62,0),R(0.3,0.76,180),'Ele escapa para o lado: o alvo some.'],
+  [1.8,R(0,0.8,0),R(0.36,0.76,180),'Nossa frente chega na faixa sem alvo: borda de verdade.'],[2.0,R(0,0.8,0),R(0.36,0.76,180),'FRENTE: freio.'],[3,R(0,0.56,0),R(0.36,0.76,180),'Ré.'],[4.2,R(0,0.56,180),R(0.36,0.76,180),'Gira; depois 500 ms sem atacar.']]},
+ p9:{g:'emp',nome:'Batida de lado no meio da arena',k:[
+  [0,R(0,0,0),R(-0.6,0,90),'Buscando; ele vem pelo nosso lado.'],[0.8,R(0,0,0),R(-0.2,0,90),'O sensor da lateral vê: o ataque vira para ele.'],
+  [1.3,R(0,0,-60),R(-0.15,0.02,90),'Gira na direção dele.'],[1.6,R(0,0,-90),R(-0.2,0,90),'De frente: ATAQUE.'],[2.6,R(-0.25,0,-90),R(-0.45,0,90),'Empurra.']]},
+ p10:{g:'emp',nome:'Ele nos empurra de costas na quina',k:[
+  [0,R(0.45,0.45,225),R(0.3,0.3,45),'Ele empurra; nossa traseira vai para a quina.'],[1.4,R(0.78,0.78,225),R(0.63,0.63,45),'Traseira e um lado na faixa.'],
+  [1.6,R(0.78,0.78,225),R(0.63,0.63,45),'Fuga de borda atrás: avança a 100% contra ele.'],[2.8,R(0.7,0.7,225),R(0.55,0.55,45),'Se formos mais fortes, saímos da quina.']]},
+
+ fe_te_td:{g:'fugas',nome:'FE + TE + TD: de ré na quina',k:[
+  [0,R(0.5,0.5,225),null,'De ré em direção à quina.'],[1.2,R(0.8,0.8,225),null,'Traseira e um lado na faixa: 3 no branco.'],
+  [1.9,R(0.62,0.62,205),null,'Avança em curva para o lado do único sensor no preto.'],[2.6,R(0.62,0.62,205),null,'Fim.']]},
+ quatro:{g:'fugas',nome:'Os 4 no branco (inteiro na faixa)',k:[
+  [0,R(0,0.6,0),null,'Anda em direção à borda.'],[0.9,R(0,0.98,0),null,'Os 4 sensores na faixa ao mesmo tempo.'],
+  [1.1,R(0,0.98,0),null,'INCONSISTENTE: usa o primeiro lado que tocou (a frente).'],[2.1,R(0,0.74,0),null,'Ré.'],[3.3,R(0,0.74,180),null,'Gira longo. Fim.']]},
+ nenhum:{g:'fugas',nome:'Nenhum no branco',k:[[0,R(0,-0.4,0),null,'Os 4 no preto: nada a fazer, segue a busca.'],[1.2,R(0,0.2,0),null,'Segue.']]},
+};
+function espelho(id,novo,nome){const c=CEN[id];CEN[novo]={g:c.g,nome,k:c.k.map(([t,n,a,cap])=>[t,[-n[0],n[1],-n[2],n[3],n[4]],a?[-a[0],a[1],-a[2],a[3],a[4]]:null,cap])};}
+espelho('fe','fd','Só o FD (espelho do FE)');espelho('te','td','Só um canto de trás, outro lado');espelho('lado','lado_d','FD + TD: o outro lado na faixa');
+espelho('fe_te_td','fd_te_td','FD + TE + TD: de ré na outra quina');espelho('diag','diag2','Atravessado na outra quina');
+espelho('p5','p5b','Ele nos empurra pelo outro lado');
+const ORDEM=['nenhum','fe','fd','fe_fd','te','td','tras','lado','lado_d','canto3','fe_fd_td','fe_te_td','fd_te_td','diag','diag2','quatro','busca','p1','p2','p6','p7','p8','p4','p5','p5b','p9','p10'];
+const NOMES={0:'NENHUM',8:'FRENTE_ESQ',4:'FRENTE_DIR',12:'FRENTE',2:'TRAS_ESQ',1:'TRAS_DIR',3:'TRAS',10:'ESQUERDA',5:'DIREITA',14:'FRENTE_ESQ',13:'FRENTE_DIR',11:'TRAS_ESQ',7:'TRAS_DIR',9:'INCONSISTENTE',6:'INCONSISTENTE',15:'INCONSISTENTE'};
+let atual='fe_fd', t=0, tocando=false, vel=1;
+const dur=()=>CEN[atual].k.at(-1)[0];
+function lerp(a,b,u){return a.map((v,i)=>v+(b[i]-v)*u);}
+function pose(t){const k=CEN[atual].k;let i=0;while(i<k.length-1&&k[i+1][0]<=t)i++;
+  const a=k[i],b=k[Math.min(i+1,k.length-1)];const u=b[0]>a[0]?Math.min(1,(t-a[0])/(b[0]-a[0])):0;
+  return {n:lerp(a[1],b[1],u),a:a[2]&&b[2]?lerp(a[2],b[2],u):a[2],cap:a[3]};}
+function aplica(g,p,ehNos){const [x,z,gr,y,inc]=p;g.position.set(x,ALT+(y||0),z);g.rotation.set(0,gr*Math.PI/180,0);
+  if(inc){g.rotation.x=inc*(ehNos?1:-1)*0.6;}}
+function obb(g,meioX,meioZ,offZ){const a=g.rotation.y,c=Math.cos(a),s=Math.sin(a);
+  const cx=g.position.x+offZ*s,cz=g.position.z+offZ*c;return {c:[cx,cz],u:[[c,-s],[s,c]],h:[meioX,meioZ]};}
+function separar(){if(!adv.visible||adv.position.y<ALT-0.001||nos.position.y<ALT-0.001)return;
+  const A=obb(nos,0.1,0.099,0),B=obb(adv,0.1,0.1,0);let melhor=null;
+  for(const eixo of [...A.u,...B.u]){const proj=o=>o.u.reduce((s,u,i)=>s+o.h[i]*Math.abs(u[0]*eixo[0]+u[1]*eixo[1]),0);
+    const d=(B.c[0]-A.c[0])*eixo[0]+(B.c[1]-A.c[1])*eixo[1];const sob=proj(A)+proj(B)-Math.abs(d);
+    if(sob<=0)return;if(!melhor||sob<melhor.s)melhor={s:sob,e:eixo,sg:Math.sign(d)||1};}
+  adv.position.x+=melhor.e[0]*melhor.s*melhor.sg;adv.position.z+=melhor.e[1]*melhor.s*melhor.sg;}
+function noBranco(x,z){if(Math.abs(x)>MEIA||Math.abs(z)>MEIA)return false;return Math.abs(x)>PRETO||Math.abs(z)>PRETO;}
+function atualizar(){
+  const p=pose(t); aplica(nos,p.n,true);
+  if(p.a){adv.visible=true;aplica(adv,p.a,false);separar();}else adv.visible=false;
+  const ids=['sFE','sFD','sTE','sTD'];let bits=0;
+  sensores.forEach((s,i)=>{const v=new THREE.Vector3(s.lx,0,s.lz);nos.localToWorld(v);
+    const on=noBranco(v.x,v.z);s.m.material.color.set(on?0xe8a33d:0x222222);s.m.material.emissive.set(on?0x7a4a10:0x000000);
+    document.getElementById(ids[i]).classList.toggle('on',on);bits|=on?[8,4,2,1][i]:0;});
+  document.getElementById('leit').textContent='Leitura: '+NOMES[bits];
+  document.getElementById('cap').textContent=p.cap;
+  document.getElementById('tm').textContent=t.toFixed(1).replace('.',',')+' s';
+  document.getElementById('scrub').value=Math.round(t/dur()*1000);
+}
+function escolher(id){atual=id;t=0;tocando=true;document.getElementById('tit').textContent=CEN[id].nome;
+  document.querySelectorAll('aside button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));atualizar();setPlay();}
+function setPlay(){document.getElementById('play').textContent=tocando?'❚❚ Pausar':'▶ Tocar';}
+for(const id of ORDEM){const c=CEN[id];const b=document.createElement('button');b.textContent=c.nome;b.dataset.id=id;b.onclick=()=>escolher(id);
+  document.getElementById(c.g==='fugas'?'fugas':'emp').append(b);}
+document.getElementById('play').onclick=()=>{if(!tocando&&t>=dur())t=0;tocando=!tocando;setPlay();};
+document.getElementById('scrub').oninput=e=>{t=e.target.value/1000*dur();tocando=false;setPlay();atualizar();};
+document.getElementById('vel').onclick=e=>{vel=vel===1?0.5:vel===0.5?0.25:vel===0.25?2:1;e.target.textContent=String(vel).replace('.',',')+'×';};
+function tam(){const r=stage.getBoundingClientRect();renderer.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix();}
+addEventListener('resize',tam);tam();
+let ult=performance.now();
+renderer.setAnimationLoop(now=>{const dt=(now-ult)/1000;ult=now;
+  if(tocando){t+=dt*vel;if(t>=dur()){t=dur();tocando=false;setPlay();}atualizar();}
+  ctl.update();renderer.render(scene,cam);});
+escolher('fe_fd');
+</script>
+</body>
+</html>

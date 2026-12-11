@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2060 268" width="2060" height="268" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#555"/></marker></defs>
+<rect x="0" y="0" width="2060" height="268" fill="#ffffff"/>
+<path d="M 220 126.0 C 250.0 126.0, 250.0 126.0, 280 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 480 126.0 C 510.0 126.0, 510.0 50.0, 540 50.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 480 126.0 C 510.0 126.0, 510.0 126.0, 540 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 480 126.0 C 510.0 126.0, 510.0 202.0, 540 202.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 740 50.0 C 770.0 50.0, 770.0 88.0, 800 88.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 740 126.0 C 770.0 126.0, 770.0 88.0, 800 88.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 1000 88.0 C 1030.0 88.0, 1030.0 126.0, 1060 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 740 202.0 C 900.0 202.0, 900.0 126.0, 1060 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 1260 126.0 C 1290.0 126.0, 1290.0 126.0, 1320 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 1520 126.0 C 1550.0 126.0, 1550.0 126.0, 1580 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<path d="M 1780 126.0 C 1810.0 126.0, 1810.0 126.0, 1840 126.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="20" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="120.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="120.0" y="105.0">Entendimento do</tspan><tspan x="120.0" y="120.0">problema e</tspan><tspan x="120.0" y="135.0">levantamento de</tspan><tspan x="120.0" y="150.0">requisitos</tspan></text>
+
+<rect x="280" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="380.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="380.0" y="120.0">Definição preliminar</tspan><tspan x="380.0" y="135.0">da arquitetura</tspan></text>
+
+<rect x="540" y="20" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="640.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="640.0" y="44.0">Estruturas: desenhos</tspan><tspan x="640.0" y="59.0">técnicos mecânicos</tspan></text>
+
+<rect x="540" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="640.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="640.0" y="112.5">Energia:</tspan><tspan x="640.0" y="127.5">dimensionamento do</tspan><tspan x="640.0" y="142.5">sistema de alimentação</tspan></text>
+
+<rect x="540" y="172" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="640.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="640.0" y="188.5">Software: diagrama de</tspan><tspan x="640.0" y="203.5">classes e de casos de</tspan><tspan x="640.0" y="218.5">uso</tspan></text>
+
+<rect x="800" y="58.0" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="900.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="900.0" y="74.5">Eletrônica:</tspan><tspan x="900.0" y="89.5">esquemático geral dos</tspan><tspan x="900.0" y="104.5">circuitos</tspan></text>
+
+<rect x="1060" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1160.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="1160.0" y="112.5">Diagrama de protocolos</tspan><tspan x="1160.0" y="127.5">de comunicação entre</tspan><tspan x="1160.0" y="142.5">elementos</tspan></text>
+
+<rect x="1320" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1420.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="1420.0" y="120.0">Consolidação do</tspan><tspan x="1420.0" y="135.0">relatório do PC1</tspan></text>
+
+<rect x="1580" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1680.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="1680.0" y="120.0">Revisão técnica e</tspan><tspan x="1680.0" y="135.0">textual</tspan></text>
+
+<rect x="1840" y="96" width="200" height="60" rx="8" ry="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1940.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1a1a1a"><tspan x="1940.0" y="120.0">Entrega do relatório e</tspan><tspan x="1940.0" y="135.0">apresentação do PC1</tspan></text>
+
+</svg>

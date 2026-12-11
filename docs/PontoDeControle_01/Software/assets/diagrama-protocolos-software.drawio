@@ -1,0 +1,211 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="sw-proto" name="Protocolos - Software">
+    <mxGraphModel dx="4159" dy="1216" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="1050" background="#1E1E1E" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g_isr" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="CONTEXTO DE INTERRUPÇÃO&amp;#10;rotinas de atendimento de eventos de hardware" vertex="1">
+          <mxGeometry height="360" width="300" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="g_loop" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="LAÇO DE CONTROLE&amp;#10;componentes de software do firmware" vertex="1">
+          <mxGeometry height="720" width="1028" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="isr" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#F48FB1;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;ISR de borda  (4×)&lt;/b&gt;&#xa;frente-esq · frente-dir&#xa;traseira-esq · traseira-dir&#xa;uma por posição do chassi" vertex="1">
+          <mxGeometry height="130" width="250" x="65" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="isr_botao" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#F48FB1;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;ISR do botão de partida&lt;/b&gt;&#xa;evento único por round" vertex="1">
+          <mxGeometry height="100" width="250" x="65" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="robo" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Robo&lt;/b&gt;&#xa;laço de controle&#xa;único componente que&#xa;comanda os atuadores" vertex="1">
+          <mxGeometry height="140" width="340" x="700" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="sborda" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;SensorBorda&lt;/b&gt;&#xa;guarda o lado detectado&#xa;até o laço tratar" vertex="1">
+          <mxGeometry height="120" width="230" x="494" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="soponente" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;SensorOponente&lt;/b&gt;&#xa;mede distância&#xa;e filtra ruído" vertex="1">
+          <mxGeometry height="120" width="230" x="494" y="607" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-24" edge="1" parent="1" source="motor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#9933FF);" target="aLdwbuUom5h0_dDnYtJg-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-41" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=light-dark(#000000,#000000);labelBackgroundColor=none;" value="GPIO(PWM)" vertex="1">
+          <mxGeometry relative="1" x="-0.4276" y="1" as="geometry">
+            <mxPoint x="8" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="motor" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Motor  (2×)&lt;/b&gt;&#xa;tração diferencial" vertex="1">
+          <mxGeometry height="120" width="230" x="1247" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-25" edge="1" parent="1" source="led" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#9933FF);" target="aLdwbuUom5h0_dDnYtJg-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-26" edge="1" parent="1" source="led" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#9933FF);" target="aLdwbuUom5h0_dDnYtJg-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-40" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=light-dark(#000000,#000000);labelBackgroundColor=none;" value="GPIO" vertex="1">
+          <mxGeometry relative="1" x="-0.7724" y="1" as="geometry">
+            <mxPoint x="19" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="led" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Led  (2×)&lt;/b&gt;&#xa;sinalização de estado" vertex="1">
+          <mxGeometry height="120" width="230" x="1247" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="estrategia" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;EstrategiaCombate&lt;/b&gt;&lt;br&gt;decide o movimento&lt;br&gt;a partir das detecções" vertex="1">
+          <mxGeometry height="130" width="340" x="961" y="684" as="geometry" />
+        </mxCell>
+        <mxCell id="nota_prio" parent="1" style="shape=note;size=16;whiteSpace=wrap;html=1;fillColor=#262626;strokeColor=#FFB74D;fontColor=#ECECEC;fontSize=11;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;" value="&lt;b&gt;Caminhos assíncronos&lt;/b&gt;&#xa;O sistema tem dois: a detecção de borda e o&#xa;acionamento do botão de partida, ambos&#xa;chegando em contexto de interrupção e&#xa;tratados depois pelo laço.&#xa;&#xa;Todas as demais comunicações são síncronas,&#xa;dentro do laço.&#xa;&#xa;PRIORIDADE DA BORDA&#xa;O caminho da borda tem prioridade sobre o&#xa;ataque: uma detecção interrompe inclusive um&#xa;ATAQUE em curso e leva a FUGA_BORDA." vertex="1">
+          <mxGeometry height="265" width="350" x="-404" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="nota_fronteira" parent="1" style="shape=note;size=16;whiteSpace=wrap;html=1;fillColor=#262626;strokeColor=#81C784;fontColor=#ECECEC;fontSize=11;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;" value="&lt;b&gt;Fronteira com o hardware&lt;/b&gt;&#xa;As classes Motor, Led, SensorBorda e SensorOponente são a fronteira do firmware com o hardware —&#xa;cada uma encapsula o acesso ao periférico correspondente." vertex="1">
+          <mxGeometry height="90" width="880" x="27" y="1118" as="geometry" />
+        </mxCell>
+        <mxCell id="legenda" parent="1" style="shape=note;size=16;whiteSpace=wrap;html=1;fillColor=#262626;strokeColor=#707070;fontColor=#ECECEC;fontSize=11;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;" value="&lt;b&gt;Legenda&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#CFD8DC&quot;&gt;linha contínua preta&lt;/font&gt;: chamada síncrona de método&lt;br&gt;&lt;font color=&quot;#FFB74D&quot;&gt;linha tracejada&lt;/font&gt;: comunicação entre contextos de execução&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(127, 0, 255));&quot;&gt;linha contínua roxa&lt;/span&gt;: comunicação entre ESP32 e componentes externos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="350" x="-397" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="isr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#FFB74D;strokeWidth=3;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="sborda" value="publica o lado&amp;#10;detectado">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400.05" y="378.05" />
+              <mxPoint x="400.05" y="480.05" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1b" edge="1" parent="1" source="isr_botao" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#FFB74D;strokeWidth=3;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.003;entryY=0.34;entryDx=0;entryDy=0;dashed=1;entryPerimeter=0;" target="robo" value="sinaliza acionamento do botão">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="314.96" y="227.61" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="robo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=0.071;exitY=0.993;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sborda" value="há borda detectada? → lado&amp;#10;limpa a detecção">
+          <mxGeometry relative="1" x="0.5372" y="-41" as="geometry">
+            <mxPoint x="14" y="-32" as="offset" />
+            <Array as="points">
+              <mxPoint x="724.08" y="370" />
+              <mxPoint x="609" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="robo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="soponente" value="solicita leitura filtrada&amp;#10;→ distância e se há oponente">
+          <mxGeometry relative="1" x="0.2192" y="-70" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="robo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="motor" value="sentido, potência, parada&amp;#10;e desabilitação">
+          <mxGeometry relative="1" x="0.0672" y="25" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1040" y="226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="robo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="led" value="vermelho na espera · verde no combate">
+          <mxGeometry relative="1" x="0.2653" y="26" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1175" y="285" />
+              <mxPoint x="1175" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="robo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="estrategia" value="entrega as detecções (oponente, lado da borda)">
+          <mxGeometry relative="1" x="0.2769" y="36" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="estrategia" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CFD8DC;strokeWidth=2;fontColor=#ECECEC;fontSize=11;labelBackgroundColor=#1E1E1E;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="robo" value="devolve ComandoMovimento (velocidades)">
+          <mxGeometry relative="1" x="-0.6036" y="-42" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1131" y="509.77" />
+              <mxPoint x="965.69" y="509.77" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="1690" x="20" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="titulo" parent="aLdwbuUom5h0_dDnYtJg-1" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#ECECEC;" value="Diagrama de Protocolos de Comunicação — componentes de software" vertex="1">
+          <mxGeometry height="32" width="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitulo" parent="aLdwbuUom5h0_dDnYtJg-1" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontColor=#9E9E9E;" value="Robô de Sumô Autônomo · firmware C++ sobre ESP-IDF" vertex="1">
+          <mxGeometry height="26" width="1690" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="181" width="354" x="1606" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-6" parent="aLdwbuUom5h0_dDnYtJg-8" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="HARDWARE DE ATUADORES" vertex="1">
+          <mxGeometry height="181" width="354" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-7" parent="aLdwbuUom5h0_dDnYtJg-8" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#9933FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Driver Ponte H&lt;/b&gt;&lt;div&gt;&lt;b&gt;(2x BTS7960)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="52" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-9" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="332" width="354" x="1606" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-10" parent="aLdwbuUom5h0_dDnYtJg-9" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="HARDWARE DE STATUS" vertex="1">
+          <mxGeometry height="332" width="354" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-11" parent="aLdwbuUom5h0_dDnYtJg-9" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#9933FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;LED Vermelho&lt;/b&gt;&lt;div&gt;(espera)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89.4878706199461" width="250" x="52" y="50.113207547169814" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-12" parent="aLdwbuUom5h0_dDnYtJg-9" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#9933FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;LED Verde&lt;/b&gt;&lt;div&gt;(Combate iniciado)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89.4878706199461" width="250" x="52" y="173.60646900269543" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-13" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="181" width="354" x="-404" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-14" parent="aLdwbuUom5h0_dDnYtJg-13" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="HARDWARE DE OPERAÇÂO" vertex="1">
+          <mxGeometry height="181" width="354" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-15" parent="aLdwbuUom5h0_dDnYtJg-13" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#7F00FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Botão de Partida&lt;/b&gt;&lt;div&gt;&lt;b&gt;(R13-507)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="52" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-18" edge="1" parent="1" source="aLdwbuUom5h0_dDnYtJg-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#9933FF);" target="isr_botao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-37" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=light-dark(#000000,#000000);labelBackgroundColor=none;" value="GPIO" vertex="1">
+          <mxGeometry relative="1" x="-0.1329" y="2" as="geometry">
+            <mxPoint x="-1" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-3" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;fillColor=none;strokeColor=#707070;fontColor=#9E9E9E;fontSize=13;fontStyle=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;" value="HARDWARE DE SENSORES" vertex="1">
+          <mxGeometry height="395" width="326" x="40" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-20" edge="1" parent="1" source="aLdwbuUom5h0_dDnYtJg-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#B266FF);exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="isr">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="343.35" y="738" />
+              <mxPoint x="343.35" y="550.35" />
+              <mxPoint x="190.06" y="550.35" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-29" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5266" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-38" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=light-dark(#000000,#000000);labelBackgroundColor=none;" value="GPIO" vertex="1">
+          <mxGeometry relative="1" x="-0.5762" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-19" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#7F00FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Sensores de Borda&lt;/b&gt;&lt;div&gt;&lt;b&gt;(4 x TCRT5000)&lt;/b&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; white-space: nowrap; background-color: transparent;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D1%3BarcSize%3D8%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3BfillColor%3D%232C2C2C%3BstrokeColor%3D%23F48FB1%3BstrokeWidth%3D2%3BfontColor%3D%23ECECEC%3BfontSize%3D11%3BverticalAlign%3Dmiddle%3B%22%20value%3D%22%26lt%3Bb%26gt%3BISR%20do%20bot%C3%A3o%20de%20partida%26lt%3B%2Fb%26gt%3B%26%2310%3Bevento%20%C3%BAnico%20por%20round%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%22100%22%20width%3D%22250%22%20x%3D%2265%22%20y%3D%22180%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="65" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-27" edge="1" parent="1" source="aLdwbuUom5h0_dDnYtJg-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#B266FF);startArrow=classic;startFill=1;" target="soponente">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-39" connectable="0" parent="aLdwbuUom5h0_dDnYtJg-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=light-dark(#000000,#000000);labelBackgroundColor=none;" value="I2C" vertex="1">
+          <mxGeometry relative="1" x="-0.4468" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aLdwbuUom5h0_dDnYtJg-22" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2C2C2C;strokeColor=light-dark(#F48FB1,#9933FF);strokeWidth=2;fontColor=#ECECEC;fontSize=11;verticalAlign=middle;" value="&lt;b&gt;Sensores de Distância ToF&lt;/b&gt;&lt;div&gt;&lt;b&gt;(3x VL53L1X)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="65" y="858" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,145 @@
+# Saída serial dos testes de motor no robô (ESP32-S3), 16/10/2026
+# Firmware: bancada do robô (pipeline do !57, f6089ff; mesmo conteúdo da tag v0.4-pc2).
+# Transcrição da saída capturada na sessão de teste: os arquivos de log originais se perderam.
+# Comandos enviados pelo computador; '>>>' marca o comando, as linhas seguintes são a resposta da placa.
+
+## 1. Sentido de giro, 20%, rodas no ar (2 s por comando)
+>>> motor e 20
+    motor esq: 20% -> RPWM 204, LPWM 0, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor e -20
+    motor esq: -20% -> RPWM 0, LPWM 204, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor d 20
+    motor dir: 20% -> RPWM 204, LPWM 0, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor d -20
+    motor dir: -20% -> RPWM 0, LPWM 204, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+
+## 2. Os dois motores juntos a 50% e 80%, rodas no ar (2 s, parada de 1,5 s antes de inverter)
+>>> motor e 50
+    motor esq: 50% -> RPWM 511, LPWM 0, EN 1
+>>> motor d 50
+    motor dir: 50% -> RPWM 511, LPWM 0, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor e -50
+    motor esq: -50% -> RPWM 0, LPWM 511, EN 1
+>>> motor d -50
+    motor dir: -50% -> RPWM 0, LPWM 511, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor e 80
+    motor esq: 80% -> RPWM 818, LPWM 0, EN 1
+>>> motor d 80
+    motor dir: 80% -> RPWM 818, LPWM 0, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> motor e -80
+    motor esq: -80% -> RPWM 0, LPWM 818, EN 1
+>>> motor d -80
+    motor dir: -80% -> RPWM 0, LPWM 818, EN 1
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+
+## 3. 5 minutos seguidos a 100%, os dois motores, rodas no ar
+17:30:14 ==== 5 min a 100%, os dois motores (rodas no ar) ====
+17:30:15    motor esq: 50% -> RPWM 511, LPWM 0, EN 1
+17:30:15    motor dir: 50% -> RPWM 511, LPWM 0, EN 1
+17:30:16    motor esq: 100% -> RPWM 1023, LPWM 0, EN 1
+17:30:16    motor dir: 100% -> RPWM 1023, LPWM 0, EN 1
+17:30:26 ... 10 s de 300 s a 100%
+17:30:36 ... 20 s de 300 s a 100%
+17:30:46 ... 30 s de 300 s a 100%
+17:30:56 ... 40 s de 300 s a 100%
+17:31:06 ... 50 s de 300 s a 100%
+17:31:16 ... 60 s de 300 s a 100%
+17:31:26 ... 70 s de 300 s a 100%
+17:31:36 ... 80 s de 300 s a 100%
+17:31:46 ... 90 s de 300 s a 100%
+17:31:56 ... 100 s de 300 s a 100%
+17:32:06 ... 110 s de 300 s a 100%
+17:32:16 ... 120 s de 300 s a 100%
+17:32:26 ... 130 s de 300 s a 100%
+17:32:36 ... 140 s de 300 s a 100%
+17:32:46 ... 150 s de 300 s a 100%
+17:32:56 ... 160 s de 300 s a 100%
+17:33:06 ... 170 s de 300 s a 100%
+17:33:16 ... 180 s de 300 s a 100%
+17:33:26 ... 190 s de 300 s a 100%
+17:33:36 ... 200 s de 300 s a 100%
+17:33:46 ... 210 s de 300 s a 100%
+17:33:56 ... 220 s de 300 s a 100%
+17:34:06 ... 230 s de 300 s a 100%
+17:34:16 ... 240 s de 300 s a 100%
+17:34:26 ... 250 s de 300 s a 100%
+17:34:36 ... 260 s de 300 s a 100%
+17:34:46 ... 270 s de 300 s a 100%
+17:34:56 ... 280 s de 300 s a 100%
+17:35:06 ... 290 s de 300 s a 100%
+17:35:16 ==== 300 s completos ====
+17:35:16    motor esq: desabilitado
+17:35:16    motor dir: desabilitado
+17:35:17 ==== fim: x enviado ====
+
+## 4. Reto no chão (comando reto <pct> <ms>: rampa, fator de correção e freio ativo no fim)
+>>> reto 20 1500
+    reto: esq 20%, dir 20%, 1500 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 1500 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 20 3000
+    reto: esq 20%, dir 20%, 3000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 3000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 20 10000
+    reto: esq 20%, dir 20%, 10000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 10000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 20 10000
+    reto: esq 20%, dir 20%, 10000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 10000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 2000
+    reto: esq 100%, dir 100%, 2000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 2000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado
+>>> reto 100 4000
+    reto: esq 100%, dir 100%, 4000 ms, com rampa, fator esq 1000/1000 dir 1000/1000 (Enter freia)
+    reto: fim apos 4000 ms, freio ativo
+>>> x
+    motor esq: desabilitado | motor dir: desabilitado

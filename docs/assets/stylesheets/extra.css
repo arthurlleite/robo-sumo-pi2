@@ -1,0 +1,225 @@
+/* Ajustes visuais extras da documentação do Grupo 03 */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #164e63;
+  --md-primary-fg-color--light: #22677d;
+  --md-primary-fg-color--dark: #103b4b;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffff;
+  --md-accent-fg-color: #075985;
+  --md-accent-fg-color--transparent: #0759851a;
+  --md-default-bg-color: #f8fafc;
+  --md-default-fg-color: #1e293b;
+  --md-default-fg-color--light: #475569;
+  --md-default-fg-color--lighter: #64748b;
+  --md-typeset-a-color: #0e6378;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #164e63;
+  --md-primary-fg-color--light: #22677d;
+  --md-primary-fg-color--dark: #103b4b;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffff;
+  --md-accent-fg-color: #a5f3fc;
+  --md-accent-fg-color--transparent: #a5f3fc1a;
+  --md-default-bg-color: #111c2b;
+  --md-default-fg-color: #e2e8f0;
+  --md-default-fg-color--light: #b6c5d6;
+  --md-default-fg-color--lighter: #94a3b8;
+  --md-typeset-a-color: #67e8f9;
+}
+
+.md-typeset {
+  line-height: 1.7;
+}
+
+/* Hierarquia dos títulos com contraste nos dois temas e quebra em telas pequenas. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset h1 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  letter-spacing: -0.025em;
+  border-bottom: 3px solid var(--md-typeset-a-color);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.35rem;
+  border-inline-start: 4px solid var(--md-typeset-a-color);
+  padding-inline-start: 0.6rem;
+  margin-top: 2rem;
+}
+
+.md-typeset h3 {
+  font-size: 1.1rem;
+  margin-top: 1.5rem;
+}
+
+/* Os nomes das áreas ficam distintos dos links dos artefatos no menu. */
+.md-nav__item--section > .md-nav__link {
+  color: var(--md-default-fg-color);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  border-inline-start: 3px solid var(--md-typeset-a-color);
+  padding-inline-start: 0.5rem;
+  margin-top: 1rem;
+}
+
+.md-typeset a:not(.md-button):not(.headerlink) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* O anel duplo permanece visível em superfícies claras e escuras. */
+:focus-visible {
+  outline: 3px solid #ffffff !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px #075985 !important;
+}
+
+.md-tabs__link {
+  opacity: 1;
+}
+
+.md-tabs__link--active,
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.md-nav__link--active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.repository-link {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.md-typeset .md-button--primary {
+  color: #ffffff;
+  background-color: #164e63;
+  border-color: #164e63;
+  border-radius: 0.35rem;
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus-visible {
+  color: #ffffff;
+  background-color: #103b4b;
+  border-color: #103b4b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Diagramas: ocupam toda a largura do conteúdo, com borda para delimitar a
+   imagem do fundo da página — alguns diagramas são exportados com fundo próprio. */
+.md-typeset p > img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
+}
+
+/* Legenda da figura: parágrafo centralizado logo abaixo da imagem. */
+.md-typeset p:has(> img) + p {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Área de conteúdo um pouco mais larga que o padrão do tema, para que os
+   diagramas fiquem legíveis sem precisar abrir a imagem em outra aba.
+   Remova este bloco para voltar à largura padrão do Material. */
+.md-grid {
+  max-width: 70rem;
+}
+
+/* Vídeos do Google Drive embutidos (PC3, Software).
+   .videos agrupa os players lado a lado; .video-vertical é o vídeo de celular (9:16)
+   e .video-horizontal é a gravação de tela (16:9). */
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+.videos figure {
+  margin: 0;
+  text-align: center;
+}
+.videos figcaption {
+  font-size: 0.75rem;
+  max-width: 300px;
+  margin: 0.3rem auto 0;
+}
+.video-vertical iframe {
+  width: 270px;
+  aspect-ratio: 9 / 16;
+  border: 0;
+  border-radius: 6px;
+}
+.video-horizontal {
+  width: 100%;
+  max-width: 900px;
+}
+.video-horizontal iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 6px;
+}
+.video-horizontal figcaption {
+  max-width: none;
+}
+
+/* PC3: barras de custo por área (Custos Finais). */
+.cost-bars .bar {
+  display: inline-block;
+  width: calc(var(--w) * 2.4);
+  max-width: 100%;
+  height: 0.55rem;
+  border-radius: 0.3rem;
+  background: var(--md-typeset-a-color);
+  vertical-align: middle;
+  margin-inline-end: 0.4rem;
+}
+
+/* PC3: cartões de indicadores (grid cards do Material). */
+.md-typeset .grid.cards > ul > li strong:first-child {
+  font-size: 1.25rem;
+  color: var(--md-typeset-a-color);
+}
+
+/* PC3: banner com borda e sombra, centralizado. */
+.banner-figure img {
+  width: 100%;
+  max-width: 760px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
+.repository-link .md-button {
+  margin: 0.25rem;
+}

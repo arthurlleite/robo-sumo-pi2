@@ -1,0 +1,692 @@
+17:53:30 ets Jul 29 2019 12:21:46
+17:53:30 
+17:53:30 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+17:53:30 configsip: 0, SPIWP:0xee
+17:53:30 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+17:53:30 mode:DIO, clock div:2
+17:53:30 load:0x3fff0030,len:6280
+17:53:30 load:0x40078000,len:15836
+17:53:30 ho 0 tail 12 room 4
+17:53:30 load:0x40080400,len:3920
+17:53:30 entry 0x40080644
+17:53:30 I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+17:53:30 I (29) boot: compile time Oct 14 2026 20:42:41
+17:53:30 I (29) boot: Multicore bootloader
+17:53:30 I (31) boot: chip revision: v3.1
+17:53:30 I (33) boot.esp32: SPI Speed      : 40MHz
+17:53:30 I (37) boot.esp32: SPI Mode       : DIO
+17:53:30 I (41) boot.esp32: SPI Flash Size : 4MB
+17:53:30 I (44) boot: Enabling RNG early entropy source...
+17:53:30 I (49) boot: Partition Table:
+17:53:30 I (51) boot: ## Label            Usage          Type ST Offset   Length
+17:53:30 I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+17:53:30 I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+17:53:30 I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+17:53:30 I (77) boot: End of partition table
+17:53:30 I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c2e8h ( 49896) map
+17:53:30 I (105) esp_image: segment 1: paddr=0001c310 vaddr=3ffb0000 size=0290ch ( 10508) load
+17:53:30 I (109) esp_image: segment 2: paddr=0001ec24 vaddr=40080000 size=013f4h (  5108) load
+17:53:30 I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=19498h (103576) map
+17:53:30 I (152) esp_image: segment 4: paddr=000394c0 vaddr=400813f4 size=0c52ch ( 50476) load
+17:53:30 I (172) esp_image: segment 5: paddr=000459f4 vaddr=50000000 size=00020h (    32) load
+17:53:30 I (179) boot: Loaded app from partition at offset 0x10000
+17:53:30 I (179) boot: Disabling RNG early entropy source...
+17:53:30 I (190) cpu_start: Multicore app
+17:53:30 I (198) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+17:53:30 I (199) cpu_start: Pro cpu start user code
+17:53:30 I (199) cpu_start: cpu freq: 160000000 Hz
+17:53:30 I (200) app_init: Application information:
+17:53:30 I (204) app_init: Project name:     robo_sumo
+17:53:30 I (208) app_init: App version:      v0.2-pc2-7-g3b8db64
+17:53:30 I (213) app_init: Compile time:     Oct 14 2026 20:42:36
+17:53:30 I (218) app_init: ELF file SHA256:  c899ea037...
+17:53:30 I (223) app_init: ESP-IDF:          v5.5.5
+17:53:30 I (226) efuse_init: Min chip rev:     v0.0
+17:53:30 I (230) efuse_init: Max chip rev:     v3.99
+17:53:30 I (234) efuse_init: Chip rev:         v3.1
+17:53:30 I (238) heap_init: Initializing. RAM available for dynamic allocation:
+17:53:30 I (245) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+17:53:30 I (249) heap_init: At 3FFB3798 len 0002C868 (178 KiB): DRAM
+17:53:30 I (255) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+17:53:30 I (260) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+17:53:30 I (266) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+17:53:30 W (272) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+17:53:30 I (284) spi_flash: detected chip: generic
+17:53:30 I (287) spi_flash: flash io: dio
+17:53:30 I (291) main_task: Started on CPU0
+17:53:30 I (293) main_task: Calling app_main()
+17:53:30 I (296) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+17:53:30 I (315) main_task: Returned from app_main()
+17:53:30 I (642) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+17:53:30 I (642) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+17:53:30 I (642) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+17:53:30 I (653) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+17:53:31 I (1640) Robo: laco: media 2923 us, maximo 7530 us
+17:53:32 I (2639) Robo: laco: media 2907 us, maximo 6958 us
+17:53:33 I (3637) Robo: laco: media 2867 us, maximo 8499 us
+17:53:34 I (4301) Robo: oponente: ESQ a 186 mm
+17:53:34 I (4394) Robo: oponente: nenhum
+17:53:34 I (4637) Robo: laco: media 2870 us, maximo 8499 us
+17:53:35 I (5380) Robo: oponente: ESQ a 132 mm
+17:53:35 I (5481) Robo: oponente: nenhum
+17:53:35 I (5637) Robo: laco: media 2869 us, maximo 5932 us
+17:53:35 I (5649) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+17:53:36 I (6637) Robo: laco: media 2901 us, maximo 5942 us
+17:53:37 I (7151) Robo: oponente: ESQ a 263 mm
+17:53:37 I (7152) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:37 I (7250) Robo: oponente: nenhum
+17:53:37 I (7250) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:37 I (7641) Robo: laco: media 2918 us, maximo 5954 us
+17:53:38 I (8637) Robo: laco: media 2874 us, maximo 5926 us
+17:53:39 I (9520) Robo: oponente: ESQ a 112 mm
+17:53:39 I (9520) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:39 I (9637) Robo: laco: media 2882 us, maximo 5945 us
+17:53:39 I (9711) Robo: oponente: nenhum
+17:53:39 I (9712) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:40 I (10601) Robo: oponente: ESQ a 107 mm
+17:53:40 I (10602) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:40 I (10637) Robo: laco: media 2918 us, maximo 5949 us
+17:53:40 I (10691) Robo: oponente: nenhum
+17:53:40 I (10692) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:41 I (11637) Robo: laco: media 2876 us, maximo 5941 us
+17:53:42 I (12637) Robo: laco: media 2874 us, maximo 5956 us
+17:53:43 I (13639) Robo: laco: media 2894 us, maximo 5945 us
+17:53:44 I (14637) Robo: laco: media 2931 us, maximo 8505 us
+17:53:45 I (15637) Robo: laco: media 2874 us, maximo 8501 us
+17:53:46 I (16639) Robo: laco: media 2895 us, maximo 8505 us
+17:53:47 I (17639) Robo: laco: media 2874 us, maximo 5926 us
+17:53:48 I (18640) Robo: laco: media 2905 us, maximo 5962 us
+17:53:49 I (19637) Robo: laco: media 2878 us, maximo 5945 us
+17:53:50 I (20637) Robo: laco: media 2916 us, maximo 6129 us
+17:53:51 I (21637) Robo: laco: media 2880 us, maximo 5945 us
+17:53:52 I (22211) Robo: oponente: ESQ a 311 mm
+17:53:52 I (22212) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:52 I (22310) Robo: oponente: nenhum
+17:53:52 I (22310) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:52 I (22610) Robo: oponente: ESQ a 132 mm
+17:53:52 I (22610) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:52 I (22640) Robo: laco: media 2905 us, maximo 5949 us
+17:53:52 I (22700) Robo: oponente: nenhum
+17:53:52 I (22700) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:53 I (23637) Robo: laco: media 2875 us, maximo 5944 us
+17:53:54 I (24639) Robo: laco: media 2890 us, maximo 5956 us
+17:53:55 I (25637) Robo: laco: media 2879 us, maximo 5968 us
+17:53:55 I (26050) Robo: oponente: ESQ a 262 mm
+17:53:55 I (26050) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:53:55 I (26154) Robo: oponente: nenhum
+17:53:56 I (26154) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:53:56 I (26642) Robo: laco: media 2945 us, maximo 8491 us
+17:53:57 I (27637) Robo: laco: media 2874 us, maximo 8492 us
+17:53:58 I (28637) Robo: laco: media 2880 us, maximo 8505 us
+17:53:59 I (29637) Robo: laco: media 2873 us, maximo 6975 us
+17:54:00 I (30639) Robo: laco: media 2895 us, maximo 5945 us
+17:54:00 I (30680) Robo: oponente: ESQ a 172 mm
+17:54:00 I (30680) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:54:00 I (30770) Robo: oponente: nenhum
+17:54:00 I (30770) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:54:01 I (31637) Robo: laco: media 2903 us, maximo 5939 us
+17:54:02 I (32640) Robo: laco: media 2899 us, maximo 5963 us
+17:54:03 I (33637) Robo: laco: media 2880 us, maximo 5945 us
+17:54:04 I (34637) Robo: laco: media 2879 us, maximo 5945 us
+17:54:05 I (35637) Robo: laco: media 2900 us, maximo 6129 us
+17:54:06 I (36639) Robo: laco: media 2895 us, maximo 5926 us
+17:54:07 I (37637) Robo: laco: media 2874 us, maximo 5926 us
+17:54:08 I (38640) Robo: laco: media 2905 us, maximo 5963 us
+17:54:09 I (39637) Robo: laco: media 2903 us, maximo 8505 us
+17:54:10 I (40637) Robo: laco: media 2893 us, maximo 8492 us
+17:54:11 I (41639) Robo: laco: media 2895 us, maximo 6975 us
+17:54:12 I (42637) Robo: laco: media 2874 us, maximo 5926 us
+17:54:13 I (43637) Robo: laco: media 2905 us, maximo 5943 us
+17:54:14 I (44639) Robo: laco: media 2890 us, maximo 5956 us
+17:54:15 I (45637) Robo: laco: media 2904 us, maximo 5945 us
+17:54:16 I (46637) Robo: laco: media 2879 us, maximo 5945 us
+17:54:17 I (47640) Robo: laco: media 2914 us, maximo 5926 us
+17:54:18 I (48637) Robo: laco: media 2879 us, maximo 5943 us
+17:54:19 I (49639) Robo: laco: media 2889 us, maximo 5926 us
+17:54:20 I (50637) Robo: laco: media 2880 us, maximo 8492 us
+17:54:21 I (51644) Robo: laco: media 2946 us, maximo 8505 us
+17:54:22 I (52639) Robo: laco: media 2876 us, maximo 8502 us
+17:54:23 I (53639) Robo: laco: media 2880 us, maximo 5945 us
+17:54:24 I (54637) Robo: laco: media 2874 us, maximo 5939 us
+17:54:25 I (55640) Robo: laco: media 2905 us, maximo 5945 us
+17:54:26 I (56637) Robo: laco: media 2876 us, maximo 5945 us
+17:54:27 I (57641) Robo: laco: media 2918 us, maximo 5945 us
+17:54:28 I (58639) Robo: laco: media 2895 us, maximo 5945 us
+17:54:29 I (59637) Robo: laco: media 2874 us, maximo 5949 us
+17:54:30 I (60637) Robo: laco: media 2905 us, maximo 5945 us
+17:54:31 I (61637) Robo: laco: media 2874 us, maximo 5926 us
+17:54:32 I (62637) Robo: laco: media 2880 us, maximo 8492 us
+17:54:33 I (63639) Robo: laco: media 2895 us, maximo 8505 us
+17:54:34 I (64637) Robo: laco: media 2925 us, maximo 8492 us
+17:54:35 I (65637) Robo: laco: media 2880 us, maximo 5945 us
+17:54:36 I (66637) Robo: laco: media 2874 us, maximo 5926 us
+17:54:37 I (67637) Robo: laco: media 2895 us, maximo 5945 us
+17:54:38 I (68637) Robo: laco: media 2903 us, maximo 5943 us
+17:54:39 I (69170) Robo: oponente: ESQ a 171 mm
+17:54:39 I (69170) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:54:39 I (69220) Robo: oponente: CENTRO a 171 mm
+17:54:39 I (69637) Robo: laco: media 2880 us, maximo 5964 us
+17:54:40 I (70637) Robo: laco: media 2874 us, maximo 5927 us
+17:54:41 I (71639) Robo: laco: media 2915 us, maximo 6111 us
+17:54:42 I (72640) Robo: laco: media 2899 us, maximo 5928 us
+17:54:43 I (73249) Robo: oponente: CENTRO_ESQ a 145 mm
+17:54:43 I (73301) Robo: oponente: CENTRO a 182 mm
+17:54:43 I (73310) Robo: oponente: nenhum
+17:54:43 I (73310) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:54:43 I (73637) Robo: laco: media 2879 us, maximo 5941 us
+17:54:44 I (74639) Robo: laco: media 2889 us, maximo 8492 us
+17:54:45 I (75637) Robo: laco: media 2881 us, maximo 8492 us
+17:54:46 I (76160) Robo: oponente: ESQ a 130 mm
+17:54:46 I (76160) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:54:46 I (76250) Robo: oponente: nenhum
+17:54:46 I (76250) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:54:46 I (76637) Robo: laco: media 2904 us, maximo 8538 us
+17:54:46 I (76951) Robo: oponente: ESQ a 133 mm
+17:54:46 I (76952) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:54:47 I (77040) Robo: oponente: nenhum
+17:54:47 I (77040) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:54:47 ets Jul 29 2019 12:21:46
+17:54:47 
+17:54:47 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+17:54:47 configsip: 0, SPIWP:0xee
+17:54:47 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+17:54:47 mode:DIO, clock div:2
+17:54:47 load:0x3fff0030,len:6280
+17:54:47 load:0x40078000,len:15836
+17:54:47 ho 0 tail 12 room 4
+17:54:47 load:0x40080400,len:3920
+17:54:47 entry 0x40080644
+17:54:47 I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+17:54:47 I (29) boot: compile time Oct 14 2026 20:42:41
+17:54:47 I (29) boot: Multicore bootloader
+17:54:47 I (31) boot: chip revision: v3.1
+17:54:47 I (33) boot.esp32: SPI Speed      : 40MHz
+17:54:47 I (37) boot.esp32: SPI Mode       : DIO
+17:54:47 I (41) boot.esp32: SPI Flash Size : 4MB
+17:54:47 I (44) boot: Enabling RNG early entropy source...
+17:54:47 I (49) boot: Partition Table:
+17:54:47 I (51) boot: ## Label            Usage          Type ST Offset   Length
+17:54:47 I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+17:54:47 I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+17:54:47 I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+17:54:47 I (77) boot: End of partition table
+17:54:47 I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c2e8h ( 49896) map
+17:54:47 I (105) esp_image: segment 1: paddr=0001c310 vaddr=3ffb0000 size=0290ch ( 10508) load
+17:54:47 I (109) esp_image: segment 2: paddr=0001ec24 vaddr=40080000 size=013f4h (  5108) load
+17:54:47 I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=19498h (103576) map
+17:54:47 I (152) esp_image: segment 4: paddr=000394c0 vaddr=400813f4 size=0c52ch ( 50476) load
+17:54:47 I (172) esp_image: segment 5: paddr=000459f4 vaddr=50000000 size=00020h (    32) load
+17:54:47 I (179) boot: Loaded app from partition at offset 0x10000
+17:54:47 I (179) boot: Disabling RNG early entropy source...
+17:54:47 I (190) cpu_start: Multicore app
+17:54:47 I (198) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+17:54:47 I (199) cpu_start: Pro cpu start user code
+17:54:47 I (199) cpu_start: cpu freq: 160000000 Hz
+17:54:47 I (200) app_init: Application information:
+17:54:47 I (204) app_init: Project name:     robo_sumo
+17:54:47 I (208) app_init: App version:      v0.2-pc2-7-g3b8db64
+17:54:47 I (213) app_init: Compile time:     Oct 14 2026 20:42:36
+17:54:47 I (218) app_init: ELF file SHA256:  c899ea037...
+17:54:47 I (223) app_init: ESP-IDF:          v5.5.5
+17:54:47 I (226) efuse_init: Min chip rev:     v0.0
+17:54:47 I (230) efuse_init: Max chip rev:     v3.99
+17:54:47 I (234) efuse_init: Chip rev:         v3.1
+17:54:47 I (238) heap_init: Initializing. RAM available for dynamic allocation:
+17:54:47 I (245) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+17:54:47 I (249) heap_init: At 3FFB3798 len 0002C868 (178 KiB): DRAM
+17:54:47 I (255) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+17:54:47 I (260) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+17:54:47 I (266) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+17:54:47 W (272) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+17:54:47 I (284) spi_flash: detected chip: generic
+17:54:47 I (287) spi_flash: flash io: dio
+17:54:47 I (291) main_task: Started on CPU0
+17:54:47 I (293) main_task: Calling app_main()
+17:54:47 I (296) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+17:54:47 I (315) main_task: Returned from app_main()
+17:54:48 I (642) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+17:54:48 I (642) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+17:54:48 I (642) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+17:54:48 I (653) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+17:54:49 I (1640) Robo: laco: media 2923 us, maximo 7530 us
+17:54:50 I (2637) Robo: laco: media 2907 us, maximo 6958 us
+17:54:51 I (3637) Robo: laco: media 2866 us, maximo 8499 us
+17:54:52 I (4637) Robo: laco: media 2866 us, maximo 8485 us
+17:54:53 I (5637) Robo: laco: media 2866 us, maximo 5932 us
+17:54:53 I (5652) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+17:54:53 I (5971) Robo: oponente: ESQ a 164 mm
+17:54:53 I (5972) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:54:53 I (6070) Robo: oponente: nenhum
+17:54:53 I (6070) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:54:54 I (6639) Robo: laco: media 2937 us, maximo 6208 us
+17:54:55 I (7641) Robo: laco: media 2899 us, maximo 5926 us
+17:54:56 I (8637) Robo: laco: media 2880 us, maximo 5945 us
+17:54:57 I (9637) Robo: laco: media 2874 us, maximo 5926 us
+17:54:58 I (10637) Robo: laco: media 2905 us, maximo 5962 us
+17:54:59 I (11637) Robo: laco: media 2879 us, maximo 5945 us
+17:55:00 I (12637) Robo: laco: media 2889 us, maximo 5961 us
+17:55:00 I (13350) Robo: oponente: ESQ a 216 mm
+17:55:00 I (13350) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:00 I (13451) Robo: oponente: nenhum
+17:55:00 I (13452) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:01 I (13640) Robo: laco: media 2909 us, maximo 5943 us
+17:55:02 I (14639) Robo: laco: media 2915 us, maximo 8492 us
+17:55:03 I (15637) Robo: laco: media 2880 us, maximo 8505 us
+17:55:04 I (16637) Robo: laco: media 2874 us, maximo 8501 us
+17:55:05 I (17639) Robo: laco: media 2910 us, maximo 5945 us
+17:55:06 I (18641) Robo: laco: media 2899 us, maximo 5926 us
+17:55:07 I (19637) Robo: laco: media 2880 us, maximo 5963 us
+17:55:08 I (20637) Robo: laco: media 2902 us, maximo 5945 us
+17:55:09 I (21637) Robo: laco: media 2876 us, maximo 5964 us
+17:55:10 I (22641) Robo: laco: media 2920 us, maximo 5945 us
+17:55:10 I (23190) Robo: oponente: ESQ a 192 mm
+17:55:10 I (23190) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:10 I (23291) Robo: oponente: nenhum
+17:55:10 I (23292) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:11 I (23639) Robo: laco: media 2877 us, maximo 5949 us
+17:55:12 I (24637) Robo: laco: media 2874 us, maximo 5938 us
+17:55:12 I (25460) Robo: oponente: ESQ a 149 mm
+17:55:12 I (25460) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:12 I (25550) Robo: oponente: nenhum
+17:55:12 I (25550) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:13 I (25637) Robo: laco: media 2883 us, maximo 5959 us
+17:55:13 I (25954) Robo: oponente: ESQ a 140 mm
+17:55:13 I (25954) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:13 I (26041) Robo: oponente: nenhum
+17:55:13 I (26042) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:14 I (26642) Robo: laco: media 2929 us, maximo 8496 us
+17:55:15 I (27637) Robo: laco: media 2874 us, maximo 8501 us
+17:55:16 I (28639) Robo: laco: media 2896 us, maximo 8492 us
+17:55:16 I (29401) Robo: oponente: ESQ a 249 mm
+17:55:16 I (29402) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:16 I (29637) Robo: laco: media 2876 us, maximo 5930 us
+17:55:17 I (29880) Robo: oponente: nenhum
+17:55:17 I (29880) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:17 I (30180) Robo: oponente: ESQ a 417 mm
+17:55:17 I (30180) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:17 I (30371) Robo: oponente: nenhum
+17:55:17 I (30372) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:17 I (30640) Robo: laco: media 2905 us, maximo 5939 us
+17:55:18 I (31639) Robo: laco: media 2889 us, maximo 5938 us
+17:55:19 I (32640) Robo: laco: media 2921 us, maximo 5945 us
+17:55:20 I (33637) Robo: laco: media 2873 us, maximo 5939 us
+17:55:21 I (34020) Robo: oponente: ESQ a 125 mm
+17:55:21 I (34020) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:21 I (34110) Robo: oponente: nenhum
+17:55:21 I (34110) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:21 I (34640) Robo: laco: media 2904 us, maximo 5943 us
+17:55:23 I (35637) Robo: laco: media 2873 us, maximo 5926 us
+17:55:24 I (36639) Robo: laco: media 2895 us, maximo 5945 us
+17:55:25 I (37637) Robo: laco: media 2874 us, maximo 5960 us
+17:55:26 I (38642) Robo: laco: media 2932 us, maximo 8492 us
+17:55:26 I (38942) Robo: oponente: ESQ a 253 mm
+17:55:26 I (38943) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:26 I (38949) Robo: oponente: DIR a 251 mm
+17:55:26 I (38979) Robo: oponente: ESQ a 253 mm
+17:55:26 I (39044) Robo: oponente: CENTRO a 253 mm
+17:55:27 I (39637) Robo: laco: media 2881 us, maximo 8503 us
+17:55:28 I (40637) Robo: laco: media 2874 us, maximo 5928 us
+17:55:29 I (41639) Robo: laco: media 2889 us, maximo 5941 us
+17:55:30 I (42637) Robo: laco: media 2874 us, maximo 5927 us
+17:55:31 I (43637) Robo: laco: media 2899 us, maximo 5927 us
+17:55:32 I (44600) Robo: oponente: ESQ a 267 mm
+17:55:32 I (44637) Robo: laco: media 2875 us, maximo 5927 us
+17:55:32 I (45179) Robo: oponente: DIR a 472 mm
+17:55:32 I (45241) Robo: oponente: ESQ a 410 mm
+17:55:33 I (45269) Robo: oponente: DIR a 394 mm
+17:55:33 I (45291) Robo: oponente: CENTRO a 371 mm
+17:55:33 I (45641) Robo: laco: media 2923 us, maximo 6103 us
+17:55:34 I (46639) Robo: laco: media 2874 us, maximo 5951 us
+17:55:35 I (47637) Robo: laco: media 2900 us, maximo 5927 us
+17:55:36 I (48637) Robo: laco: media 2874 us, maximo 5927 us
+17:55:37 I (49637) Robo: laco: media 2874 us, maximo 5943 us
+17:55:38 I (50639) Robo: laco: media 2890 us, maximo 8494 us
+17:55:39 I (51640) Robo: laco: media 2926 us, maximo 8541 us
+17:55:40 I (52637) Robo: laco: media 2874 us, maximo 5927 us
+17:55:41 I (53637) Robo: laco: media 2874 us, maximo 5941 us
+17:55:42 I (54639) Robo: laco: media 2889 us, maximo 5946 us
+17:55:43 I (55640) Robo: laco: media 2899 us, maximo 5927 us
+17:55:44 I (56637) Robo: laco: media 2874 us, maximo 5928 us
+17:55:45 I (57639) Robo: laco: media 2889 us, maximo 5928 us
+17:55:46 I (58637) Robo: laco: media 2899 us, maximo 5927 us
+17:55:47 I (59640) Robo: laco: media 2900 us, maximo 5964 us
+17:55:48 I (60637) Robo: laco: media 2874 us, maximo 5943 us
+17:55:49 I (61639) Robo: laco: media 2889 us, maximo 6966 us
+17:55:50 I (62637) Robo: laco: media 2875 us, maximo 8494 us
+17:55:51 I (63640) Robo: laco: media 2900 us, maximo 8494 us
+17:55:52 I (64639) Robo: laco: media 2915 us, maximo 6111 us
+17:55:53 I (65639) Robo: laco: media 2874 us, maximo 5927 us
+17:55:54 I (66637) Robo: laco: media 2874 us, maximo 5941 us
+17:55:55 I (67640) Robo: laco: media 2899 us, maximo 5927 us
+17:55:56 I (68639) Robo: laco: media 2889 us, maximo 5928 us
+17:55:57 I (69637) Robo: laco: media 2874 us, maximo 5960 us
+17:55:57 I (70099) Robo: oponente: CENTRO_ESQ a 139 mm
+17:55:57 I (70140) Robo: oponente: CENTRO a 174 mm
+17:55:57 I (70180) Robo: oponente: nenhum
+17:55:57 I (70180) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:58 I (70541) Robo: oponente: ESQ a 256 mm
+17:55:58 I (70542) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:58 I (70631) Robo: oponente: nenhum
+17:55:58 I (70632) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:58 I (70638) Robo: laco: media 2908 us, maximo 5949 us
+17:55:58 I (71331) Robo: oponente: ESQ a 87 mm
+17:55:58 I (71332) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:58 I (71421) Robo: oponente: nenhum
+17:55:58 I (71422) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:55:59 I (71640) Robo: laco: media 2903 us, maximo 5949 us
+17:55:59 I (71920) Robo: oponente: ESQ a 94 mm
+17:55:59 I (71920) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:55:59 I (72010) Robo: oponente: nenhum
+17:55:59 I (72010) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:00 I (72639) Robo: laco: media 2893 us, maximo 8492 us
+17:56:00 I (72701) Robo: oponente: ESQ a 55 mm
+17:56:00 I (72702) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:00 I (72800) Robo: oponente: nenhum
+17:56:00 I (72800) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:00 I (72900) Robo: oponente: ESQ a 59 mm
+17:56:00 I (72900) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:00 I (73004) Robo: oponente: nenhum
+17:56:00 I (73004) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:01 I (73639) Robo: laco: media 2882 us, maximo 8500 us
+17:56:02 I (74637) Robo: laco: media 2874 us, maximo 8492 us
+17:56:02 I (75071) Robo: oponente: ESQ a 112 mm
+17:56:02 I (75072) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:02 I (75161) Robo: oponente: nenhum
+17:56:02 I (75162) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:03 I (75640) Robo: laco: media 2907 us, maximo 8492 us
+17:56:04 I (76640) Robo: laco: media 2915 us, maximo 6119 us
+17:56:05 I (77637) Robo: laco: media 2895 us, maximo 5945 us
+17:56:06 I (78639) Robo: laco: media 2889 us, maximo 5926 us
+17:56:07 I (79640) Robo: laco: media 2905 us, maximo 5949 us
+17:56:08 I (80637) Robo: laco: media 2892 us, maximo 5945 us
+17:56:09 I (81637) Robo: laco: media 2876 us, maximo 5943 us
+17:56:10 I (82640) Robo: laco: media 2920 us, maximo 5945 us
+17:56:11 I (83637) Robo: laco: media 2874 us, maximo 5926 us
+17:56:11 I (84522) Robo: oponente: ESQ a 101 mm
+17:56:11 I (84523) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:12 I (84610) Robo: oponente: nenhum
+17:56:12 I (84610) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:12 I (84637) Robo: laco: media 2910 us, maximo 6969 us
+17:56:13 I (85637) Robo: laco: media 2874 us, maximo 8494 us
+17:56:13 I (85800) Robo: oponente: ESQ a 93 mm
+17:56:13 I (85800) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:13 I (85994) Robo: oponente: nenhum
+17:56:13 I (85994) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:14 I (86637) Robo: laco: media 2894 us, maximo 8501 us
+17:56:15 I (87637) Robo: laco: media 2874 us, maximo 8492 us
+17:56:16 I (88641) Robo: laco: media 2946 us, maximo 6119 us
+17:56:17 I (89637) Robo: laco: media 2875 us, maximo 5926 us
+17:56:18 I (90637) Robo: laco: media 2878 us, maximo 5943 us
+17:56:18 I (91111) Robo: oponente: ESQ a 150 mm
+17:56:18 I (91112) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:18 I (91201) Robo: oponente: nenhum
+17:56:18 I (91202) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:19 I (91639) Robo: laco: media 2893 us, maximo 5944 us
+17:56:20 ets Jul 29 2019 12:21:46
+17:56:20 
+17:56:20 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+17:56:20 configsip: 0, SPIWP:0xee
+17:56:20 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+17:56:20 mode:DIO, clock div:2
+17:56:20 load:0x3fff0030,len:6280
+17:56:20 load:0x40078000,len:15836
+17:56:20 ho 0 tail 12 room 4
+17:56:20 load:0x40080400,len:3920
+17:56:20 entry 0x40080644
+17:56:20 I (29) boot: ESP-IDF v5.5.5 2nd stage bootloader
+17:56:20 I (29) boot: compile time Oct 14 2026 20:42:41
+17:56:20 I (29) boot: Multicore bootloader
+17:56:20 I (31) boot: chip revision: v3.1
+17:56:20 I (33) boot.esp32: SPI Speed      : 40MHz
+17:56:20 I (37) boot.esp32: SPI Mode       : DIO
+17:56:20 I (41) boot.esp32: SPI Flash Size : 4MB
+17:56:20 I (44) boot: Enabling RNG early entropy source...
+17:56:20 I (49) boot: Partition Table:
+17:56:20 I (51) boot: ## Label            Usage          Type ST Offset   Length
+17:56:20 I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+17:56:20 I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+17:56:20 I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+17:56:20 I (77) boot: End of partition table
+17:56:20 I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0c2e8h ( 49896) map
+17:56:20 I (105) esp_image: segment 1: paddr=0001c310 vaddr=3ffb0000 size=0290ch ( 10508) load
+17:56:20 I (109) esp_image: segment 2: paddr=0001ec24 vaddr=40080000 size=013f4h (  5108) load
+17:56:20 I (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=19498h (103576) map
+17:56:20 I (152) esp_image: segment 4: paddr=000394c0 vaddr=400813f4 size=0c52ch ( 50476) load
+17:56:20 I (172) esp_image: segment 5: paddr=000459f4 vaddr=50000000 size=00020h (    32) load
+17:56:20 I (179) boot: Loaded app from partition at offset 0x10000
+17:56:20 I (179) boot: Disabling RNG early entropy source...
+17:56:20 I (190) cpu_start: Multicore app
+17:56:20 I (198) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+17:56:20 I (199) cpu_start: Pro cpu start user code
+17:56:20 I (199) cpu_start: cpu freq: 160000000 Hz
+17:56:20 I (200) app_init: Application information:
+17:56:20 I (204) app_init: Project name:     robo_sumo
+17:56:20 I (208) app_init: App version:      v0.2-pc2-7-g3b8db64
+17:56:20 I (213) app_init: Compile time:     Oct 14 2026 20:42:36
+17:56:20 I (218) app_init: ELF file SHA256:  c899ea037...
+17:56:20 I (223) app_init: ESP-IDF:          v5.5.5
+17:56:20 I (226) efuse_init: Min chip rev:     v0.0
+17:56:20 I (230) efuse_init: Max chip rev:     v3.99
+17:56:20 I (234) efuse_init: Chip rev:         v3.1
+17:56:20 I (238) heap_init: Initializing. RAM available for dynamic allocation:
+17:56:20 I (244) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+17:56:20 I (249) heap_init: At 3FFB3798 len 0002C868 (178 KiB): DRAM
+17:56:20 I (255) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+17:56:20 I (260) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+17:56:20 I (266) heap_init: At 4008D920 len 000126E0 (73 KiB): IRAM
+17:56:20 W (272) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+17:56:20 I (284) spi_flash: detected chip: generic
+17:56:20 I (287) spi_flash: flash io: dio
+17:56:20 I (291) main_task: Started on CPU0
+17:56:20 I (293) main_task: Calling app_main()
+17:56:20 I (296) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+17:56:20 I (315) main_task: Returned from app_main()
+17:56:20 I (685) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+17:56:20 I (685) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+17:56:20 I (685) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+17:56:20 I (696) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+17:56:21 I (1684) Robo: laco: media 2923 us, maximo 7535 us
+17:56:22 I (2680) Robo: laco: media 2892 us, maximo 6958 us
+17:56:22 I (2865) Robo: oponente: ESQ a 128 mm
+17:56:23 I (2967) Robo: oponente: nenhum
+17:56:23 I (3680) Robo: laco: media 2870 us, maximo 8499 us
+17:56:24 I (4680) Robo: laco: media 2866 us, maximo 8485 us
+17:56:25 I (5680) Robo: laco: media 2881 us, maximo 5932 us
+17:56:25 I (5691) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+17:56:26 I (6680) Robo: laco: media 2902 us, maximo 6118 us
+17:56:27 I (7683) Robo: laco: media 2905 us, maximo 5963 us
+17:56:28 I (8680) Robo: laco: media 2874 us, maximo 5939 us
+17:56:30 I (9682) Robo: laco: media 2895 us, maximo 5945 us
+17:56:31 I (10683) Robo: laco: media 2903 us, maximo 5944 us
+17:56:32 I (11680) Robo: laco: media 2876 us, maximo 5926 us
+17:56:33 I (12682) Robo: laco: media 2895 us, maximo 5945 us
+17:56:33 I (13204) Robo: oponente: ESQ a 181 mm
+17:56:33 I (13205) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:33 I (13294) Robo: oponente: nenhum
+17:56:33 I (13295) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:34 I (13680) Robo: laco: media 2878 us, maximo 5963 us
+17:56:35 I (14685) Robo: laco: media 2925 us, maximo 6965 us
+17:56:36 I (15680) Robo: laco: media 2881 us, maximo 8505 us
+17:56:37 I (16682) Robo: laco: media 2890 us, maximo 8501 us
+17:56:37 I (17143) Robo: oponente: ESQ a 258 mm
+17:56:37 I (17143) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:38 I (17682) Robo: laco: media 2881 us, maximo 5944 us
+17:56:38 I (18023) Robo: oponente: nenhum
+17:56:38 I (18023) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:38 I (18324) Robo: oponente: ESQ a 140 mm
+17:56:38 I (18325) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:38 I (18414) Robo: oponente: nenhum
+17:56:38 I (18415) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:39 I (18683) Robo: laco: media 2920 us, maximo 5949 us
+17:56:40 I (19680) Robo: laco: media 2874 us, maximo 5938 us
+17:56:40 I (19893) Robo: oponente: ESQ a 121 mm
+17:56:40 I (19893) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:40 I (19994) Robo: oponente: nenhum
+17:56:40 I (19995) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:41 I (20680) Robo: laco: media 2903 us, maximo 6119 us
+17:56:41 I (21132) Robo: oponente: DIR a 140 mm
+17:56:41 I (21132) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:42 I (21682) Robo: laco: media 2902 us, maximo 5946 us
+17:56:42 I (21813) Robo: oponente: CENTRO_DIR a 134 mm
+17:56:42 I (21913) Robo: oponente: DIR a 133 mm
+17:56:42 I (22304) Robo: oponente: CENTRO_DIR a 130 mm
+17:56:43 I (22682) Robo: laco: media 2889 us, maximo 5967 us
+17:56:43 I (23083) Robo: oponente: DIR a 132 mm
+17:56:43 I (23184) Robo: oponente: CENTRO_DIR a 133 mm
+17:56:44 I (23680) Robo: laco: media 2905 us, maximo 5964 us
+17:56:44 I (23764) Robo: oponente: DIR a 132 mm
+17:56:44 I (23964) Robo: oponente: CENTRO_DIR a 130 mm
+17:56:44 I (24054) Robo: oponente: DIR a 135 mm
+17:56:44 I (24163) Robo: oponente: CENTRO_DIR a 134 mm
+17:56:44 I (24253) Robo: oponente: DIR a 136 mm
+17:56:44 I (24552) Robo: oponente: nenhum
+17:56:44 I (24552) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:45 I (24680) Robo: laco: media 2896 us, maximo 5964 us
+17:56:45 I (25503) Robo: oponente: ESQ a 118 mm
+17:56:45 I (25503) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:45 I (25604) Robo: oponente: nenhum
+17:56:45 I (25605) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:46 I (25680) Robo: laco: media 2878 us, maximo 5963 us
+17:56:47 I (26683) Robo: laco: media 2915 us, maximo 8492 us
+17:56:48 I (27682) Robo: laco: media 2919 us, maximo 8505 us
+17:56:48 I (27774) Robo: oponente: ESQ a 110 mm
+17:56:48 I (27775) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:56:48 I (27965) Robo: oponente: CENTRO a 222 mm
+17:56:49 I (28682) Robo: laco: media 2880 us, maximo 8503 us
+17:56:49 I (29533) Robo: oponente: ESQ a 360 mm
+17:56:49 I (29623) Robo: oponente: CENTRO a 361 mm
+17:56:50 I (29680) Robo: laco: media 2878 us, maximo 5964 us
+17:56:51 I (30680) Robo: laco: media 2874 us, maximo 5928 us
+17:56:51 I (31183) Robo: oponente: ESQ a 501 mm
+17:56:51 I (31284) Robo: oponente: CENTRO a 501 mm
+17:56:52 I (31680) Robo: laco: media 2903 us, maximo 5948 us
+17:56:52 I (31774) Robo: oponente: ESQ a 499 mm
+17:56:52 I (31873) Robo: oponente: CENTRO a 508 mm
+17:56:52 I (32164) Robo: oponente: ESQ a 543 mm
+17:56:53 I (32682) Robo: laco: media 2895 us, maximo 5949 us
+17:56:54 I (33682) Robo: laco: media 2900 us, maximo 5928 us
+17:56:54 I (34682) Robo: laco: media 2874 us, maximo 5928 us
+17:56:55 I (35054) Robo: oponente: DIR a 793 mm
+17:56:55 I (35122) Robo: oponente: ESQ a 795 mm
+17:56:55 I (35253) Robo: oponente: nenhum
+17:56:55 I (35253) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:56:55 I (35680) Robo: laco: media 2906 us, maximo 5964 us
+17:56:56 I (36680) Robo: laco: media 2874 us, maximo 5928 us
+17:56:57 I (37680) Robo: laco: media 2881 us, maximo 5948 us
+17:56:58 I (38680) Robo: laco: media 2875 us, maximo 8493 us
+17:56:59 I (39684) Robo: laco: media 2948 us, maximo 8673 us
+17:57:00 I (40512) Robo: oponente: DIR a 798 mm
+17:57:00 I (40512) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:00 I (40663) Robo: oponente: ESQ a 695 mm
+17:57:00 I (40682) Robo: oponente: DIR a 665 mm
+17:57:00 I (40682) Robo: laco: media 2881 us, maximo 8536 us
+17:57:01 I (40753) Robo: oponente: CENTRO a 616 mm
+17:57:01 I (41682) Robo: laco: media 2877 us, maximo 5928 us
+17:57:02 I (42062) Robo: oponente: CENTRO_ESQ a 105 mm
+17:57:02 I (42114) Robo: oponente: ESQ a 105 mm
+17:57:02 I (42234) Robo: oponente: nenhum
+17:57:02 I (42235) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:02 I (42680) Robo: laco: media 2879 us, maximo 5947 us
+17:57:03 I (43423) Robo: oponente: ESQ a 103 mm
+17:57:03 I (43423) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:03 I (43514) Robo: oponente: nenhum
+17:57:03 I (43515) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:03 I (43623) Robo: oponente: ESQ a 103 mm
+17:57:03 I (43623) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:03 I (43683) Robo: laco: media 2905 us, maximo 5959 us
+17:57:03 I (43713) Robo: oponente: nenhum
+17:57:03 I (43713) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:04 I (44113) Robo: oponente: ESQ a 75 mm
+17:57:04 I (44113) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:04 I (44273) Robo: oponente: CENTRO_ESQ a 110 mm
+17:57:04 I (44680) Robo: laco: media 2879 us, maximo 5942 us
+17:57:05 I (45684) Robo: laco: media 2914 us, maximo 5926 us
+17:57:06 I (46513) Robo: oponente: ESQ a 75 mm
+17:57:06 I (46663) Robo: oponente: nenhum
+17:57:06 I (46663) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:06 I (46682) Robo: laco: media 2877 us, maximo 5926 us
+17:57:07 I (47163) Robo: oponente: ESQ a 98 mm
+17:57:07 I (47163) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:07 I (47204) Robo: oponente: CENTRO_ESQ a 98 mm
+17:57:07 I (47680) Robo: laco: media 2877 us, maximo 5959 us
+17:57:08 I (48644) Robo: oponente: CENTRO a 64 mm
+17:57:08 I (48680) Robo: laco: media 2916 us, maximo 5963 us
+17:57:08 I (48743) Robo: oponente: CENTRO_ESQ a 45 mm
+17:57:09 I (49033) Robo: oponente: CENTRO a 60 mm
+17:57:09 I (49134) Robo: oponente: CENTRO_ESQ a 41 mm
+17:57:09 I (49334) Robo: oponente: CENTRO a 58 mm
+17:57:09 I (49434) Robo: oponente: CENTRO_ESQ a 41 mm
+17:57:09 I (49623) Robo: oponente: CENTRO a 56 mm
+17:57:09 I (49680) Robo: laco: media 2884 us, maximo 5934 us
+17:57:10 I (50113) Robo: oponente: CENTRO_ESQ a 41 mm
+17:57:10 I (50214) Robo: oponente: CENTRO a 56 mm
+17:57:10 I (50313) Robo: oponente: CENTRO_ESQ a 41 mm
+17:57:10 I (50413) Robo: oponente: CENTRO a 54 mm
+17:57:10 I (50680) Robo: laco: media 2896 us, maximo 8492 us
+17:57:11 I (50904) Robo: oponente: CENTRO_ESQ a 43 mm
+17:57:11 I (51005) Robo: oponente: CENTRO a 57 mm
+17:57:11 I (51107) Robo: oponente: CENTRO_ESQ a 43 mm
+17:57:11 I (51205) Robo: oponente: CENTRO a 59 mm
+17:57:11 I (51680) Robo: laco: media 2881 us, maximo 8502 us
+17:57:12 I (52680) Robo: laco: media 2926 us, maximo 8664 us
+17:57:13 I (53000) Robo: oponente: nenhum
+17:57:13 I (53001) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:13 W (53042) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=1 DIR=0
+17:57:13 I (53364) Robo: oponente: ESQ a 51 mm
+17:57:13 I (53364) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:13 I (53682) Robo: laco: media 2533 us, maximo 5946 us
+17:57:13 I (53763) Robo: oponente: nenhum
+17:57:13 I (53763) Robo: estado 4 -> 3 (ATAQUE -> BUSCA)
+17:57:14 I (54680) Robo: laco: media 2337 us, maximo 5646 us
+17:57:15 I (55682) Robo: laco: media 2350 us, maximo 5646 us
+17:57:16 I (56680) Robo: laco: media 2353 us, maximo 5631 us
+17:57:17 I (57680) Robo: laco: media 2338 us, maximo 5650 us
+17:57:18 I (58682) Robo: laco: media 2376 us, maximo 5844 us
+17:57:19 I (59682) Robo: laco: media 2338 us, maximo 5650 us
+17:57:20 I (60680) Robo: laco: media 2335 us, maximo 5631 us
+17:57:21 I (61680) Robo: laco: media 2338 us, maximo 5650 us
+17:57:22 I (62680) Robo: laco: media 2337 us, maximo 5654 us
+17:57:23 I (63682) Robo: laco: media 2351 us, maximo 5646 us
+17:57:23 I (63712) Robo: oponente: DIR a 229 mm
+17:57:23 I (63712) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+17:57:23 I (63793) Robo: oponente: ESQ a 205 mm
+17:57:24 I (64684) Robo: laco: media 2366 us, maximo 5647 us
+17:57:25 I (65680) Robo: laco: media 2335 us, maximo 5634 us
+17:57:26 I (66680) Robo: laco: media 2335 us, maximo 5647 us
+17:57:27 I (67680) Robo: laco: media 2335 us, maximo 5647 us
+17:57:28 I (68682) Robo: laco: media 2350 us, maximo 5633 us
+17:57:29 I (69682) Robo: laco: media 2335 us, maximo 5633 us
+17:57:30 I (70683) Robo: laco: media 2360 us, maximo 5683 us
+17:57:31 I (71680) Robo: laco: media 2335 us, maximo 5633 us
+17:57:32 I (72680) Robo: laco: media 2335 us, maximo 5633 us
+17:57:33 I (73102) Robo: oponente: DIR a 735 mm
+17:57:33 I (73252) Robo: oponente: ESQ a 695 mm
+17:57:33 I (73512) Robo: oponente: DIR a 462 mm
+17:57:33 I (73544) Robo: oponente: ESQ a 548 mm
+17:57:33 I (73572) Robo: oponente: DIR a 462 mm
+17:57:33 I (73602) Robo: oponente: ESQ a 548 mm
+17:57:33 I (73632) Robo: oponente: DIR a 416 mm
+17:57:33 I (73680) Robo: laco: media 2350 us, maximo 5666 us
+17:57:33 I (73743) Robo: oponente: ESQ a 414 mm
+17:57:33 I (73782) Robo: oponente: DIR a 412 mm
+17:57:34 I (74033) Robo: oponente: ESQ a 215 mm
+17:57:34 I (74682) Robo: laco: media 2359 us, maximo 5664 us
+17:57:35 I (75682) Robo: laco: media 2335 us, maximo 5633 us
+17:57:36 I (76680) Robo: laco: media 2335 us, maximo 5663 us
+17:57:37 I (77680) Robo: laco: media 2360 us, maximo 5634 us
+17:57:38 I (78680) Robo: laco: media 2335 us, maximo 5634 us
+17:57:39 I (79680) Robo: laco: media 2335 us, maximo 5633 us
+17:57:39 I (79943) Robo: oponente: DIR a 239 mm
+17:57:40 I (80044) Robo: oponente: ESQ a 41 mm
+17:57:41 I (80534) Robo: oponente: DIR a 238 mm
+17:57:41 I (80682) Robo: laco: media 2358 us, maximo 5660 us
+17:57:42 I (81682) Robo: laco: media 2345 us, maximo 5651 us
+17:57:42 I (81813) Robo: oponente: ESQ a 42 mm
+17:57:42 I (81914) Robo: oponente: DIR a 240 mm
+17:57:42 I (82204) Robo: oponente: ESQ a 41 mm
+17:57:43 I (82680) Robo: laco: media 2345 us, maximo 5674 us
+17:57:43 I (83093) Robo: oponente: DIR a 239 mm
+17:57:44 I (83683) Robo: laco: media 2369 us, maximo 5651 us
+17:57:44 I (83973) Robo: oponente: ESQ a 41 mm
+17:57:45 I (84680) Robo: laco: media 2340 us, maximo 5663 us
+17:57:46 I (85682) Robo: laco: media 2350 us, maximo 5633 us

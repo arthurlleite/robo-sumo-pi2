@@ -1,0 +1,25 @@
+image: python:3.11
+
+stages:
+  - deploy
+
+cache:
+  paths:
+    - .cache/pip
+
+before_script:
+  - python -m pip install --upgrade pip
+  - python -m pip install -r requirements.txt
+
+pages:
+  stage: deploy
+  script:
+    # o mkdocs escreve o log em stderr; redirecionar evita que o PowerShell do runner Windows trate isso como erro
+    - 'python -c "import sys; sys.stderr = sys.stdout; from mkdocs.__main__ import cli; cli()" build'
+    - mv site public
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 week
+  only:
+    - main

@@ -1,0 +1,181 @@
+{
+  "bateria": {
+    "eletronica_sem_motores": {
+      "corrente_a": 0.18,
+      "autonomia_lipo_2200_min": 586.7,
+      "autonomia_pack_5400_min": 1440.0,
+      "c_rate_pack_5400": 0.03
+    },
+    "motores_em_vazio_rodas_no_ar": {
+      "corrente_a": 0.88,
+      "autonomia_lipo_2200_min": 120.0,
+      "autonomia_pack_5400_min": 294.5,
+      "c_rate_pack_5400": 0.16
+    },
+    "empurrando_no_limite_de_aderencia": {
+      "corrente_a": 4.24,
+      "autonomia_lipo_2200_min": 24.9,
+      "autonomia_pack_5400_min": 61.1,
+      "c_rate_pack_5400": 0.79
+    },
+    "projeto_rotor_bloqueado": {
+      "corrente_a": 18.0,
+      "autonomia_lipo_2200_min": 5.9,
+      "autonomia_pack_5400_min": 14.4,
+      "c_rate_pack_5400": 3.33
+    }
+  },
+  "motor": {
+    "torque_aderencia_por_motor_kgfcm": 6.19,
+    "rpm_modelo_na_aderencia": 95.2,
+    "corrente_modelo_na_aderencia_a": 2.03,
+    "rpm_modelo_no_nominal": 87.2,
+    "corrente_modelo_no_nominal_a": 2.58,
+    "forca_roda_estol_por_motor_n": 107.0,
+    "forca_tracao_maxima_aderencia_n": 44.1,
+    "potencia_mecanica_max_w": 9.25,
+    "velocidade_max_m_s": 0.346
+  },
+  "fusivel": {
+    "20 A": 1.11,
+    "25 A": 1.39
+  },
+  "condutores": {
+    "18 AWG": {
+      "secao_mm2": 0.823,
+      "resistencia_mohm_m": 20.95,
+      "ampacidade_chassis_a": 16,
+      "queda_18a_v": 0.189,
+      "queda_18a_pct": 1.51,
+      "queda_8_5a_ramal_v": 0.089,
+      "densidade_18a_a_mm2": 21.9
+    },
+    "16 AWG": {
+      "secao_mm2": 1.31,
+      "resistencia_mohm_m": 13.17,
+      "ampacidade_chassis_a": 22,
+      "queda_18a_v": 0.119,
+      "queda_18a_pct": 0.95,
+      "queda_8_5a_ramal_v": 0.056,
+      "densidade_18a_a_mm2": 13.7
+    },
+    "14 AWG": {
+      "secao_mm2": 2.08,
+      "resistencia_mohm_m": 8.28,
+      "ampacidade_chassis_a": 32,
+      "queda_18a_v": 0.075,
+      "queda_18a_pct": 0.6,
+      "queda_8_5a_ramal_v": 0.035,
+      "densidade_18a_a_mm2": 8.7
+    }
+  },
+  "reguladores": {
+    "buck_mp1584": {
+      "capacidade_a": 2.0,
+      "carga_a": 0.37,
+      "margem_pct": 441
+    },
+    "linear_ams1117": {
+      "capacidade_a": 1.0,
+      "carga_a": 0.13,
+      "margem_pct": 669,
+      "dissipacao_w": 0.221,
+      "elevacao_temp_c_sot223": 19.9
+    }
+  },
+  "pwm": {
+    "contagens_por_periodo_80mhz": 4000,
+    "resolucao_maxima_bits": 11,
+    "passo_tensao_mv_10bits": 12.2,
+    "tabela_duty": [
+      {
+        "duty_pct": 0,
+        "contagem": 0,
+        "tensao_media_v": 0.0,
+        "rpm_vazio_esperado": 0
+      },
+      {
+        "duty_pct": 15,
+        "contagem": 153,
+        "tensao_media_v": 1.87,
+        "rpm_vazio_esperado": 19
+      },
+      {
+        "duty_pct": 30,
+        "contagem": 307,
+        "tensao_media_v": 3.74,
+        "rpm_vazio_esperado": 37
+      },
+      {
+        "duty_pct": 45,
+        "contagem": 460,
+        "tensao_media_v": 5.61,
+        "rpm_vazio_esperado": 56
+      },
+      {
+        "duty_pct": 60,
+        "contagem": 614,
+        "tensao_media_v": 7.48,
+        "rpm_vazio_esperado": 75
+      },
+      {
+        "duty_pct": 80,
+        "contagem": 818,
+        "tensao_media_v": 9.98,
+        "rpm_vazio_esperado": 100
+      },
+      {
+        "duty_pct": 100,
+        "contagem": 1023,
+        "tensao_media_v": 12.47,
+        "rpm_vazio_esperado": 125
+      }
+    ]
+  },
+  "sensor_corrente_bts7960": [
+    {
+      "corrente_a": 0.5,
+      "v_is_1k_v": 0.059,
+      "contagens_adc_12bits": 73
+    },
+    {
+      "corrente_a": 1.0,
+      "v_is_1k_v": 0.118,
+      "contagens_adc_12bits": 146
+    },
+    {
+      "corrente_a": 2.0,
+      "v_is_1k_v": 0.235,
+      "contagens_adc_12bits": 292
+    },
+    {
+      "corrente_a": 8.5,
+      "v_is_1k_v": 1.0,
+      "contagens_adc_12bits": 1241
+    },
+    {
+      "corrente_a": 15.4,
+      "v_is_1k_v": 1.812,
+      "contagens_adc_12bits": 2248
+    }
+  ],
+  "led_2n2222": {
+    "ib_ma": 2.53,
+    "vermelho": {
+      "ic_ma": 8.5,
+      "ic_ib": 3.4
+    },
+    "verde": {
+      "ic_ma": 11.8,
+      "ic_ib": 4.7
+    }
+  },
+  "borda": {
+    "velocidade_m_s": 0.346,
+    "latencia_pior_caso_ms": 10.94,
+    "distancia_latencia_mm": 3.8,
+    "distancia_frenagem_mm": 4.1,
+    "distancia_total_mm": 7.9,
+    "faixa_branca_mm": 200
+  }
+}

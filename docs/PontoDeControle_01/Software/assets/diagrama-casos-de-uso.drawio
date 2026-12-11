@@ -1,0 +1,138 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="sumo-uc-v5" name="Casos de Uso - Robo de Sumo">
+    <mxGraphModel dx="1267" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=16;spacingTop=6;fillColor=none;strokeColor=#000000;" value="Sistema: Robô de Sumô Autônomo" vertex="1">
+          <mxGeometry height="800" width="920" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_op" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=13;" value="Operador&#xa;(membro da equipe)" vertex="1">
+          <mxGeometry height="100" width="70" x="90" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_arena" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=13;" value="Ambiente da arena&#xa;(&lt;i&gt;ator secundário&lt;/i&gt;)" vertex="1">
+          <mxGeometry height="100" width="70" x="90" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_adv" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=13;" value="Robô adversário&#xa;(&lt;i&gt;ator secundário&lt;/i&gt;)" vertex="1">
+          <mxGeometry height="100" width="70" x="1180" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_ativar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=#000000;" value="Ativar robô" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_stop" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Acionar parada de emergência&#xa;(&lt;i&gt;kill switch&lt;/i&gt; mecânico)" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_delay" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Aguardar atraso de partida&#xa;(5 s ± 0,2 s)" vertex="1">
+          <mxGeometry height="60" width="240" x="580" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_led" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Sinalizar estado do robô&lt;br&gt;(LED)" vertex="1">
+          <mxGeometry height="60" width="220" x="880" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_base" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=#000000;" value="Executar combate autônomo" vertex="1">
+          <mxGeometry height="80" width="240" x="580" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_escape" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Executar fuga da borda" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_edge" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Detectar borda da arena" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_search" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Buscar adversário" vertex="1">
+          <mxGeometry height="60" width="240" x="580" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_attack" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Atacar adversário" vertex="1">
+          <mxGeometry height="60" width="220" x="880" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_detect" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=none;strokeColor=#000000;" value="Detectar adversário" vertex="1">
+          <mxGeometry height="60" width="220" x="880" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="as1" edge="1" parent="1" source="actor_op" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_ativar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="190" />
+              <mxPoint x="210" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as2" edge="1" parent="1" source="actor_op" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_stop">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="190" />
+              <mxPoint x="210" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as3" edge="1" parent="1" source="actor_arena" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_edge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as4" edge="1" parent="1" source="actor_adv" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="uc_attack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1145" y="640" />
+              <mxPoint x="1145" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as5" edge="1" parent="1" source="actor_adv" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="uc_detect">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1145" y="640" />
+              <mxPoint x="1145" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1" edge="1" parent="1" source="uc_ativar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_delay" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" edge="1" parent="1" source="uc_ativar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uc_led" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="85" />
+              <mxPoint x="990" y="85" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i3" edge="1" parent="1" source="uc_ativar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0.93;exitY=0.85;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_base" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="171" />
+              <mxPoint x="530" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i4" edge="1" parent="1" source="uc_base" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uc_search" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" edge="1" parent="1" source="uc_search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0.9;exitY=0.93;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc_detect" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="796" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i6" edge="1" parent="1" source="uc_escape" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uc_edge" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="uc_escape" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" target="uc_base" value="«extend»&#xa;[borda detectada]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530.05" y="590.05" />
+              <mxPoint x="530.05" y="440.05" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="uc_attack" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;fontSize=12;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="uc_base" value="«extend»&#xa;[adversário detectado]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="590" />
+              <mxPoint x="850" y="444" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legenda" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;verticalAlign=top;align=left;spacingLeft=8;fontSize=12;fillColor=none;strokeColor=#000000;" value="&lt;b&gt;Legenda&lt;/b&gt;&#xa;linha cheia: associação ator – caso de uso&#xa;«include»: o caso base sempre executa o caso incluído&#xa;«extend»: comportamento condicional; a seta aponta do caso que estende para o caso base" vertex="1">
+          <mxGeometry height="100" width="560" x="200" y="860" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

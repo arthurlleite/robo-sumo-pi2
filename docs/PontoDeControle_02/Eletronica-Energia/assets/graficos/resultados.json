@@ -1,0 +1,448 @@
+{
+  "atraso_partida": {
+    "medidas": [
+      {
+        "arquivo": "ini7-centro-tb33-09-10.txt",
+        "sessao": "Inimigo, 09/10",
+        "atraso_ms": 4995
+      },
+      {
+        "arquivo": "ini7-centro-tb100-09-10.txt",
+        "sessao": "Inimigo, 09/10",
+        "atraso_ms": 4996
+      },
+      {
+        "arquivo": "ini8-combate-09-10.txt",
+        "sessao": "Inimigo, 09/10",
+        "atraso_ms": 4995
+      },
+      {
+        "arquivo": "ini8-combate-09-10.txt",
+        "sessao": "Inimigo, 09/10",
+        "atraso_ms": 5001
+      },
+      {
+        "arquivo": "ini8-combate-09-10.txt",
+        "sessao": "Inimigo, 09/10",
+        "atraso_ms": 4995
+      },
+      {
+        "arquivo": "int8-combate-borda.txt",
+        "sessao": "Borda, 13/10",
+        "atraso_ms": 5000
+      },
+      {
+        "arquivo": "vl53l0x-combate-laco-14-10.txt",
+        "sessao": "Inimigo, 14/10",
+        "atraso_ms": 4996
+      },
+      {
+        "arquivo": "vl53l0x-sensor-desconectado-14-10.txt",
+        "sessao": "Inimigo, 14/10",
+        "atraso_ms": 4996
+      },
+      {
+        "arquivo": "vl53l0x-sensor-desconectado-14-10.txt",
+        "sessao": "Inimigo, 14/10",
+        "atraso_ms": 4999
+      },
+      {
+        "arquivo": "vl53l0x-sensor-desconectado-14-10.txt",
+        "sessao": "Inimigo, 14/10",
+        "atraso_ms": 4995
+      }
+    ],
+    "n": 10,
+    "media_ms": 4996.8,
+    "desvio_padrao_ms": 2.3,
+    "min_ms": 4995,
+    "max_ms": 5001,
+    "criterio_ms": 10.1
+  },
+  "tempo_laco": [
+    {
+      "configuracao": "Borda, sem VL53 (int8, 13/10)",
+      "arquivo": "int8-combate-borda.txt",
+      "janelas_de_1s": 38,
+      "media_us": 40,
+      "maximo_us": 262
+    },
+    {
+      "configuracao": "1 VL53L1X (ini7, 09/10)",
+      "arquivo": "ini7-centro-tb33-09-10.txt",
+      "janelas_de_1s": 565,
+      "media_us": 1743,
+      "maximo_us": 5659
+    },
+    {
+      "configuracao": "2 VL53L1X (ini8, 09/10)",
+      "arquivo": "ini8-combate-09-10.txt",
+      "janelas_de_1s": 677,
+      "media_us": 2979,
+      "maximo_us": 10740
+    },
+    {
+      "configuracao": "2 VL53L1X + 1 VL53L0X (14/10)",
+      "arquivo": "vl53l0x-combate-laco-14-10.txt",
+      "janelas_de_1s": 31,
+      "media_us": 2888,
+      "maximo_us": 8533
+    }
+  ],
+  "bor7": [
+    {
+      "altura_mm": 2,
+      "sensor": "BACK LEFT",
+      "preto_contagens": 2550,
+      "branco_contagens": 129,
+      "preto_v": 2.055,
+      "branco_v": 0.104,
+      "contraste_v": 1.951
+    },
+    {
+      "altura_mm": 2,
+      "sensor": "FRONT LEFT",
+      "preto_contagens": 2115,
+      "branco_contagens": 107,
+      "preto_v": 1.704,
+      "branco_v": 0.086,
+      "contraste_v": 1.618
+    },
+    {
+      "altura_mm": 2,
+      "sensor": "FRONT RIGHT",
+      "preto_contagens": 2560,
+      "branco_contagens": 125,
+      "preto_v": 2.063,
+      "branco_v": 0.101,
+      "contraste_v": 1.962
+    },
+    {
+      "altura_mm": 2,
+      "sensor": "BACK RIGHT",
+      "preto_contagens": 2100,
+      "branco_contagens": 101,
+      "preto_v": 1.692,
+      "branco_v": 0.081,
+      "contraste_v": 1.611
+    },
+    {
+      "altura_mm": 4,
+      "sensor": "BACK LEFT",
+      "preto_contagens": 2830,
+      "branco_contagens": 137,
+      "preto_v": 2.281,
+      "branco_v": 0.11,
+      "contraste_v": 2.17
+    },
+    {
+      "altura_mm": 4,
+      "sensor": "FRONT LEFT",
+      "preto_contagens": 2697,
+      "branco_contagens": 131,
+      "preto_v": 2.173,
+      "branco_v": 0.106,
+      "contraste_v": 2.068
+    },
+    {
+      "altura_mm": 4,
+      "sensor": "FRONT RIGHT",
+      "preto_contagens": 2393,
+      "branco_contagens": 134,
+      "preto_v": 1.928,
+      "branco_v": 0.108,
+      "contraste_v": 1.82
+    },
+    {
+      "altura_mm": 4,
+      "sensor": "BACK RIGHT",
+      "preto_contagens": 2345,
+      "branco_contagens": 122,
+      "preto_v": 1.89,
+      "branco_v": 0.098,
+      "contraste_v": 1.791
+    },
+    {
+      "altura_mm": 6,
+      "sensor": "BACK LEFT",
+      "preto_contagens": 2947,
+      "branco_contagens": 158,
+      "preto_v": 2.375,
+      "branco_v": 0.127,
+      "contraste_v": 2.248
+    },
+    {
+      "altura_mm": 6,
+      "sensor": "FRONT LEFT",
+      "preto_contagens": 2925,
+      "branco_contagens": 157,
+      "preto_v": 2.357,
+      "branco_v": 0.127,
+      "contraste_v": 2.231
+    },
+    {
+      "altura_mm": 6,
+      "sensor": "FRONT RIGHT",
+      "preto_contagens": 2853,
+      "branco_contagens": 115,
+      "preto_v": 2.299,
+      "branco_v": 0.093,
+      "contraste_v": 2.206
+    },
+    {
+      "altura_mm": 6,
+      "sensor": "BACK RIGHT",
+      "preto_contagens": 2577,
+      "branco_contagens": 136,
+      "preto_v": 2.077,
+      "branco_v": 0.11,
+      "contraste_v": 1.967
+    },
+    {
+      "altura_mm": 8,
+      "sensor": "BACK LEFT",
+      "preto_contagens": 2931,
+      "branco_contagens": 180,
+      "preto_v": 2.362,
+      "branco_v": 0.145,
+      "contraste_v": 2.217
+    },
+    {
+      "altura_mm": 8,
+      "sensor": "FRONT LEFT",
+      "preto_contagens": 2919,
+      "branco_contagens": 166,
+      "preto_v": 2.352,
+      "branco_v": 0.134,
+      "contraste_v": 2.219
+    },
+    {
+      "altura_mm": 8,
+      "sensor": "FRONT RIGHT",
+      "preto_contagens": 2774,
+      "branco_contagens": 183,
+      "preto_v": 2.235,
+      "branco_v": 0.147,
+      "contraste_v": 2.088
+    },
+    {
+      "altura_mm": 8,
+      "sensor": "BACK RIGHT",
+      "preto_contagens": 2691,
+      "branco_contagens": 148,
+      "preto_v": 2.169,
+      "branco_v": 0.119,
+      "contraste_v": 2.049
+    }
+  ],
+  "bor7_4mm": {
+    "preto_min_v": 1.89,
+    "preto_max_v": 2.281,
+    "contraste_medio_v": 1.962,
+    "contraste_min_v": 1.791,
+    "dispersao_pct": 19.9
+  },
+  "testes_host": {
+    "total": 384,
+    "falhas": 0,
+    "suites": 49,
+    "por_suite": {
+      "Bancada": {
+        "testes": 23,
+        "falhas": 0
+      },
+      "BancadaTof": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "Pinos": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "PinosPrototipoBorda": {
+        "testes": 6,
+        "falhas": 0
+      },
+      "PinosPrototipoInimigo": {
+        "testes": 5,
+        "falhas": 0
+      },
+      "Estrategia": {
+        "testes": 15,
+        "falhas": 0
+      },
+      "ModoDegradado": {
+        "testes": 18,
+        "falhas": 0
+      },
+      "GpioFake": {
+        "testes": 3,
+        "falhas": 0
+      },
+      "PwmFake": {
+        "testes": 3,
+        "falhas": 0
+      },
+      "RelogioFake": {
+        "testes": 1,
+        "falhas": 0
+      },
+      "BarramentoI2cFake": {
+        "testes": 4,
+        "falhas": 0
+      },
+      "Log": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "Led": {
+        "testes": 9,
+        "falhas": 0
+      },
+      "MotorTest": {
+        "testes": 14,
+        "falhas": 0
+      },
+      "MotorFatorTest": {
+        "testes": 3,
+        "falhas": 0
+      },
+      "PonteH": {
+        "testes": 11,
+        "falhas": 0
+      },
+      "EstadoLeds": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "EstrategiaDegradadaTeste": {
+        "testes": 12,
+        "falhas": 0
+      },
+      "LadoVisto": {
+        "testes": 4,
+        "falhas": 0
+      },
+      "EstrategiaIntegradaTeste": {
+        "testes": 7,
+        "falhas": 0
+      },
+      "FalhasRobo": {
+        "testes": 13,
+        "falhas": 0
+      },
+      "MaquinaEstadosFalhas": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "ManobraFugaTest": {
+        "testes": 19,
+        "falhas": 0
+      },
+      "MaquinaEstados": {
+        "testes": 13,
+        "falhas": 0
+      },
+      "Debounce": {
+        "testes": 7,
+        "falhas": 0
+      },
+      "TemporizadorPartida": {
+        "testes": 8,
+        "falhas": 0
+      },
+      "Partida": {
+        "testes": 1,
+        "falhas": 0
+      },
+      "BotaoPartidaTeste": {
+        "testes": 9,
+        "falhas": 0
+      },
+      "BotaoPartida": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "CenarioRobo": {
+        "testes": 13,
+        "falhas": 0
+      },
+      "Robo": {
+        "testes": 1,
+        "falhas": 0
+      },
+      "SensorBorda": {
+        "testes": 6,
+        "falhas": 0
+      },
+      "ContratoSensorBorda": {
+        "testes": 3,
+        "falhas": 0
+      },
+      "SensorBordaLadoBorda": {
+        "testes": 4,
+        "falhas": 0
+      },
+      "SensorBordaTeste": {
+        "testes": 11,
+        "falhas": 0
+      },
+      "Autoteste": {
+        "testes": 17,
+        "falhas": 0
+      },
+      "ConjuntoTeste": {
+        "testes": 18,
+        "falhas": 0
+      },
+      "Conjunto": {
+        "testes": 1,
+        "falhas": 0
+      },
+      "DeteccaoOponenteTest": {
+        "testes": 11,
+        "falhas": 0
+      },
+      "Filtro": {
+        "testes": 23,
+        "falhas": 0
+      },
+      "RastreadorOponenteTest": {
+        "testes": 4,
+        "falhas": 0
+      },
+      "SensorOponenteTest": {
+        "testes": 13,
+        "falhas": 0
+      },
+      "Vl53l0xTeste": {
+        "testes": 6,
+        "falhas": 0
+      },
+      "Vl53l0xMisto": {
+        "testes": 1,
+        "falhas": 0
+      },
+      "Vl53l1xFake": {
+        "testes": 7,
+        "falhas": 0
+      },
+      "TemporizadorSeguranca": {
+        "testes": 2,
+        "falhas": 0
+      },
+      "TemporizadorSegurancaTeste": {
+        "testes": 4,
+        "falhas": 0
+      },
+      "PlataformaVl53l1x": {
+        "testes": 13,
+        "falhas": 0
+      },
+      "InicializacaoETemperatura/EsperaVl53l1x": {
+        "testes": 6,
+        "falhas": 0
+      }
+    }
+  }
+}

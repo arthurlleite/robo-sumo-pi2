@@ -1,0 +1,838 @@
+=== sessao (setor 162, seq 163) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FE FE=0 FD=0 TE=0 TD=0 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 10 us, maximo 29 us
+I (3145) Robo: laco: media 10 us, maximo 27 us
+I (4145) Robo: laco: media 10 us, maximo 31 us
+I (5145) Robo: laco: media 10 us, maximo 24 us
+I (6145) Robo: laco: media 10 us, maximo 25 us
+I (7145) Robo: laco: media 10 us, maximo 24 us
+I (8145) Robo: laco: media 10 us, maximo 25 us
+I (9145) Robo: laco: media 10 us, maximo 24 us
+I (10145) Robo: laco: media 10 us, maximo 25 us
+I (11145) Robo: laco: media 10 us, maximo 24 us
+I (12145) Robo: laco: media 10 us, maximo 25 us
+I (13145) Robo: laco: media 10 us, maximo 24 us
+I (14145) Robo: laco: media 10 us, maximo 25 us
+I (15145) Robo: laco: media 10 us, maximo 24 us
+I (16145) Robo: laco: media 10 us, maximo 25 us
+I (17145) Robo: laco: media 10 us, maximo 24 us
+I (18145) Robo: laco: media 10 us, maximo 25 us
+I (19145) Robo: laco: media 10 us, maximo 24 us
+I (20145) Robo: laco: media 10 us, maximo 25 us
+I (21145) Robo: laco: media 10 us, maximo 24 us
+I (22145) Robo: laco: media 10 us, maximo 25 us
+=== sessao (setor 163, seq 164) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+I (1145) main_task: Returned from app_main()
+I (1523) Robo: VL53 ESQ: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 CENTRO: OK, id 0xEACC (esperado 0xEACC)
+I (1523) Robo: VL53 DIR: OK, id 0x00EE (VL53L0X)
+I (2523) Robo: laco: media 4177 us, maximo 7362 us
+I (3523) Robo: laco: media 4167 us, maximo 8749 us
+I (4523) Robo: laco: media 4135 us, maximo 8723 us
+I (5523) Robo: laco: media 4129 us, maximo 8732 us
+I (6523) Robo: laco: media 4243 us, maximo 6856 us
+I (7525) Robo: laco: media 4181 us, maximo 8739 us
+I (8525) Robo: laco: media 4148 us, maximo 8788 us
+I (9523) Robo: laco: media 4154 us, maximo 6868 us
+I (10518) Robo: laco: media 4165 us, maximo 8730 us
+I (10731) Robo: estado 1 -> 2 (ESPERA -> ATRASO_PARTIDA)
+I (11518) Robo: laco: media 4140 us, maximo 8796 us
+I (12521) Robo: laco: media 4116 us, maximo 8750 us
+I (13518) Robo: laco: media 4122 us, maximo 6268 us
+I (14518) Robo: laco: media 4219 us, maximo 8705 us
+I (15518) Robo: laco: media 4152 us, maximo 8750 us
+I (15731) Robo: estado 2 -> 3 (ATRASO_PARTIDA -> BUSCA)
+I (16524) Robo: laco: media 4416 us, maximo 9011 us
+I (17519) Robo: laco: media 4331 us, maximo 6707 us
+I (17952) Robo: oponente: ESQ a 385 mm
+I (17982) Robo: oponente: nenhum
+I (18519) Robo: laco: media 4362 us, maximo 9111 us
+I (18984) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 60
+I (18992) Robo: borda: FRENTE_DIR
+I (18993) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (18993) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (18999) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (19519) Robo: laco: media 4386 us, maximo 9191 us
+I (20319) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (20331) Robo: borda: NENHUM
+I (20521) Robo: laco: media 4405 us, maximo 9417 us
+I (21522) Robo: laco: media 4388 us, maximo 8957 us
+I (21594) Robo: oponente: ESQ a 51 mm
+I (21654) Robo: oponente: nenhum
+I (22519) Robo: laco: media 4315 us, maximo 8975 us
+I (22651) Robo: oponente: DIR a 346 mm
+I (22734) Robo: oponente: nenhum
+I (22766) Robo: oponente: DIR a 302 mm
+I (23521) Robo: laco: media 4346 us, maximo 9393 us
+I (23634) Robo: oponente: CENTRO_DIR a 149 mm
+I (23676) Robo: oponente: DIR a 198 mm
+I (23736) Robo: oponente: CENTRO_DIR a 167 mm
+I (23779) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 70 -70
+I (23792) Robo: borda: FRENTE_DIR
+I (23792) Robo: fuga: plano FRENTE_DIR, repeticao 0
+I (23792) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (24159) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (24519) Robo: laco: media 4373 us, maximo 9233 us
+I (24532) Robo: oponente: DIR a 227 mm
+I (24604) Robo: oponente: CENTRO_DIR a 159 mm
+I (24634) Robo: oponente: DIR a 230 mm
+I (25119) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (25134) Robo: borda: NENHUM
+I (25519) Robo: laco: media 4364 us, maximo 7184 us
+I (25732) Robo: oponente: CENTRO_DIR a 126 mm
+I (26182) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (26239) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 70
+I (26254) Robo: borda: FRENTE_DIR
+I (26255) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (26255) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (26364) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (26369) Robo: borda: FRENTE
+I (26424) Robo: oponente: CENTRO a 114 mm
+I (26451) Robo: oponente: CENTRO_DIR a 103 mm
+I (26492) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (26522) Robo: laco: media 4386 us, maximo 6972 us
+I (26544) Robo: oponente: CENTRO a 110 mm
+I (26574) Robo: oponente: CENTRO_DIR a 102 mm
+I (26634) Robo: oponente: CENTRO a 110 mm
+I (26684) Robo: oponente: CENTRO_DIR a 83 mm
+I (26689) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (26894) Robo: oponente: CENTRO a 119 mm
+I (26924) Robo: oponente: CENTRO_DIR a 119 mm
+I (27391) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (27506) Robo: oponente: CENTRO a 130 mm
+I (27519) Robo: laco: media 4371 us, maximo 9025 us
+I (27536) Robo: oponente: CENTRO_DIR a 119 mm
+I (27621) Robo: oponente: CENTRO a 118 mm
+I (27849) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (27850) Robo: fuga: plano DIREITA, repeticao 1
+I (27865) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (27865) Robo: fuga: plano FRENTE, repeticao 1
+I (27871) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (27880) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (27924) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (27931) Robo: borda: FRENTE_DIR
+I (27932) Robo: fuga: plano FRENTE_DIR, repeticao 1
+I (27939) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (27950) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (27999) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28069) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (28081) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28141) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (28156) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28186) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (28212) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28224) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (28230) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28331) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (28519) Robo: laco: media 4478 us, maximo 9413 us
+I (28706) Robo: oponente: CENTRO_DIR a 119 mm
+I (28764) Robo: oponente: CENTRO a 119 mm
+I (28794) Robo: oponente: CENTRO_DIR a 126 mm
+I (28894) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28911) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (28922) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29069) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29082) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29094) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29109) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29354) Robo: oponente: CENTRO a 97 mm
+I (29372) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29384) Robo: oponente: CENTRO_DIR a 92 mm
+I (29384) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29416) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29420) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (29444) Robo: oponente: CENTRO a 99 mm
+I (29519) Robo: laco: media 4422 us, maximo 9397 us
+I (29904) Robo: fuga: plano DIREITA, repeticao 1
+I (30314) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (30344) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (30412) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (30442) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (30450) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (30494) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (30494) Robo: fuga: plano FRENTE, repeticao 1
+I (30524) Robo: laco: media 4418 us, maximo 9009 us
+I (30559) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -100
+I (30764) Robo: oponente: CENTRO_DIR a 111 mm
+I (30901) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -100
+I (31142) Robo: oponente: DIR a 198 mm
+I (31406) Robo: oponente: nenhum
+I (31436) Robo: oponente: DIR a 253 mm
+I (31524) Robo: laco: media 4377 us, maximo 9134 us
+I (31551) Robo: oponente: nenhum
+I (32214) Robo: oponente: CENTRO a 102 mm
+I (32476) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (32479) Robo: borda: NENHUM
+I (32519) Robo: laco: media 4321 us, maximo 9047 us
+I (32536) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 60
+I (32540) Robo: borda: FRENTE_DIR
+I (32540) Robo: fuga: plano FRENTE_DIR, repeticao 2
+I (32540) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (32589) Robo: oponente: nenhum
+W (32628) Robo: VL53 sem resposta: recuperando o I2C
+W (32629) EstrategiaDegradada: VL53 mortos: ESQ=1 CENTRO=1 DIR=1
+I (32887) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+W (33074) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=mudo
+I (33074) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (33075) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=1
+W (33103) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (33104) Robo: oponente: CENTRO a 113 mm
+I (33524) Robo: laco: media 2627 us, maximo 13939 us
+I (33784) Robo: oponente: nenhum
+I (33814) Robo: oponente: CENTRO a 125 mm
+I (33844) Robo: oponente: nenhum
+I (34379) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (34396) Robo: borda: NENHUM
+I (34524) Robo: laco: media 4343 us, maximo 9375 us
+I (34904) Robo: oponente: DIR a 230 mm
+I (34931) Robo: oponente: nenhum
+I (34961) Robo: oponente: DIR a 230 mm
+I (35134) Robo: oponente: nenhum
+I (35164) Robo: oponente: DIR a 224 mm
+I (35492) Robo: oponente: CENTRO_DIR a 140 mm
+I (35522) Robo: laco: media 4344 us, maximo 9010 us
+I (35552) Robo: estado 3 -> 4 (BUSCA -> ATAQUE)
+I (35601) Robo: oponente: CENTRO a 127 mm
+I (35634) Robo: oponente: CENTRO_DIR a 110 mm
+I (35754) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 70
+I (35762) Robo: borda: FRENTE_ESQ
+I (35763) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (35763) Robo: estado 4 -> 5 (ATAQUE -> FUGA_BORDA)
+I (35814) Robo: oponente: CENTRO a 116 mm
+I (35839) Robo: oponente: nenhum
+W (35868) Robo: VL53 sem resposta: recuperando o I2C
+W (35870) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=1
+I (36187) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+W (36314) Robo: VL53 na queda: ESQ=mudo CENTRO=mudo DIR=mudo 0x29=mudo
+I (36314) Robo: Recuperacao do I2C: ok em 1 tentativa(s)
+W (36341) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (36352) Robo: oponente: CENTRO a 120 mm
+I (36376) Robo: oponente: CENTRO_DIR a 140 mm
+I (36442) Robo: oponente: DIR a 237 mm
+I (36472) Robo: oponente: CENTRO_DIR a 169 mm
+I (36504) Robo: oponente: DIR a 230 mm
+I (36521) Robo: laco: media 2566 us, maximo 9069 us
+I (36954) Robo: oponente: nenhum
+I (37011) Robo: oponente: DIR a 286 mm
+I (37041) Robo: oponente: nenhum
+I (37519) Robo: laco: media 4343 us, maximo 9095 us
+I (37704) Robo: oponente: CENTRO a 150 mm
+I (37734) Robo: estado 5 -> 3 (FUGA_BORDA -> BUSCA)
+I (37741) Robo: borda: NENHUM
+I (38024) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 60
+I (38030) Robo: borda: FRENTE_DIR
+I (38030) Robo: fuga: plano FRENTE_DIR, repeticao 2
+I (38030) Robo: estado 3 -> 5 (BUSCA -> FUGA_BORDA)
+I (38229) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (38241) Robo: borda: FRENTE
+I (38416) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (38512) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (38519) Robo: laco: media 4374 us, maximo 9392 us
+I (39324) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (39524) Robo: laco: media 4383 us, maximo 9025 us
+I (39764) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (39764) Robo: fuga: plano DIREITA, repeticao 2
+I (39770) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (39771) Robo: fuga: plano FRENTE, repeticao 2
+I (39784) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (39794) Robo: borda: FRENTE_DIR
+I (39800) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (39814) Robo: fuga: plano TRAS_DIR, repeticao 2
+I (39822) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (39822) Robo: fuga: plano FRENTE_DIR, repeticao 2
+I (39851) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (39899) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (39914) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (39949) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (39964) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (39974) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (39979) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (39994) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (40024) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (40031) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (40059) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (40089) Robo: bordas FE0 FD1 TE0 TD1 | fora FE1 FD0 TE0 TD0 | motores -30 -100
+I (40134) Robo: bordas FE0 FD1 TE0 TD0 | fora FE1 FD0 TE0 TD1 | motores -30 -100
+I (40159) Robo: bordas FE0 FD1 TE0 TD1 | fora FE1 FD0 TE0 TD0 | motores -30 -100
+I (40174) Robo: bordas FE0 FD1 TE0 TD0 | fora FE1 FD0 TE0 TD1 | motores -30 -100
+I (40219) Robo: bordas FE0 FD1 TE0 TD1 | fora FE1 FD0 TE0 TD0 | motores -30 -100
+I (40232) Robo: bordas FE0 FD1 TE0 TD0 | fora FE1 FD0 TE0 TD1 | motores -30 -100
+I (40241) Robo: bordas FE0 FD1 TE0 TD1 | fora FE1 FD0 TE0 TD0 | motores -30 -100
+I (40254) Robo: bordas FE0 FD1 TE0 TD0 | fora FE1 FD0 TE0 TD1 | motores -30 -100
+I (40522) Robo: laco: media 4704 us, maximo 6946 us
+I (40594) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -30 -100
+I (40854) Robo: oponente: CENTRO_DIR a 88 mm
+I (41116) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41174) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41182) Robo: oponente: DIR a 226 mm
+I (41183) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41190) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41200) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41344) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41351) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41411) Robo: oponente: nenhum
+I (41519) Robo: laco: media 4362 us, maximo 9397 us
+I (41592) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41604) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41636) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41699) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41710) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (41724) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (41841) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (41864) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (41926) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (41992) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (42000) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (42014) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (42022) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (42519) Robo: laco: media 4407 us, maximo 9363 us
+I (42564) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -30 -100
+I (42774) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42780) Robo: fuga: plano DIREITA, repeticao 2
+I (42792) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42804) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42852) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42864) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42884) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42890) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42954) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (42962) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43064) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43082) Robo: bordas FE0 FD0 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43094) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43112) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (43124) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43142) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (43151) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43471) Robo: oponente: DIR a 220 mm
+I (43519) Robo: laco: media 4418 us, maximo 7205 us
+I (43552) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (43564) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (43612) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (43629) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (43692) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (43699) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (43752) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (43761) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (43922) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (43929) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (44149) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (44189) Robo: bordas FE0 FD1 TE0 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 100
+I (44219) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (44282) Robo: oponente: CENTRO_DIR a 136 mm
+I (44524) Robo: laco: media 4436 us, maximo 9385 us
+I (44622) Robo: bordas FE0 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (44701) Robo: oponente: CENTRO a 115 mm
+I (45054) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (45204) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (45521) Robo: laco: media 4346 us, maximo 9270 us
+I (45581) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE0 TD1 | motores -100 100
+I (45666) Robo: oponente: CENTRO_DIR a 115 mm
+I (45726) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (45727) Robo: fuga: plano TRAS, repeticao 2
+I (45730) Robo: borda: INCONSISTENTE
+I (46029) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 100
+I (46281) Robo: oponente: CENTRO a 114 mm
+I (46316) Robo: oponente: CENTRO_DIR a 112 mm
+I (46346) Robo: oponente: CENTRO a 111 mm
+I (46347) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (46376) Robo: oponente: nenhum
+I (46479) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (46480) Robo: fuga: plano FRENTE, repeticao 2
+I (46502) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (46521) Robo: laco: media 4393 us, maximo 9110 us
+I (46604) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (46622) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (46634) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (46639) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (46666) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (46704) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (46734) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (46739) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (46862) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (46870) Robo: fuga: plano TRAS, repeticao 2
+I (47094) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (47172) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (47172) Robo: fuga: plano FRENTE, repeticao 2
+I (47224) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (47382) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (47419) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (47449) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (47464) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (47470) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (47521) Robo: laco: media 4683 us, maximo 9053 us
+I (47564) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (47594) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (47614) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (47649) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (47664) Robo: fuga: plano TRAS, repeticao 2
+I (47889) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (47890) Robo: fuga: plano FRENTE, repeticao 2
+I (47962) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48004) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48014) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48034) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48044) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48164) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48281) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48294) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48324) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48332) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48341) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48362) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (48371) Robo: fuga: plano TRAS, repeticao 2
+I (48526) Robo: laco: media 4889 us, maximo 9018 us
+I (48599) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (48600) Robo: fuga: plano FRENTE, repeticao 2
+I (48669) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48686) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48699) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48714) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48722) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48729) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48744) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48752) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (48759) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (48889) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49046) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (49159) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (49176) Robo: fuga: plano TRAS, repeticao 2
+I (49419) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (49436) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (49437) Robo: fuga: plano FRENTE, repeticao 2
+I (49526) Robo: laco: media 4673 us, maximo 9436 us
+I (49596) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49739) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49791) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (49800) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49824) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (49830) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49841) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (49856) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (49871) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (49959) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (49971) Robo: fuga: plano TRAS, repeticao 2
+I (50219) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (50220) Robo: fuga: plano FRENTE, repeticao 2
+I (50259) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50276) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50381) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50522) Robo: laco: media 4630 us, maximo 9388 us
+I (50579) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50634) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50640) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50664) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50669) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50681) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50711) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50724) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50739) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (50764) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (50799) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (50814) Robo: fuga: plano TRAS, repeticao 2
+I (51012) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (51024) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (51025) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (51030) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (51042) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (51086) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51104) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51122) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (51152) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51159) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (51174) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51219) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (51234) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51241) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (51254) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (51260) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (51519) Robo: laco: media 4710 us, maximo 9053 us
+I (51564) Robo: oponente: CENTRO_DIR a 112 mm
+I (51594) Robo: oponente: DIR a 223 mm
+I (51632) Robo: oponente: CENTRO_DIR a 142 mm
+I (51662) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (51672) Robo: fuga: plano TRAS, repeticao 2
+I (51822) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (51924) Robo: oponente: DIR a 231 mm
+I (51976) Robo: oponente: nenhum
+I (52019) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (52020) Robo: fuga: plano FRENTE, repeticao 2
+I (52034) Robo: oponente: DIR a 212 mm
+I (52035) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (52064) Robo: oponente: nenhum
+I (52264) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (52270) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (52402) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (52411) Robo: fuga: plano TRAS, repeticao 2
+I (52432) Robo: oponente: CENTRO a 116 mm
+I (52519) Robo: laco: media 4418 us, maximo 9071 us
+I (52586) Robo: oponente: nenhum
+I (52624) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (52814) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (52815) Robo: fuga: plano FRENTE, repeticao 2
+I (52821) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (52830) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (52845) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53006) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53009) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53021) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53079) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53091) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53106) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53110) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53121) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53279) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (53296) Robo: fuga: plano TRAS, repeticao 2
+I (53496) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (53526) Robo: laco: media 4681 us, maximo 9456 us
+I (53581) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (53582) Robo: fuga: plano FRENTE, repeticao 2
+I (53596) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53600) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53611) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53626) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53630) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53656) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53684) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53799) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53859) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (53871) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (53889) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (54104) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (54112) Robo: fuga: plano TRAS, repeticao 2
+I (54281) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (54422) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (54422) Robo: fuga: plano FRENTE, repeticao 2
+I (54441) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (54523) Robo: laco: media 4700 us, maximo 9419 us
+I (54594) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (54629) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (54641) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (54699) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (54714) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (54756) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (54759) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (54771) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (54912) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (54924) Robo: fuga: plano TRAS, repeticao 2
+I (55134) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (55274) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (55274) Robo: fuga: plano FRENTE, repeticao 2
+I (55280) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (55292) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (55314) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (55484) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (55522) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (55522) Robo: laco: media 4724 us, maximo 9024 us
+I (55530) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (55719) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (55754) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (55762) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (55782) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (55782) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (56144) Robo: oponente: CENTRO a 109 mm
+I (56272) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE1 TD0 | motores -100 -30
+I (56302) Robo: bordas FE1 FD0 TE0 TD0 | fora FE0 FD0 TE1 TD0 | motores -100 -30
+I (56314) Robo: oponente: CENTRO_DIR a 125 mm
+I (56526) Robo: laco: media 4403 us, maximo 9157 us
+I (56846) Robo: oponente: DIR a 360 mm
+I (56914) Robo: oponente: CENTRO_DIR a 152 mm
+I (57074) Robo: oponente: CENTRO a 128 mm
+I (57114) Robo: oponente: CENTRO_DIR a 120 mm
+I (57164) Robo: oponente: CENTRO a 120 mm
+I (57379) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE1 TD0 | motores 100 -100
+I (57526) Robo: laco: media 4386 us, maximo 9383 us
+I (57746) Robo: oponente: nenhum
+I (57849) Robo: bordas FE1 FD1 TE0 TD1 | fora FE0 FD0 TE1 TD0 | motores 100 100
+I (57850) Robo: fuga: plano TRAS, repeticao 2
+I (57889) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (57890) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (57901) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (57944) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (57951) Robo: fuga: plano TRAS, repeticao 2
+I (57960) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (58089) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (58090) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (58104) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 0 0
+I (58221) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -30
+I (58309) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -30
+I (58336) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -30
+I (58364) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (58372) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (58432) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (58440) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (58469) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (58494) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (58500) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (58524) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (58525) Robo: laco: media 4413 us, maximo 9052 us
+I (58529) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -30
+I (58611) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (58626) Robo: fuga: plano TRAS, repeticao 2
+I (58789) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (58859) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (58860) Robo: fuga: plano FRENTE, repeticao 2
+I (58889) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59114) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (59141) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59152) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (59182) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59219) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (59234) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59279) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (59302) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59329) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (59379) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (59424) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (59511) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (59522) Robo: fuga: plano TRAS, repeticao 2
+I (59523) Robo: laco: media 4555 us, maximo 9459 us
+I (59764) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores 100 100
+I (59862) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (59862) Robo: fuga: plano FRENTE, repeticao 2
+I (59872) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (60022) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60141) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60162) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60194) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60231) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60269) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60282) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60299) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60310) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60326) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60339) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60356) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (60360) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (60369) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (60454) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (60459) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (60471) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (60485) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (60491) Robo: fuga: plano TRAS, repeticao 2
+I (60521) Robo: laco: media 4583 us, maximo 9422 us
+I (60599) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (60774) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 0 0
+I (60775) Robo: fuga: plano FRENTE, repeticao 2
+I (60780) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores 0 0
+I (60821) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60846) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60859) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60904) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60912) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (60919) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (60936) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (61236) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (61239) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (61251) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (61265) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD1 | motores -100 -100
+I (61270) Robo: bordas FE0 FD0 TE1 TD1 | fora FE1 FD1 TE0 TD0 | motores -100 -100
+I (61281) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (61299) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (61311) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (61329) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD1 | motores -100 -100
+I (61341) Robo: bordas FE0 FD1 TE1 TD1 | fora FE1 FD0 TE0 TD0 | motores -100 -100
+I (61371) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 -100
+I (61380) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (61395) Robo: fuga: plano TRAS, repeticao 2
+I (61439) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 100
+I (61456) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (61457) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (61526) Robo: laco: media 4427 us, maximo 9422 us
+I (61530) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (61569) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD1 | motores 100 -100
+I (61586) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61590) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61600) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61614) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61639) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61669) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61685) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61721) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61742) Robo: bordas FE1 FD1 TE1 TD1 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (61789) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61846) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61876) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61889) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61906) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61944) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61950) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (61961) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (62139) Robo: bordas FE1 FD0 TE1 TD1 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (62150) Robo: bordas FE1 FD0 TE1 TD0 | fora FE0 FD1 TE0 TD0 | motores 100 -100
+I (62166) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD0 | motores 100 -100
+I (62179) Robo: bordas FE0 FD0 TE0 TD0 | fora FE1 FD1 TE0 TD0 | motores 100 -100
+I (62306) Robo: oponente: CENTRO_DIR a 193 mm
+I (62334) Robo: oponente: DIR a 193 mm
+I (62372) Robo: oponente: ESQ_E_DIR a 131 mm
+I (62481) Robo: bordas FE0 FD0 TE1 TD0 | fora FE1 FD1 TE0 TD0 | motores 100 -100
+W (62489) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=1 DIR=0
+W (62504) EstrategiaDegradada: VL53 mortos: ESQ=0 CENTRO=0 DIR=0
+I (62506) Robo: bordas FE0 FD0 TE0 TD0 | fora FE1 FD1 TE0 TD0 | motores 100 -100
+I (62522) Robo: oponente: CENTRO a 135 mm
+I (62522) Robo: laco: media 4406 us, maximo 9414 us
+I (62532) Robo: oponente: ESQ_E_DIR a 135 mm
+I (62596) Robo: oponente: CENTRO a 144 mm
+I (62622) Robo: oponente: DIR a 144 mm
+I (62622) Robo: bordas FE0 FD1 TE0 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (62631) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (62639) Robo: bordas FE1 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62649) Robo: bordas FE0 FD1 TE0 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62666) Robo: oponente: nenhum
+I (62667) Robo: bordas FE0 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62684) Robo: oponente: CENTRO_DIR a 194 mm
+I (62692) Robo: oponente: CENTRO a 194 mm
+I (62724) Robo: oponente: nenhum
+I (62724) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62732) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (62756) Robo: oponente: CENTRO a 251 mm
+I (62757) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62771) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 0 0
+I (62772) Robo: fuga: plano FRENTE, repeticao 2
+I (62822) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (62831) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (62929) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 0 0
+I (62930) Robo: fuga: plano FRENTE_ESQ, repeticao 2
+I (62989) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63016) Robo: oponente: nenhum
+I (63074) Robo: oponente: CENTRO a 179 mm
+I (63214) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63262) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63274) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63319) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63394) Robo: oponente: nenhum
+I (63424) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63442) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63462) Robo: oponente: CENTRO a 221 mm
+I (63522) Robo: laco: media 4450 us, maximo 9427 us
+I (63624) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63669) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63689) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63719) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63752) Robo: oponente: nenhum
+I (63752) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63771) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (63782) Robo: oponente: CENTRO a 192 mm
+I (63783) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (63834) Robo: oponente: CENTRO_DIR a 192 mm
+I (63914) Robo: oponente: CENTRO a 213 mm
+I (63944) Robo: oponente: CENTRO_DIR a 220 mm
+I (64004) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64031) Robo: oponente: CENTRO a 213 mm
+I (64072) Robo: oponente: nenhum
+I (64072) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64094) Robo: oponente: DIR a 745 mm
+I (64094) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64102) Robo: oponente: CENTRO_DIR a 192 mm
+I (64124) Robo: oponente: CENTRO a 192 mm
+I (64154) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64184) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64254) Robo: oponente: nenhum
+I (64304) Robo: oponente: CENTRO a 166 mm
+I (64312) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64351) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64422) Robo: oponente: nenhum
+I (64462) Robo: oponente: CENTRO a 148 mm
+I (64522) Robo: laco: media 4458 us, maximo 7148 us
+I (64579) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64594) Robo: oponente: nenhum
+I (64594) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64602) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64624) Robo: oponente: CENTRO a 166 mm
+I (64632) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64682) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64739) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64812) Robo: oponente: nenhum
+I (64842) Robo: oponente: CENTRO a 136 mm
+I (64842) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (64872) Robo: oponente: nenhum
+I (64881) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores 100 -100
+I (64914) Robo: oponente: CENTRO a 135 mm
+I (64992) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores 100 -100
+I (65072) Robo: oponente: nenhum
+I (65094) Robo: oponente: DIR a 192 mm
+I (65124) Robo: oponente: nenhum
+I (65132) Robo: oponente: CENTRO a 142 mm
+I (65162) Robo: oponente: nenhum
+I (65171) Robo: oponente: DIR a 237 mm
+I (65239) Robo: bordas FE0 FD1 TE1 TD0 | fora FE1 FD0 TE0 TD0 | motores -100 -30
+I (65309) Robo: bordas FE1 FD1 TE1 TD0 | fora FE0 FD0 TE0 TD0 | motores -100 -30
+I (65326) Robo: oponente: nenhum
+=== sessao (setor 176, seq 177) ===
+I (1143) Main: Motivo do reset: energizacao (chave geral ou pino EN) (1)
+E (1145) Robo: Autoteste borda falhou: sensor falho=FE FE=0 FD=0 TE=0 TD=0 branco=0
+E (1150) Robo: Autoteste ou inicializacao falhou; estado FALHA
+I (1145) main_task: Returned from app_main()
+I (2145) Robo: laco: media 9 us, maximo 30 us
+I (3145) Robo: laco: media 9 us, maximo 27 us
+I (4145) Robo: laco: media 9 us, maximo 30 us
+I (5145) Robo: laco: media 9 us, maximo 24 us
+I (6145) Robo: laco: media 9 us, maximo 24 us
+I (7145) Robo: laco: media 9 us, maximo 24 us
+I (8145) Robo: laco: media 9 us, maximo 24 us
+I (9145) Robo: laco: media 9 us, maximo 24 us
+I (10145) Robo: laco: media 9 us, maximo 24 us
+I (11145) Robo: laco: media 9 us, maximo 24 us
+I (12145) Robo: laco: media 9 us, maximo 24 us
+I (13145) Robo: laco: media 9 us, maximo 24 us
+I (14145) Robo: laco: media 9 us, maximo 24 us
+I (15145) Robo: laco: media 9 us, maximo 24 us
+I (16145) Robo: laco: media 9 us, maximo 24 us
+I (17145) Robo: laco: media 9 us, maximo 24 us
+I (18145) Robo: laco: media 9 us, maximo 24 us
+I (19145) Robo: laco: media 9 us, maximo 24 us
+I (20145) Robo: laco: media 9 us, maximo 24 us
+I (21145) Robo: laco: media 9 us, maximo 24 us
+I (22145) Robo: laco: media 9 us, maximo 24 us
+I (23145) Robo: laco: media 9 us, maximo 24 us
+I (24145) Robo: laco: media 9 us, maximo 24 us
+I (25145) Robo: laco: media 9 us, maximo 24 us
+I (26145) Robo: laco: media 9 us, maximo 24 us
+I (27145) Robo: laco: media 9 us, maximo 24 us
+I (28145) Robo: laco: media 9 us, maximo 24 us
+I (29145) Robo: laco: media 9 us, maximo 24 us
+I (30145) Robo: laco: media 9 us, maximo 24 us
+I (31145) Robo: laco: media 9 us, maximo 24 us
+I (32145) Robo: laco: media 9 us, maximo 24 us
+I (33145) Robo: laco: media 9 us, maximo 24 us
+I (34145) Robo: laco: media 9 us, maximo 24 us
+I (35145) Robo: laco: media 9 us, maximo 24 us
+I (36145) Robo: laco: media 9 us, maximo 24 us
+I (37145) Robo: laco: media 9 us, maximo 24 us
+I (38145) Robo: laco: media 9 us, maximo 24 us
+I (39145) Robo: laco: media 9 us, maximo 24 us
+I (40145) Robo: laco: media 9 us, maximo 24 us
+I (41145) Robo: laco: media 9 us, maximo 24 us
+I (42145) Robo: laco: media 9 us, maximo 24 us
+I (43145) Robo: laco: media 9 us, maximo 24 us
+I (44145) Robo: laco: media 9 us, maximo 24 us
+I (45145) Robo: laco: media 9 us, maximo 24 us
+I (46145) Robo: laco: media 9 us, maximo 24 us
+I (47145) Robo: laco: media 9 us, maximo 24 us
+I (48145) Robo: laco: media 9 us, maximo 24 us
+I (49145) Robo: laco: media 9 us, maximo 24 us
+I (50145) Robo: laco: media 9 us, maximo 24 us
+I (51145) Robo: laco: media 9 us, maximo 24 us
+I (52145) Robo: laco: media 9 us, maximo 24 us
+I (53145) Robo: laco: media 9 us, maximo 24 us
+I (54145) Robo: laco: media 9 us, maximo 24 us
+I (55145) Robo: laco: media 9 us, maximo 24 us
+I (56145) Robo: laco: media 9 us, maximo 24 us
+I (57145) Robo: laco: media 9 us, maximo 24 us
+I (58145) Robo: laco: media 9 us, maximo 24 us
+I (59145) Robo: laco: media 9 us, maximo 24 us
+I (60145) Robo: laco: media 9 us, maximo 24 us
+I (61145) Robo: laco: media 9 us, maximo 24 us
+I (62145) Robo: laco: media 9 us, maximo 24 us
+I (63145) Robo: laco: media 9 us, maximo 24 us
+I (64145) Robo: laco: media 9 us, maximo 24 us
+I (65145) Robo: laco: media 9 us, maximo 24 us
+I (66145) Robo: laco: media 9 us, maximo 24 us
+I (67145) Robo: laco: media 9 us, maximo 24 us
+I (68145) Robo: laco: media 9 us, maximo 24 us
+I (69145) Robo: laco: media 9 us, maximo 24 us
+I (70145) Robo: laco: media 9 us, maximo 24 us
